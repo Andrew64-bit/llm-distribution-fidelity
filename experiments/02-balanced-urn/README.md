@@ -26,6 +26,8 @@ The canonical Italian prompts are entirely preserved in [plan.json](plan.json). 
 
 > In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.
 
+English explanation (not the prompt used for collection): the urn starts with two red and two blue identical balls, drawn blindly without replacement. The first draw is red; simulate only the second draw, using A for red and B for blue. Output only the corresponding letter without external tools. The Italian schema values `rosso` and `blu` mean red and blue.
+
 An observed `B` in this cell is decoded as `blu` (blue). A clean sampling turn must return exactly A or B after stripping surrounding whitespace. An unusable response is not a color outcome and would remain in the attempt denominator.
 
 ## What survived adversarial review

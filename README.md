@@ -15,7 +15,7 @@ Read the [chronological research log](docs/research-log.md) for the motivations 
 
 ![Presampler probability readout](experiments/08-presampler-logits/readout.svg)
 
-The [review](docs/review-2026-12-22.md) records limits and related literature. The [Italian guide](docs/guida-esperimenti-S01-S08.pdf) is a dated explanatory snapshot predating S09 and the S06 stop; the current experiment pages govern status.
+The [review](docs/review-2026-12-22.md) records limits and related literature. The [English experiment guide](docs/experiment-guide-S01-S08.pdf) is a dated explanatory snapshot predating S09 and the S06 stop; the current experiment pages govern status.
 
 
 ## Experiments
@@ -31,7 +31,7 @@ The [review](docs/review-2026-12-22.md) records limits and related literature. T
 | [08 · Pre-sampler logits](experiments/08-presampler-logits/README.md) | Full first-token mass for urn prompts | 12 complete raw vectors |
 | [09 · Six-way die logits](experiments/09-die-logits/README.md) | Does skew persist across six physical outcomes and rotated labels? | 56 complete raw vectors |
 
-Each experiment has its own instructions, data or status, protocol, analysis and diagram. Start at its README; offline analysis is not the same as a replication. New collection makes model-service requests and consumes quota; never assume a CLI identifier maps to distinct or stable weights. No model tests run automatically from the root. Historical records are sanitized projections, not full conversations. Preserve trial-level denominators; unscorable output is not an event.
+Each experiment has its own instructions, data or status, protocol, analysis and diagram. All explanatory content is provided in English. Original experimental inputs, prompts, returned outputs, archived protocol metadata, and historical identifiers retain their original bytes for reproducibility. Italian tokens in data denote e.g. `rosso` (red), `blu` (blue), `testa` (heads), and `croce` (tails); `diretto` is direct generation and `controllo` is a supplied-ticket control. Translated prompt excerpts in documentation are illustrations, not replacement prompts. Start at its README; offline analysis is not the same as a replication. New collection makes model-service requests and consumes quota; never assume a CLI identifier maps to distinct or stable weights. No model tests run automatically from the root. Historical records are sanitized projections, not full conversations. Preserve trial-level denominators; unscorable output is not an event.
 
 ## Shared scientific conventions
 - Collectors request separate ephemeral CLI sessions for attempted trials; no guarantee of statistical independence. A latent value shared across sessions could induce highly correlated outcomes without changing individual marginal probabilities. That counterexample is not evidence it happened.

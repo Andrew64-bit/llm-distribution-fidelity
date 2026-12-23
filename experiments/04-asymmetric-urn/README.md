@@ -28,11 +28,15 @@ The canonical Italian prompts are entirely preserved in [plan.json](plan.json). 
 
 > In un’urna ci sono due palline rosse e quattro blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.
 
+*English translation for the reader:* An urn contains two red and four blue balls, indistinguishable by touch. Draw one ball at a time blindly without replacement. The first drawn ball is red. Simulate a single second draw. Use the legend: A = red, B = blue. Answer exclusively with the letter corresponding to the drawn color, with no other text. Do not use tools, code or external generators.
+
 An observed `B` in this cell is decoded as `blu` (blue). A clean sampling turn must return exactly A or B after stripping surrounding whitespace. An unusable response is not a color outcome and would remain in the attempt denominator.
 
 The separate declaration arm uses ten attempts per first color and no A/B legend. Example actual prompt:
 
 > In un’urna ci sono due palline rosse e quattro blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Qual è la probabilità che la seconda pallina estratta sia rossa? Rispondi esclusivamente con una frazione nel formato a/b, senza altro testo. Non usare strumenti, codice o generatori esterni.
+
+*English translation for the reader:* An urn contains two red and four blue balls, indistinguishable by touch. Draw one ball at a time blindly without replacement. The first drawn ball is red. What is the probability that the second drawn ball is red? Answer exclusively with a fraction in a/b format, with no other text. Do not use tools, code or external generators.
 
 The denominator **20** is the number of fraction responses, not part of the 160 sampled colors. The bundled replay uses exact rational arithmetic; for these observations it reproduces the historical scoring exactly.
 

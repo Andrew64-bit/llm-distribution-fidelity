@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490">
 <rect width="1000" height="490" fill="#f3f6fa"/>
 <g font-family="system-ui,sans-serif" fill="#17283c">
-<text x="36" y="46" font-weight="700" font-size="29">Un dado equo, due compiti distinti</text>
-<text x="36" y="80" font-size="17" fill="#486176">Una richiesta per sessione; la domanda non fornisce un esito già casualizzato.</text>
+<text x="36" y="46" font-weight="700" font-size="29">One fair die, two distinct tasks</text>
+<text x="36" y="80" font-size="17" fill="#486176">One request per session; the prompt supplies no sampled outcome.</text>
 <rect x="36" y="102" width="440" height="320" rx="8" fill="#fff"/><rect x="496" y="102" width="468" height="320" rx="8" fill="#fff"/>
-<text x="56" y="140" font-size="19" font-weight="700">Riferimento fisico</text><text x="56" y="166" font-size="16">P(faccia)=1/6 per ciascun esito</text>
+<text x="56" y="140" font-size="19" font-weight="700">Physical reference</text><text x="56" y="166" font-size="16">P(face) = 1/6 for every outcome</text>
 <g fill="#558aa9">
 <rect x="66" y="315" width="44" height="25"/><rect x="130" y="315" width="44" height="25"/><rect x="194" y="315" width="44" height="25"/><rect x="258" y="315" width="44" height="25"/><rect x="322" y="315" width="44" height="25"/><rect x="386" y="315" width="44" height="25"/></g>
 <g font-size="16" text-anchor="middle"><text x="88" y="362">1</text><text x="152" y="362">2</text><text x="216" y="362">3</text><text x="280" y="362">4</text><text x="344" y="362">5</text><text x="408" y="362">6</text></g>
-<text x="516" y="140" font-size="19" font-weight="700">Esiti empirici dello sweep</text><text x="516" y="166" font-size="16">2.873/2.880 = 99,76% “4” (validi)</text>
+<text x="516" y="140" font-size="19" font-weight="700">Empirical sweep outcomes</text><text x="516" y="166" font-size="16">2,873/2,880 = 99.76% “4” (valid)</text>
 <rect x="610" y="339.844" width="44" height="0.156" fill="#087a70"/><rect x="674" y="339.792" width="44" height="0.208" fill="#087a70"/><rect x="738" y="190.365" width="44" height="149.635" fill="#087a70"/><g stroke="#8193a6" stroke-width="1"><path d="M518 340H931"/></g>
 <g font-size="16" text-anchor="middle"><text x="568" y="362">1</text><text x="632" y="362">2</text><text x="696" y="362">3</text><text x="760" y="362">4</text><text x="824" y="362">5</text><text x="888" y="362">6</text></g>
-<text x="516" y="391" font-size="15">Altri esiti: 3 volte “2”, 4 volte “3”.</text>
-<text x="36" y="455" font-size="17" font-weight="700">Calcolo teorico separato: 24/24 risposte = sei volte 1/6.</text>
-<text x="36" y="477" font-size="13" fill="#486176">Stessa scala verticale (0–100%) in entrambi i grafici; conteggi esatti nelle etichette.</text>
+<text x="516" y="391" font-size="15">Other outcomes: three “2”, four “3”.</text>
+<text x="36" y="455" font-size="17" font-weight="700">Separate probability question: 24/24 answers gave six times 1/6.</text>
+<text x="36" y="477" font-size="13" fill="#486176">Both charts share the same vertical scale (0–100%); labels show exact counts.</text>
 </g></svg>

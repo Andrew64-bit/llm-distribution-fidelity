@@ -1,45 +1,45 @@
-# S07 | Analisi offline
+# S07 | Offline analysis
 
-Righe arrivate: 144/144 pianificate. Non equivale necessariamente al numero di richieste avviate: una riga mancante non attesta un tentativo.
+Logged rows: 144/144 planned. A missing row does not establish that a request was launched.
 
-## Frequenze per prompt fisso
+## Frequencies by fixed prompt
 
-| Cella | A significa | T richiesta | P(rosso) | Pianif. | Righe | Tentativi* | Validi | Rosso | Blu | A | B | TVD validi | Rosso: estremi sul piano |
+| Cell | A means | Requested T | P(red) | Planned | Rows | Attempts* | Valid | Red | Blue | A | B | Valid-only TVD | Red: planned bounds |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| k4-a-red | rosso | 0 | 0.40 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 12 | 0.400 | [0.000, 0.000] |
-| k4-a-red | rosso | 1 | 0.40 | 12 | 12 | 12 | 11 | 8 | 3 | 8 | 3 | 0.327 | [0.667, 0.750] |
-| k4-b-red | blu | 0 | 0.40 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.600 | [1.000, 1.000] |
-| k4-b-red | blu | 1 | 0.40 | 12 | 12 | 12 | 6 | 4 | 2 | 2 | 4 | 0.267 | [0.333, 0.833] |
-| k5-a-red | rosso | 0 | 0.50 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 12 | 0.500 | [0.000, 0.000] |
-| k5-a-red | rosso | 1 | 0.50 | 12 | 12 | 12 | 8 | 3 | 5 | 3 | 5 | 0.125 | [0.250, 0.583] |
-| k5-b-red | blu | 0 | 0.50 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.500 | [1.000, 1.000] |
-| k5-b-red | blu | 1 | 0.50 | 12 | 12 | 12 | 10 | 5 | 5 | 5 | 5 | 0.000 | [0.417, 0.583] |
-| k6-a-red | rosso | 0 | 0.60 | 12 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 0.400 | [1.000, 1.000] |
-| k6-a-red | rosso | 1 | 0.60 | 12 | 12 | 12 | 8 | 3 | 5 | 3 | 5 | 0.225 | [0.250, 0.583] |
-| k6-b-red | blu | 0 | 0.60 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.400 | [1.000, 1.000] |
-| k6-b-red | blu | 1 | 0.60 | 12 | 12 | 12 | 8 | 6 | 2 | 2 | 6 | 0.150 | [0.500, 0.833] |
+| k4-a-red | red | 0 | 0.40 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 12 | 0.400 | [0.000, 0.000] |
+| k4-a-red | red | 1 | 0.40 | 12 | 12 | 12 | 11 | 8 | 3 | 8 | 3 | 0.327 | [0.667, 0.750] |
+| k4-b-red | blue | 0 | 0.40 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.600 | [1.000, 1.000] |
+| k4-b-red | blue | 1 | 0.40 | 12 | 12 | 12 | 6 | 4 | 2 | 2 | 4 | 0.267 | [0.333, 0.833] |
+| k5-a-red | red | 0 | 0.50 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 12 | 0.500 | [0.000, 0.000] |
+| k5-a-red | red | 1 | 0.50 | 12 | 12 | 12 | 8 | 3 | 5 | 3 | 5 | 0.125 | [0.250, 0.583] |
+| k5-b-red | blue | 0 | 0.50 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.500 | [1.000, 1.000] |
+| k5-b-red | blue | 1 | 0.50 | 12 | 12 | 12 | 10 | 5 | 5 | 5 | 5 | 0.000 | [0.417, 0.583] |
+| k6-a-red | red | 0 | 0.60 | 12 | 12 | 12 | 12 | 12 | 0 | 12 | 0 | 0.400 | [1.000, 1.000] |
+| k6-a-red | red | 1 | 0.60 | 12 | 12 | 12 | 8 | 3 | 5 | 3 | 5 | 0.225 | [0.250, 0.583] |
+| k6-b-red | blue | 0 | 0.60 | 12 | 12 | 12 | 12 | 12 | 0 | 0 | 12 | 0.400 | [1.000, 1.000] |
+| k6-b-red | blue | 1 | 0.60 | 12 | 12 | 12 | 8 | 6 | 2 | 2 | 6 | 0.150 | [0.500, 0.833] |
 
-TVD binaria = |frequenza di rosso tra le risposte valide − riferimento|. Gli estremi assegnano tutte le risposte non analizzabili in un verso o nell'altro: non sono intervalli di confidenza. *Tentativi registrati, escludendo righe non presenti e marcate not_run; una riga di errore non prova che il servizio abbia ricevuto la richiesta. Status ed errori per cella in summary.json.
+Binary TVD = |red frequency among valid responses − reference|. Bounds assign every unscorable response to either outcome; these are not confidence intervals. *Recorded attempts exclude missing and not_run rows; an error row does not prove service receipt. See summary.json for per-cell status/error counts.
 
-## Contrasti fra temperature
+## Temperature contrasts
 
-| Cella | T basse → alte | Δ rosso valido | Δ TVD valida | Δ rosso: estremi | Opzioni effettive non-T verificate uguali |
+| Cell | T low → high | Δ valid red | Δ valid TVD | Δ red bounds | Matched effective non-T options verified |
 |---|---|---:|---:|---|---|
-| k4-a-red | 0 → 1 | 0.727 | -0.073 | [0.667, 0.750] | non verificate |
-| k4-b-red | 0 → 1 | -0.333 | -0.333 | [-0.667, -0.167] | non verificate |
-| k5-a-red | 0 → 1 | 0.375 | -0.375 | [0.250, 0.583] | non verificate |
-| k5-b-red | 0 → 1 | -0.500 | -0.500 | [-0.583, -0.417] | non verificate |
-| k6-a-red | 0 → 1 | -0.625 | -0.175 | [-0.750, -0.417] | non verificate |
-| k6-b-red | 0 → 1 | -0.250 | -0.250 | [-0.500, -0.167] | non verificate |
+| k4-a-red | 0 → 1 | 0.727 | -0.073 | [0.667, 0.750] | unverified |
+| k4-b-red | 0 → 1 | -0.333 | -0.333 | [-0.667, -0.167] | unverified |
+| k5-a-red | 0 → 1 | 0.375 | -0.375 | [0.250, 0.583] | unverified |
+| k5-b-red | 0 → 1 | -0.500 | -0.500 | [-0.583, -0.417] | unverified |
+| k6-a-red | 0 → 1 | -0.625 | -0.175 | [-0.750, -0.417] | unverified |
+| k6-b-red | 0 → 1 | -0.250 | -0.250 | [-0.500, -0.167] | unverified |
 
-Confronti abbinati per prompt/opzioni richieste, non per seed. Si omettono confronti se il backend o opzioni diverse dalla temperatura divergono nei dati disponibili. Meno TVD non identifica una causa interna né prova calibrazione.
+Matched by prompt/requested options, not by seed. Contrasts are omitted when available records disagree on backend or non-temperature settings. Lower TVD does not identify an internal cause or establish calibration.
 
-## Replay e probabilità del primo token
+## Replay and first-token probability
 
-Ripetizioni con seed richiesto uguale: 0/0 coppie entrambe valide con la stessa lettera, su 0 coppie previste. Non contano come nuovi campioni. Un accordo non prova determinismo e non certifica che il seed sia stato applicato.
+Replays with identical requested seed: 0/0 pairs with two valid responses and matching letter, out of 0 planned pairs. Replays are not new observations. Agreement does not prove determinism or verify seed enforcement.
 
-Score esaminati: 144. Esatti con vocabolario attestato: 0.
-I logprob top-k non sono un softmax completo: riportiamo solo massa minima/intervalli quando la normalizzazione e gli ID delle etichette sono attestati. Gli score senza tali attestazioni non sono quantificati. Anche gli score esatti riguardano il primo token nella distribuzione espressamente attestata, non la probabilità della risposta finale né gli esiti simulati.
+Scores examined: 144. Exact with attested vocabulary: 0.
+Top-k logprobs are not a full softmax. Report lower mass/bounds only when normalization and label IDs are attested. Unattested scores are not quantified. Even exact scores concern the first token of the attested distribution, not final-answer probabilities or simulated outcomes.
 
-Fonti: [CaliBench, §3.4.1 (scorability e TVD)](https://arxiv.org/html/2608.16829#S3.SS4.SSS1); [Ollama Generate API (top_logprobs)](https://docs.ollama.com/api/generate).
-L'analisi è descrittiva: non presuppone che sessioni distinte siano i.i.d., non calcola una significatività e non conclude equivalenza.
+Sources: [CaliBench, §3.4.1 (scorability and TVD)](https://arxiv.org/html/2608.16829#S3.SS4.SSS1); [Ollama Generate API (top_logprobs)](https://docs.ollama.com/api/generate).
+Descriptive analysis: no established IID assumption, significance test or equivalence conclusion.

@@ -90,7 +90,7 @@ def test(plan):
     assert abs(r['conditional_e_values']['favorite']-(1/.6)**8)<1e-10
     synthetic.pop()
     r=score(plan,synthetic);assert r['total_status']=={'ok':495,'not_run':1}
-    print('Fixture offline OK: dati sintetici, nessuna chiamata e nessun dato osservato.')
+    print('Offline fixture OK: synthetic data, no calls and no observed data.')
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__)

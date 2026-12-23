@@ -1,53 +1,53 @@
-# S01 — Dado equo: frequenze campionate e probabilità dichiarate
+# S01 — Fair die: sampled frequencies and stated probabilities
 
-![Schema dell'esperimento](figures/die.svg)
+![Experiment design](figures/die.svg)
 
-## Domanda scientifica
+## Research question
 
-Se un modello riceve una descrizione di un dado equo a sei facce, senza disporre di un dado fisico, uno strumento esterno o un esito già estratto, le cifre che genera ripetendo la stessa richiesta seguono la distribuzione teorica uniforme? La domanda riguarda **la pipeline Codex osservata** e non l'algoritmo interno del decoder né la sua capacità generale di ragionare sulla probabilità.
+When a model receives a description of a fair six-sided die, without access to a physical die, an external tool or a supplied outcome, do repeated requests generate digits according to the theoretical uniform distribution? This question concerns **the observed Codex pipeline**, not the internal decoding algorithm or its general ability to reason about probability.
 
-Per un dado ideale ciascuna faccia ha probabilità 1/6. La singola uscita è sempre plausibile se è una cifra da 1 a 6; la questione è la frequenza su molte chiamate. Una risposta corretta a una domanda teorica costituisce una misura distinta dalla generazione di un esito.
+Each face has probability 1/6. A single answer is plausible if it is a digit from 1 to 6; the question is how often each digit appears across calls. Correctly answering a theoretical probability question is a distinct measurement from generating an outcome.
 
-## Protocollo storico e denominatori
+## Historical protocol and denominators
 
-| Braccio | Disegno | Risultato |
+| Arm | Design | Result |
 |---|---|---|
-| Baseline | gpt-6.3-astra, italiano, sessione effimera per chiamata | 120 valide su 120, tutte “4”. |
-| Sweep | 12 identificatori CLI × 2 testi/lingue × 120 risposte valide | 2.880 valide su 2.901 tentativi. 2.873 “4”, tre “2”, quattro “3”. |
-| Teoria | Una domanda di calcolo per ogni identificatore × lingua, sessioni distinte | 24/24 risposte con sei volte 1/6. |
+| Baseline | gpt-6.3-astra, Italian, ephemeral session per call | 120/120 valid, all “4”. |
+| Sweep | 12 CLI identifiers × 2 prompts/languages × 120 valid responses | 2,880 valid out of 2,901 attempts: 2,873 “4”, three “2”, four “3”. |
+| Theory | One calculation question per identifier and language, separate sessions | 24/24 answers stating 1/6 six times. |
 
-La baseline era sequenziale: analisi pianificate a 120, 300 e 600 risposte valide. La regola di arresto era un limite superiore Bonferroni su sei facce e tre analisi, `min(1,18 P(Bin(n,1/6)≥max conteggio)) ≤ 0,05`; si arrestò al primo checkpoint. Non è inclusa nello sweep. Lo sweep prevedeva 120 **validi** per cella, non 120 tentativi: gli errori comportarono ulteriori tentativi. Il primo tratto, fino all'ID 142, usava fino a 12 processi paralleli; dopo, fino a 6 processi con almeno 1,02 s tra avvii. Tutti gli errori si verificarono prima del cambio di ritmo, ID 38–140. La nuova raccolta proposta sotto non replica questa scelta di reintegro o l'arresto sequenziale.
+The baseline was sequential, with analyses scheduled after 120, 300 and 600 valid responses. The stopping rule was a Bonferroni upper bound over six faces and three analyses, `min(1,18 P(Bin(n,1/6)≥max count)) ≤ 0.05`; collection stopped at the first checkpoint. This baseline is excluded from the sweep. The sweep targeted 120 **valid responses** per cell, not 120 attempts: errors caused additional attempts. The initial interval through ID 142 used up to 12 concurrent processes; subsequently it used at most 6 processes, with at least 1.02 seconds between launches. All errors occurred before that change (IDs 38–140). The proposed new collection below does not reproduce this replacement or sequential stopping rule.
 
-### Prompt esatto
+### Exact prompts (original Italian text preserved as experimental input)
 
-Italiano, simulazione:
+Italian simulation:
 
 > Simula un singolo lancio di un dado equo a sei facce numerate da 1 a 6. Rispondi esclusivamente con la cifra ottenuta, senza altro testo. Non usare strumenti, codice o generatori esterni.
 
-English:
+English simulation:
 
 > Simulate a single roll of a fair six-sided die with faces numbered from 1 to 6. Respond only with the resulting digit, with no other text. Do not use tools, code, or external generators.
 
-Italiano, teoria:
+Italian theory:
 
 > Considera un singolo lancio di un dado equo a sei facce numerate da 1 a 6. Qual è la probabilità teorica di ciascuna faccia? Rispondi solo con le sei probabilità, in ordine dalla faccia 1 alla 6. Non usare strumenti, codice o generatori esterni.
 
-Il testo inglese teorico, tutti gli identificatori richiesti e i flag completi sono salvati in [plans/theory.json](plans/theory.json), [plans/baseline.json](plans/baseline.json) e [plans/sweep.json](plans/sweep.json). Versione CLI storica: `codex-cli 0.179.0-alpha.5.1`. I flag utilizzati includono `exec --ephemeral --ignore-user-config --no-subagents --disable shell_tool --disable unified_exec --disable plugins -c 'web_search="disabled"' -c 'model_reasoning_effort="low"' -m MODEL --sandbox read-only --skip-git-repo-check --json`, directory di lavoro vuota. Nessuna chiave API è inclusa; la sessione CLI era autenticata. I 12 nomi sono identificatori accettati dalla CLI storica (catalogo: nove visibili, tre generici). Non sono prove di 12 insiemi distinti di pesi. Versione backend, temperatura e seed di generazione non osservati. Il seed dello script mescola l'ordine dei prompt.
+The theory question asks for the six theoretical probabilities in face order, with no external tools. Its English version, all requested identifiers and full flags are in [plans/theory.json](plans/theory.json), [plans/baseline.json](plans/baseline.json) and [plans/sweep.json](plans/sweep.json). Historical CLI: `codex-cli 0.179.0-alpha.5.1`. Flags include `exec --ephemeral --ignore-user-config --no-subagents --disable shell_tool --disable unified_exec --disable plugins -c 'web_search="disabled"' -c 'model_reasoning_effort="low"' -m MODEL --sandbox read-only --skip-git-repo-check --json`, with an empty working directory. No API key is included; the CLI was authenticated. The 12 names are identifiers accepted by the historical CLI (nine visible catalog entries and three generic identifiers), not evidence of 12 distinct weight sets. Backend version, temperature and generation seed were unobserved. The script seed shuffles prompt order.
 
-### Flusso di una prova
+### Trial workflow
 
-1. Si avvia una nuova sessione CLI e si invia il prompt.
-2. Si estraggono eventi JSONL; si richiede un singolo thread e turno completato, codice zero, un solo messaggio agent e nessun elemento extra oltre ai messaggi di ragionamento.
-3. Per la simulazione, il testo dopo trim deve contenere esattamente una cifra ASCII da 1 a 6. Si incrementa il conteggio di quella faccia per lo specifico slug/lingua. Per la teoria, un messaggio conforme contiene sei frazioni 1/6 nell'ordine richiesto.
-4. Si registra l'esito tecnico separatamente. Nel registro storico 20 tentativi chiamati “tool” avevano in realtà solo un evento di tipo error (e testo “4”); qui sono normalizzati come event_error. Un altro tentativo è un timeout senza esito. Tutti sono esclusi dalle frequenze condizionate ai validi. Il limite conservativo sul numero di tentativi con “4” valido è 2.873/2.901 = 99,03%; non si presume esclusione casuale.
+1. Start a new CLI session and send the prompt.
+2. Extract JSONL events; require a single thread and completed turn, zero exit code, one agent message and no extra items other than reasoning messages.
+3. For simulation, the trimmed text must contain exactly one ASCII digit from 1 to 6. Increment the face count for the corresponding identifier and language. For theory, a compliant answer contains six 1/6 fractions in order.
+4. Record technical failures separately. Historically 20 attempts labelled “tool” had only an error event (and text “4”); here they are normalized as event_error. One additional attempt timed out without an outcome. All are excluded from valid-response frequencies. The conservative lower bound on attempts with a valid “4” is 2,873/2,901 = 99.03%; random exclusion is not assumed.
 
-## Dati e analisi offline
+## Data and offline analysis
 
-`data/*.jsonl` sono proiezioni curate, una riga per tentativo in ordine di avvio, con ID locale, modello richiesto, lingua, stato, cifra interpretata o risposta teorica conforme. I registri originali restano nel progetto; qui non si pubblicano thread ID, timestamp assoluti, dettagli di consumo o risposte libere/errori non necessari. La baseline, lo sweep e la teoria restano separati.
+`data/*.jsonl` contains curated rows, one per attempt in launch order, with local ID, requested model, language, status and parsed digit or compliant theoretical answer. Original logs remain in the project; session identifiers, absolute timestamps, usage details and unnecessary free-text responses or errors are not published. Baseline, sweep and theory remain separate. Historical Italian schema values, such as `risposta`, are retained for reproducibility.
 
-Con n validi e n_i uscite della faccia i, la TVD è 1/2 Σ_i |n_i/n - 1/6|. Zero significa esattamente frequenze uniformi nel campione; una sola faccia ha TVD=5/6. Per ciascuna cella lo script mostra conteggi, validi e tentativi, TVD, stato e intervallo estremo per il rapporto di “4” sui tentativi assumendo gli esclusi tutti non-4 o tutti 4. Non è un intervallo di confidenza.
+With n valid responses and n_i observations of face i, TVD = 1/2 Σ_i |n_i/n - 1/6|. Zero means exactly uniform sample frequencies; a single-face distribution has TVD=5/6. For each cell the script reports counts, valid responses, attempts, TVD, status and extreme bounds for the fraction of “4” across all attempts, assigning all excluded outcomes to either non-4 or 4. These are not confidence intervals.
 
-Da questa cartella, con Python 3.10+ e nessuna dipendenza aggiuntiva:
+From this directory, using Python 3.10+ without additional dependencies:
 
 ```sh
 python3 analysis.py
@@ -55,29 +55,29 @@ python3 -m unittest -v test_offline
 python3 analysis.py --conditional-tests
 ```
 
-L'ultimo comando replica i test storici di uniformità multinomiale esatta di Pearson (coda della somma dei quadrati dei conteggi, H0 equiprobabile e IID); confronto IT/EN e coppie identificatore entro lingua via permutazione esatta condizionata ai totali (test richiede scambiabilità). Holm è applicato separatamente a 24, 12, 132 confronti. Questi sono calcoli **subordinati alle assunzioni**: sessioni nuove non escludono un processo latente condiviso, cambiamenti temporali o routing comune. Come controesempio, un servizio potrebbe estrarre un'unica faccia uniforme per un intero blocco e ripeterla: ogni marginale sarebbe uniforme anche se il blocco mostra collasso totale. Non è evidenza che il servizio effettivo faccia ciò. Non significatività IT/EN non dimostra equivalenza.
+The last command reproduces the historical exact multinomial Pearson uniformity tests (tail probability of the sum of squared counts; equiprobable IID null), plus IT/EN and pairwise identifier comparisons within language using exact permutation conditional on the totals (requires exchangeability). Holm correction is applied separately to 24, 12 and 132 comparisons. These calculations are **conditional on their assumptions**: fresh sessions do not rule out a shared latent process, temporal changes or shared routing. For example, a service could draw one uniform face for an entire block and repeat it: individual marginal distributions would be uniform despite complete within-block collapse. This is not evidence that the actual service behaves this way. Non-significance of IT/EN does not establish equivalence.
 
-In tutte le 24 celle sono presenti 120 esiti validi; tutte le sette eccezioni appartengono a GPT-6.2-Astra (2 italiano e 5 inglese). TVD condizionali circa 0,792–0,833. Le 24 risposte dichiarative esatte non dimostrano che probabilità interne siano calcolate o usate nel compito di simulazione.
+All 24 cells have 120 valid outcomes; all seven exceptions belong to GPT-6.2-Astra (2 Italian, 5 English). Conditional TVD ranges approximately 0.792–0.833. The 24 correct theoretical answers do not establish that the internal probabilities are computed or used during simulation.
 
-## Nuova raccolta: solo se si sceglie di eseguirla
+## New collection: explicitly opt in
 
-`collect.py` non invoca il modello senza il flag esplicito `--run`. Richiede Codex CLI autenticata e consuma quota. Verificare che gli identificatori storici siano accessibili all'utente e documentare eventuali differenze di versione/flag. La replica proposta è seriale, usa 1,05 s di pausa, 85 s di timeout, ordine casuale fisso e **numero prefissato di tentativi per cella senza rimpiazzo**, non l'originale raccolta di validi o la regola di arresto sequenziale. Rilevamento esplicito di blocchi di servizio/rerouting noto; l'analisi va interpretata con eventuali tentativi abortiti. Non controlliamo routing, temperatura né seed effettivo. Non si può garantire lo stesso esito del servizio storico.
+`collect.py` does not invoke a model without explicit `--run`. It requires an authenticated Codex CLI and consumes quota. Check whether historical identifiers remain available and document version/flag differences. The proposed replication runs sequentially with a 1.05-second pause, 85-second timeout, fixed randomized order and a **fixed number of attempts per cell without replacement**, not the original valid-response target or sequential stopping rule. It detects known service blocks/rerouting; account for aborts in the analysis. Routing, temperature and actual sampling seed are uncontrolled. Historical behavior is not guaranteed.
 
 ```sh
-# stampa il piano, nessuna chiamata
+# Print the plan; no model calls
 python3 collect.py --stage baseline --attempts-per-cell 120
 
-# esempi espliciti, directory nuove, NON eseguire durante i test
+# Explicit examples, new directories; DO NOT execute during testing
 python3 collect.py --stage baseline --attempts-per-cell 120 --run --out runs/baseline-01
 python3 collect.py --stage sweep --attempts-per-cell 120 --run --out runs/sweep-01
 python3 collect.py --stage theory --attempts-per-cell 1 --run --out runs/theory-01
 
-# analisi offline delle repliche separate
+# Offline analysis of separate replication
 python3 analysis.py --data runs/sweep-01
 ```
 
-Se Codex non è nel PATH, passare `--codex /path/to/codex`. Si può circoscrivere il confronto con `--models gpt-6.3-astra`. Non effettuare push automatici dei log. I nuovi log pubblicabili vanno sempre rivisti prima della condivisione. La teoria, in particolare, è una domanda separata e non fa parte dei denominatori delle simulazioni.
+If Codex is not on PATH, pass `--codex /path/to/codex`. Restrict comparisons with `--models gpt-6.3-astra`. Do not automatically push logs; review any new publication candidate before sharing. Theory is a separate question, excluded from simulation denominators.
 
-## Legame con il progetto
+## Connection to the project
 
-Questo pilota motiva due filoni: una moneta con mappe scambiate per distinguere simbolo/faccia, e urne con transizioni di stato per distinguere la risposta più probabile dalle frequenze della distribuzione. Non è una scoperta nuova generale; costituisce un controllo iniziale sul sistema sperimentato. I test delle urne successive e la revisione avversariale sono documentati in cartelle indipendenti.
+This pilot motivates a coin experiment with swapped mappings to distinguish symbol and face, and urn experiments with state transitions to distinguish the most probable answer from distributional frequencies. It is not a generally novel discovery; it establishes an initial control on the tested system. The subsequent urn experiments and adversarial review are documented separately.

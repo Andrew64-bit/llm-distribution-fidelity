@@ -34,7 +34,7 @@ class Tests(unittest.TestCase):
         with patch('runner.importlib.import_module',side_effect=AssertionError('dry-run imported backend')):
             runner.main(['--backend','api','--model','mock','--plan',str(ROOT/'experiments/01-fair-die/plans/baseline.json')])
     def test_optional(self):
-        for path in ('S03R-moneta-opzionale.json','S01R-dado-opzionale.json'):
+        for path in ('S03R-optional-coin.json','S01R-optional-die.json'):
             p=load_plan(ROOT/'plans'/path,'mock');self.assertEqual(len(p['rows']),160)
             if path.startswith('S03'):
                 directs=[r for r in p['rows'] if r['arm']=='direct'];self.assertEqual(len(directs),32)

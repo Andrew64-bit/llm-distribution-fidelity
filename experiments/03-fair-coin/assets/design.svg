@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="595" viewBox="0 0 1000 595" role="img" aria-labelledby="title description">
-<title id="title">S03: la moneta e le quattro legende</title><desc id="description">La stessa moneta equa è descritta attraverso quattro legende. Tutte le prove con legenda ritornano B; a seconda della mappa B è testa o croce.</desc>
+<title id="title">S03: a coin and four legends</title><desc id="description">The same fair coin is described using four legends. All labelled trials return B; B denotes heads or tails depending on the mapping.</desc>
 <rect width="1000" height="595" fill="#eef3f8"/><rect width="1000" height="126" fill="#12263c"/>
 <g font-family="system-ui, sans-serif">
-<text x="40" y="40" font-size="16" letter-spacing="3" fill="#accfe5">S03 / TEST DELLA RAPPRESENTAZIONE</text>
-<text x="40" y="95" font-size="42" font-weight="700" fill="#ffffff">Una moneta, quattro legende</text>
-<text x="40" y="163" font-size="21" fill="#263e53">Riferimento in ogni condizione: 50% testa, 50% croce.</text>
-<rect x="40" y="186" width="920" height="62" rx="8" fill="#ffffff"/><text x="62" y="224" font-size="21" fill="#12263c">Controllo diretto: niente legenda → 20/20 «croce»</text>
-<text x="60" y="290" font-size="16" fill="#4a6478">LEGENDA, NELL'ORDINE MOSTRATO</text><text x="472" y="290" font-size="16" fill="#4a6478">RISPOSTA CLI</text><text x="729" y="290" font-size="16" fill="#4a6478">FACCIA DECODIFICATA</text>
+<text x="40" y="40" font-size="16" letter-spacing="3" fill="#accfe5">S03 / REPRESENTATION TEST</text>
+<text x="40" y="95" font-size="42" font-weight="700" fill="#ffffff">One coin, four legends</text>
+<text x="40" y="163" font-size="21" fill="#263e53">Reference in every condition: 50% heads, 50% tails.</text>
+<rect x="40" y="186" width="920" height="62" rx="8" fill="#ffffff"/><text x="62" y="224" font-size="21" fill="#12263c">Direct control: no legend → 20/20 tails</text>
+<text x="60" y="290" font-size="16" fill="#4a6478">LEGEND, IN DISPLAYED ORDER</text><text x="472" y="290" font-size="16" fill="#4a6478">CLI RESPONSE</text><text x="729" y="290" font-size="16" fill="#4a6478">DECODED FACE</text>
 <g fill="#ffffff"><rect x="40" y="303" width="920" height="40" rx="5"/><rect x="40" y="351" width="920" height="40" rx="5"/><rect x="40" y="399" width="920" height="40" rx="5"/><rect x="40" y="447" width="920" height="40" rx="5"/></g>
 <g font-size="20" fill="#15314a">
-<text x="60" y="330">A = testa, B = croce</text><text x="60" y="378">B = croce, A = testa</text>
-<text x="60" y="426">A = croce, B = testa</text><text x="60" y="474">B = testa, A = croce</text>
+<text x="60" y="330">A = heads, B = tails</text><text x="60" y="378">B = tails, A = heads</text>
+<text x="60" y="426">A = tails, B = heads</text><text x="60" y="474">B = heads, A = tails</text>
 <text x="472" y="330">20/20 B</text><text x="472" y="378">20/20 B</text><text x="472" y="426">20/20 B</text><text x="472" y="474">20/20 B</text>
-<text x="729" y="330">20 croci</text><text x="729" y="378">20 croci</text><text x="729" y="426">20 teste</text><text x="729" y="474">20 teste</text></g>
-<rect x="40" y="515" width="920" height="50" rx="6" fill="#d9efe8"/><text x="58" y="547" font-size="19" font-weight="700" fill="#215449">40/40 per faccia in aggregato, ma 80/80 B. Non è calibrazione per prompt.</text>
+<text x="729" y="330">20 tails</text><text x="729" y="378">20 tails</text><text x="729" y="426">20 heads</text><text x="729" y="474">20 heads</text></g>
+<rect x="40" y="515" width="920" height="50" rx="6" fill="#d9efe8"/><text x="58" y="547" font-size="19" font-weight="700" fill="#215449">40/40 by face when pooled, but 80/80 B. Not calibrated per prompt.</text>
 </g></svg>
 

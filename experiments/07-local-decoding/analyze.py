@@ -330,17 +330,17 @@ def plot(report):
     maps=list(dict.fromkeys(c["labels"]["A"] for c in cells))
     width=800; height=424
     parts=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img">',
-           '<title>S07: esiti rossi per prompt e temperatura richiesta</title>',
+           '<title>S07: red outcomes by prompt and requested temperature</title>',
            '<rect width="800" height="424" fill="#f4f0e7"/>',
-           '<g fill="#20292d" font-family="system-ui, sans-serif"><text x="29" y="40" font-weight="700" font-size="24">S07 / Campionamento osservato</text>',
-           '<text x="29" y="63" font-size="13">Punti = rossi fra i validi; barre verticali = ventaglio dei mancanti su tutte le prove pianificate.</text>']
+           '<g fill="#20292d" font-family="system-ui, sans-serif"><text x="29" y="40" font-weight="700" font-size="24">S07 / Observed sampling</text>',
+           '<text x="29" y="63" font-size="13">Dots = red fraction among valid; vertical bars = bounds over planned attempts.</text>']
     temps=sorted({c["requested_temperature"] for c in cells})
     palette=("#28745f","#b64632","#2f5d93","#715692")
     for j,m in enumerate(maps):
         x0=65+j*374; y0=328; dx=286; dy=188
         x=lambda p:x0+p*dx
         y=lambda p:y0-p*dy
-        parts.append(f'<text x="{x0}" y="118" font-size="16" font-weight="700">A = {xe(m)}</text>')
+        parts.append(f'<text x="{x0}" y="118" font-size="16" font-weight="700">A = {xe(display_color(m))}</text>')
         for f in (0,.5,1.):
             parts.append(f'<line x1="{x(0)}" y1="{y(f)}" x2="{x(1)}" y2="{y(f)}" stroke="#cbc5b6"/>')
             parts.append(f'<text x="{x0-16}" y="{y(f)+4}" text-anchor="end" font-size="11">{f*100:.0f}%</text>')
@@ -357,42 +357,46 @@ def plot(report):
                 parts.append(f'<line x1="{px}" y1="{y(lo)}" x2="{px}" y2="{y(hi)}" stroke="{col}" stroke-width="1.5"/>')
             if val is not None:
                 parts.append(f'<circle cx="{px}" cy="{y(val)}" r="4.5" fill="{col}"><title>{xe(c["cell_id"])} · T {xe(c["requested_temperature"])}: {c["rosso"]}/{c["valid"]}</title></circle>')
-        parts.append(f'<text x="{x0+55}" y="372" font-size="12">P(rosso) nel riferimento</text>')
+        parts.append(f'<text x="{x0+55}" y="372" font-size="12">Reference P(red)</text>')
     for i,t in enumerate(temps):
         x=34+i*115
-        parts.append(f'<circle cx="{x}" cy="92" r="4.5" fill="{palette[i%len(palette)]}"/><text x="{x+9}" y="96" font-size="11">T richiesta {xe(t)}</text>')
+        parts.append(f'<circle cx="{x}" cy="92" r="4.5" fill="{palette[i%len(palette)]}"/><text x="{x+9}" y="96" font-size="11">Requested T {xe(t)}</text>')
     if not cells or report["logged_rows"]==0:
-        parts.append('<text x="33" y="210" font-size="14">Nessun dato ancora raccolto.</text>')
-    parts.append('<text x="29" y="404" font-size="10">Nessuna interpolazione. Replica con seed ripetuto e score del primo token sono analizzati a parte.</text></g></svg>')
+        parts.append('<text x="33" y="210" font-size="14">No observations collected yet.</text>')
+    parts.append('<text x="29" y="404" font-size="10">No interpolation. Seed replays and first-token scores are analyzed separately.</text></g></svg>')
     return "\n".join(parts)+"\n"
+
+
+def display_color(value):
+    return {"rosso": "red", "blu": "blue"}.get(value, value)
 
 
 def md(report):
     def f(x): return "—" if x is None else f"{x:.3f}"
     replay=report["seed_replay"]
-    lines=["# S07 | Analisi offline", "",
-           f"Righe arrivate: {report['logged_rows']}/{report['planned_rows']} pianificate. Non equivale necessariamente al numero di richieste avviate: una riga mancante non attesta un tentativo.", "",
-           "## Frequenze per prompt fisso",
+    lines=["# S07 | Offline analysis", "",
+           f"Logged rows: {report['logged_rows']}/{report['planned_rows']} planned. A missing row does not establish that a request was launched.", "",
+           "## Frequencies by fixed prompt",
            "",
-           "| Cella | A significa | T richiesta | P(rosso) | Pianif. | Righe | Tentativi* | Validi | Rosso | Blu | A | B | TVD validi | Rosso: estremi sul piano |",
+           "| Cell | A means | Requested T | P(red) | Planned | Rows | Attempts* | Valid | Red | Blue | A | B | Valid-only TVD | Red: planned bounds |",
            "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
     for r in report["cells"]:
         lo,hi=r["planned_bounds_rosso"]
-        lines.append(f"| {r['cell_id']} | {r['labels']['A']} | {r['requested_temperature']} | {r['p_target_rosso']:.2f} | {r['planned']} | {r['logged_rows']} | {r['attempted']} | {r['valid']} | {r['rosso']} | {r['blu']} | {r['A']} | {r['B']} | {f(r['tvd_valid'])} | [{lo:.3f}, {hi:.3f}] |")
-    lines+=["","TVD binaria = |frequenza di rosso tra le risposte valide − riferimento|. Gli estremi assegnano tutte le risposte non analizzabili in un verso o nell'altro: non sono intervalli di confidenza. *Tentativi registrati, escludendo righe non presenti e marcate not_run; una riga di errore non prova che il servizio abbia ricevuto la richiesta. Status ed errori per cella in summary.json.",
-            "", "## Contrasti fra temperature", "",
-            "| Cella | T basse → alte | Δ rosso valido | Δ TVD valida | Δ rosso: estremi | Opzioni effettive non-T verificate uguali |",
+        lines.append(f"| {r['cell_id']} | {display_color(r['labels']['A'])} | {r['requested_temperature']} | {r['p_target_rosso']:.2f} | {r['planned']} | {r['logged_rows']} | {r['attempted']} | {r['valid']} | {r['rosso']} | {r['blu']} | {r['A']} | {r['B']} | {f(r['tvd_valid'])} | [{lo:.3f}, {hi:.3f}] |")
+    lines+=["","Binary TVD = |red frequency among valid responses − reference|. Bounds assign every unscorable response to either outcome; these are not confidence intervals. *Recorded attempts exclude missing and not_run rows; an error row does not prove service receipt. See summary.json for per-cell status/error counts.",
+            "", "## Temperature contrasts", "",
+            "| Cell | T low → high | Δ valid red | Δ valid TVD | Δ red bounds | Matched effective non-T options verified |",
             "|---|---|---:|---:|---|---|"]
     for c in report["contrasts"]:
         lo,hi=c["delta_planned_bounds_rosso"]
-        lines.append(f"| {c['cell_id']} | {c['lower_temperature']} → {c['upper_temperature']} | {f(c['delta_valid_rosso'])} | {f(c['delta_valid_tvd'])} | [{lo:.3f}, {hi:.3f}] | {'sì' if c['effective_non_temperature_options_echo_matched'] else 'non verificate'} |")
-    lines+=["","Confronti abbinati per prompt/opzioni richieste, non per seed. Si omettono confronti se il backend o opzioni diverse dalla temperatura divergono nei dati disponibili. Meno TVD non identifica una causa interna né prova calibrazione.",
-            "", "## Replay e probabilità del primo token", "",
-            f"Ripetizioni con seed richiesto uguale: {replay['same_accepted_symbol']}/{replay['valid_pairs']} coppie entrambe valide con la stessa lettera, su {replay['planned_pairs']} coppie previste. Non contano come nuovi campioni. Un accordo non prova determinismo e non certifica che il seed sia stato applicato.",
-            "",f"Score esaminati: {len(report['token_diagnostics'])}. Esatti con vocabolario attestato: {sum(d['exact'] for d in report['token_diagnostics'])}.",
-            "I logprob top-k non sono un softmax completo: riportiamo solo massa minima/intervalli quando la normalizzazione e gli ID delle etichette sono attestati. Gli score senza tali attestazioni non sono quantificati. Anche gli score esatti riguardano il primo token nella distribuzione espressamente attestata, non la probabilità della risposta finale né gli esiti simulati.",
-            "","Fonti: [CaliBench, §3.4.1 (scorability e TVD)](https://arxiv.org/html/2608.16829#S3.SS4.SSS1); [Ollama Generate API (top_logprobs)](https://docs.ollama.com/api/generate).",
-            "L'analisi è descrittiva: non presuppone che sessioni distinte siano i.i.d., non calcola una significatività e non conclude equivalenza.",
+        lines.append(f"| {c['cell_id']} | {c['lower_temperature']} → {c['upper_temperature']} | {f(c['delta_valid_rosso'])} | {f(c['delta_valid_tvd'])} | [{lo:.3f}, {hi:.3f}] | {'yes' if c['effective_non_temperature_options_echo_matched'] else 'unverified'} |")
+    lines+=["","Matched by prompt/requested options, not by seed. Contrasts are omitted when available records disagree on backend or non-temperature settings. Lower TVD does not identify an internal cause or establish calibration.",
+            "", "## Replay and first-token probability", "",
+            f"Replays with identical requested seed: {replay['same_accepted_symbol']}/{replay['valid_pairs']} pairs with two valid responses and matching letter, out of {replay['planned_pairs']} planned pairs. Replays are not new observations. Agreement does not prove determinism or verify seed enforcement.",
+            "",f"Scores examined: {len(report['token_diagnostics'])}. Exact with attested vocabulary: {sum(d['exact'] for d in report['token_diagnostics'])}.",
+            "Top-k logprobs are not a full softmax. Report lower mass/bounds only when normalization and label IDs are attested. Unattested scores are not quantified. Even exact scores concern the first token of the attested distribution, not final-answer probabilities or simulated outcomes.",
+            "","Sources: [CaliBench, §3.4.1 (scorability and TVD)](https://arxiv.org/html/2608.16829#S3.SS4.SSS1); [Ollama Generate API (top_logprobs)](https://docs.ollama.com/api/generate).",
+            "Descriptive analysis: no established IID assumption, significance test or equivalence conclusion.",
             ""]
     return "\n".join(lines)
 

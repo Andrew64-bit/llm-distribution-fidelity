@@ -5,8 +5,8 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from functools import lru_cache
 
-from test_lingue import test_lingue, holm
-from uniformita import coda_pearson
+from language_comparison import compare_languages, holm
+from exact_uniformity import pearson_tail
 
 HERE = Path(__file__).resolve().parent
 
@@ -32,7 +32,7 @@ def summarize(rows):
     return res
 
 @lru_cache(None)
-def exact_pearson(n,q):return coda_pearson(n,q)/6**n
+def exact_pearson(n,q):return pearson_tail(n,q)/6**n
 
 def comparisons(cells):
     uniform=[]
@@ -43,11 +43,11 @@ def comparisons(cells):
     for model in sorted({k.rsplit('/',1)[0] for k in cells}):
         k,l=f'{model}/it',f'{model}/en'
         if k in cells and l in cells and all(cells[x]['valid'] for x in (k,l)):
-            tv,p=test_lingue(cells[k]['counts'],cells[l]['counts']);langs.append(dict(model=model,TVD=tv,p=p))
+            tv,p=compare_languages(cells[k]['counts'],cells[l]['counts']);langs.append(dict(model=model,TVD=tv,p=p))
     for language in ('it','en'):
         for (k,v),(l,w) in combinations(sorted(cells.items()),2):
             if k.endswith('/'+language) and l.endswith('/'+language) and v['valid'] and w['valid']:
-                tv,p=test_lingue(v['counts'],w['counts']);pairs.append(dict(group_A=k,group_B=l,TVD=tv,p=p))
+                tv,p=compare_languages(v['counts'],w['counts']);pairs.append(dict(group_A=k,group_B=l,TVD=tv,p=p))
     families={'uniformity':uniform,'IT_EN':langs,'model_labels':pairs}
     for group in families.values():
         for row,adjusted in zip(group,holm(r['p'] for r in group)):row['p_Holm']=adjusted

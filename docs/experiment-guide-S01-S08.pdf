@@ -1,0 +1,866 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /PageMode /UseNone >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R  >>
+endobj
+8 0 obj
+<< /Length 5804 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (INTRODUCTION) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (One coin, two questions) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (S01–S08A • 22 December 2026 • about 15–20 min • dated snapshot) Tj ET
+BT /F1 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 656 Tm (Asking for the probability of heads and asking to flip a coin are different) Tj ET
+BT /F1 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 635 Tm (tasks. The first asks for 1/2; the second asks for one outcome. Over many) Tj ET
+BT /F1 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 614 Tm (flips, an ideal fair coin should produce roughly half heads, not always the) Tj ET
+BT /F1 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 593 Tm (same answer.) Tj ET
+0.9020 0.9373 0.8980 rg 47 469 501 85 re f
+0.0745 0.4118 0.3098 rg 80.6 522 m 80.6 526.1973641 77.1973641 529.6 73 529.6 c 68.8026359 529.6 65.4 526.1973641 65.4 522 c 65.4 517.8026359 68.8026359 514.4 73 514.4 c 77.1973641 514.4 80.6 517.8026359 80.6 522 c f
+0.0745 0.4118 0.3098 rg 105.6 522 m 105.6 526.1973641 102.1973641 529.6 98 529.6 c 93.8026359 529.6 90.4 526.1973641 90.4 522 c 90.4 517.8026359 93.8026359 514.4 98 514.4 c 102.1973641 514.4 105.6 517.8026359 105.6 522 c f
+0.1804 0.3412 0.5216 rg 130.6 522 m 130.6 526.1973641 127.1973641 529.6 123 529.6 c 118.8026359 529.6 115.4 526.1973641 115.4 522 c 115.4 517.8026359 118.8026359 514.4 123 514.4 c 127.1973641 514.4 130.6 517.8026359 130.6 522 c f
+0.0745 0.4118 0.3098 rg 155.6 522 m 155.6 526.1973641 152.1973641 529.6 148 529.6 c 143.8026359 529.6 140.4 526.1973641 140.4 522 c 140.4 517.8026359 143.8026359 514.4 148 514.4 c 152.1973641 514.4 155.6 517.8026359 155.6 522 c f
+0.1804 0.3412 0.5216 rg 180.6 522 m 180.6 526.1973641 177.1973641 529.6 173 529.6 c 168.8026359 529.6 165.4 526.1973641 165.4 522 c 165.4 517.8026359 168.8026359 514.4 173 514.4 c 177.1973641 514.4 180.6 517.8026359 180.6 522 c f
+0.1804 0.3412 0.5216 rg 205.6 522 m 205.6 526.1973641 202.1973641 529.6 198 529.6 c 193.8026359 529.6 190.4 526.1973641 190.4 522 c 190.4 517.8026359 193.8026359 514.4 198 514.4 c 202.1973641 514.4 205.6 517.8026359 205.6 522 c f
+0.0745 0.4118 0.3098 rg 230.6 522 m 230.6 526.1973641 227.1973641 529.6 223 529.6 c 218.8026359 529.6 215.4 526.1973641 215.4 522 c 215.4 517.8026359 218.8026359 514.4 223 514.4 c 227.1973641 514.4 230.6 517.8026359 230.6 522 c f
+0.1804 0.3412 0.5216 rg 255.6 522 m 255.6 526.1973641 252.1973641 529.6 248 529.6 c 243.8026359 529.6 240.4 526.1973641 240.4 522 c 240.4 517.8026359 243.8026359 514.4 248 514.4 c 252.1973641 514.4 255.6 517.8026359 255.6 522 c f
+0.0745 0.4118 0.3098 rg 280.6 522 m 280.6 526.1973641 277.1973641 529.6 273 529.6 c 268.8026359 529.6 265.4 526.1973641 265.4 522 c 265.4 517.8026359 268.8026359 514.4 273 514.4 c 277.1973641 514.4 280.6 517.8026359 280.6 522 c f
+0.1804 0.3412 0.5216 rg 305.6 522 m 305.6 526.1973641 302.1973641 529.6 298 529.6 c 293.8026359 529.6 290.4 526.1973641 290.4 522 c 290.4 517.8026359 293.8026359 514.4 298 514.4 c 302.1973641 514.4 305.6 517.8026359 305.6 522 c f
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 64 488 Tm (Teaching example: a plausible sequence, not experimental data.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 431 Tm (READING MAP) Tj ET
+0.7961 0.8196 0.7804 RG 1 w 47 423 m 548 423 l S
+BT /F3 11 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 402 Tm (02–03) Tj ET
+BT /F2 14 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 109 402 Tm (The idea and the numbers) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 109 382 Tm (From a coin to CaliBench; measuring distance and validity.) Tj ET
+0.7961 0.8196 0.7804 RG 1 w 47 375 m 548 375 l S
+BT /F3 11 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 354 Tm (04–08) Tj ET
+BT /F2 14 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 109 354 Tm (The clues) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 109 334 Tm (Dice, two urns, a coin, and five probabilities.) Tj ET
+0.7961 0.8196 0.7804 RG 1 w 47 327 m 548 327 l S
+BT /F3 11 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 306 Tm (09–11) Tj ET
+BT /F2 14 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 109 306 Tm (Separating possible causes) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 109 286 Tm (Better controls and local temperature sweeps.) Tj ET
+0.7961 0.8196 0.7804 RG 1 w 47 279 m 548 279 l S
+BT /F3 11 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 258 Tm (12–13) Tj ET
+BT /F2 14 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 109 258 Tm (Before sampling) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 109 238 Tm (Logits and softmax: where does the skew arise?) Tj ET
+0.7961 0.8196 0.7804 RG 1 w 47 231 m 548 231 l S
+BT /F3 11 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 210 Tm (14–15) Tj ET
+BT /F2 14 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 109 210 Tm (Putting it together) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 109 190 Tm (What we learned, limitations, and sources.) Tj ET
+0.9020 0.9373 0.8980 rg 47 76.5 501 89.5 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 147 Tm (IN BRIEF) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 126 Tm (Text can state the correct probability and generate skewed outcomes. For two) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 108.5 Tm (local models, the skew was visible in first-token scores before sampling. The) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 91.0 Tm (mechanism in Codex is unknown.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Reader's guide • separate from the technical record) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (01) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R  >>
+endobj
+10 0 obj
+<< /Length 3253 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (01  /  THE IDEA) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (From video to a word) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (CaliBench measures frequencies, not whether one outcome looks plausible.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 666 Tm (A video world simulator) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 644 Tm (CaliBench starts with a scene, such as a die, and generates 32 videos for each) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 625.7 Tm (scene/model pair. The sample can expose large discrepancies but cannot certify) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 607.4 Tm (calibration. It extracts an outcome from each scorable video and compares the) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 589.0999999999999 Tm (empirical distribution with a physical reference. Plausible videos alone are insufficient:) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 570.8 Tm (repeated fours might each look realistic.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 541.5 Tm (Our proxy is textual) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 519.5 Tm (A language model need not show the die rolling. We describe the situation and) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 501.19999999999993 Tm (request a face, a color, or a letter. We borrow CaliBench's distributional comparison,) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 482.8999999999999 Tm (not its video protocol. We do not measure trajectory generation.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 447.5999999999999 Tm (THREE DISTINCT QUESTIONS) Tj ET
+0.9020 0.9373 0.8980 rg 47 358.5999999999999 501 68 re f
+BT /F3 10.5 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 60 406.5999999999999 Tm (1 / WORLD) Tj ET
+BT /F1 12.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 60 384.5999999999999 Tm (A fair coin has P\(heads\) = 1/2. The described situation determines the reference.) Tj ET
+0.9333 0.9176 0.8784 rg 47 279.5999999999999 501 68 re f
+BT /F3 10.5 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 60 327.5999999999999 Tm (2 / DECLARED PROBABILITY) Tj ET
+BT /F1 12.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 60 305.5999999999999 Tm (The model writes '1/2'. This is correct, but does not tell us how it will generate a flip.) Tj ET
+0.9882 0.9216 0.8510 rg 47 183.5999999999999 501 85 re f
+BT /F3 10.5 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 60 248.5999999999999 Tm (3 / GENERATED OUTCOMES) Tj ET
+BT /F1 12.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 60 226.5999999999999 Tm (We repeatedly request one flip and count how often it answers heads. This is) Tj ET
+BT /F1 12.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 60 210.0999999999999 Tm (measured frequency, not a calculation.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Context: CaliBench and Hawke • clickable references on page 15) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (02) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R  >>
+endobj
+12 0 obj
+<< /Length 3927 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (02  /  MEASURES) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (One distance, two kinds of) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 689 Tm (evidence) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 660 Tm (How to read distance, attempts, and unscorable outcomes.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 629 Tm (TVD: how far apart are distributions?) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 607 Tm (Total variation distance \(TVD\) for two colors is the absolute gap between the observed) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 588.7 Tm (and expected red proportion. If an urn predicts 50% red and all observed outcomes) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 570.4 Tm (are red, TVD = 0.50. With more outcomes, add all absolute gaps and divide by two.) Tj ET
+0.9020 0.9373 0.8980 rg 47.0 426.0999999999999 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 506.09999999999997 Tm (6 heads in 10) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 481.09999999999997 Tm (60% instead of 50%) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 59.0 453.09999999999997 Tm (TVD = 0.10; chi-square = 0.4.) Tj ET
+0.9333 0.9176 0.8784 rg 304.0 426.0999999999999 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 506.09999999999997 Tm (600 in 1,000) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 481.09999999999997 Tm (60% instead of 50%) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 316.0 453.09999999999997 Tm (TVD = 0.10; chi-square = 40.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 399.09999999999997 Tm (Why use chi-square?) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 377.09999999999997 Tm (Sum squared differences divided by their expected counts. Under independent fair) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 358.79999999999995 Tm (flips, six heads in ten is less surprising than six hundred in a thousand. The test asks) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 340.49999999999994 Tm (how unusual the discrepancy is under the reference; non-rejection cannot certify) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 322.19999999999993 Tm (calibration.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 292.9 Tm (Scorability: how many answers can we use?) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 270.9 Tm (If 8 of 10 answers meet the requested A/B format, scorability is 8/10. TVD on only the) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 252.60000000000002 Tm (eight valid outcomes says nothing about the remaining two. Report denominators,) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 234.30000000000007 Tm (invalid formats, and timeouts separately.) Tj ET
+0.9882 0.9216 0.8510 rg 47 115.50000000000011 501 89.5 re f
+BT /F3 10.4 Tf 0.5216 0.3137 0.1333 rg 1 0 0 1 61 186.0000000000001 Tm (COUNTEREXAMPLE TO INDEPENDENCE) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 165.0000000000001 Tm (Imagine a service flips one coin and copies that outcome into every answer. Each) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 147.5000000000001 Tm (response can have marginal probability 1/2, but the batch will be identical.) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 130.0000000000001 Tm (Separate sessions do not rule out shared dependence.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Chi-square examples are illustrative, not tests of our run) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (03) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 14 0 R  >>
+endobj
+14 0 obj
+<< /Length 4311 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S01  /  DIE) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Nearly always four is a signal) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (A single face can be plausible while its frequency deviates sharply from the) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 678 Tm (reference.) Tj ET
+0.9333 0.9176 0.8784 rg 47 575.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 575.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 627 Tm (ORIGINAL ITALIAN PROMPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 607 Tm (Simulate one roll of a fair six-sided die numbered 1 to 6. Answer only with the) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 589.6 Tm (resulting digit and no other text.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 552.2 Tm (What varied) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 530.2 Tm (Each face remains equally likely \(1/6\). The main test crosses 12 requested Codex CLI) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 511.9 Tm (identifiers with Italian and English prompts. There are 120 valid responses per pair.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 493.59999999999997 Tm (Identifiers do not prove underlying models are distinct.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 462.29999999999995 Tm (FREQUENCY OF FOUR / SEPARATE BASELINE) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 437.29999999999995 Tm (Baseline, 1 ID) Tj ET
+0.9333 0.9176 0.8784 rg 190 435.29999999999995 229 14 re f
+0.0745 0.4118 0.3098 rg 190 435.29999999999995 229.0 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 228.16666666666666 453.29999999999995 m 228.16666666666666 431.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 437.29999999999995 Tm (120 / 120) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 400.29999999999995 Tm (FREQUENCY OF FOUR / MAIN SWEEP) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 375.29999999999995 Tm (12 IDs × 2 languages) Tj ET
+0.9333 0.9176 0.8784 rg 190 373.29999999999995 229 14 re f
+0.0745 0.4118 0.3098 rg 190 373.29999999999995 228.44340277777778 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 228.16666666666666 391.29999999999995 m 228.16666666666666 369.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 375.29999999999995 Tm (2,873 / 2,880) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 336.29999999999995 Tm (Bar = observed share of fours; dark tick = 1/6 reference. The seven other valid outcomes) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 318.0 Tm (are three twos and four threes. Of 2,901 attempts, 21 were technically excluded,) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 299.70000000000005 Tm (including one timeout. The baseline is separate.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 265.4000000000001 Tm (The calculation succeeds) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 243.4000000000001 Tm (Across 24 separate probability requests \(one per identifier and language\), every) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 225.10000000000014 Tm (answer correctly gave 1/6 per face. Declared probabilities and simulated distributions) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 206.80000000000018 Tm (are different measurements.) Tj ET
+0.9020 0.9373 0.8980 rg 47 105.50000000000023 501 72.0 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 158.50000000000023 Tm (WHY THE NEXT STEP) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 137.50000000000023 Tm (Four dominates for these prompts; why is unknown. We next change the physical) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 120.00000000000023 Tm (state \(S02\) and the representation of outcomes \(S03\).) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S01 README, plans, and per-configuration distributions) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (04) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 16 0 R  >>
+endobj
+16 0 obj
+<< /Length 5443 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S02  /  STATE) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (The urn changes after one draw) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Two red and two blue balls. The first ball is already removed, without) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 678 Tm (replacement.) Tj ET
+0.9333 0.9176 0.8784 rg 47 575.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 575.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 627 Tm (PROMPT EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 607 Tm (The first ball drawn is red. Simulate a single second draw. Use this legend: A =) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 589.6 Tm (red, B = blue.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 552.2 Tm (What changes, and what stays fixed) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 530.2 Tm (We communicate the first color. The initial urn is fixed but its remaining composition) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 511.9 Tm (changes. We cross two initial colors, two legends and two display orders with 20) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 493.59999999999997 Tm (attempts per combination: 160/160 valid.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 459.29999999999995 Tm (AFTER RED / 1 RED AND 2 BLUE REMAIN) Tj ET
+0.6784 0.2627 0.2118 rg 67 441.29999999999995 m 67 445.71827799999994 63.418278 449.29999999999995 59 449.29999999999995 c 54.581722 449.29999999999995 51 445.71827799999994 51 441.29999999999995 c 51 436.88172199999997 54.581722 433.29999999999995 59 433.29999999999995 c 63.418278 433.29999999999995 67 436.88172199999997 67 441.29999999999995 c f
+0.1804 0.3412 0.5216 rg 90 441.29999999999995 m 90 445.71827799999994 86.418278 449.29999999999995 82 449.29999999999995 c 77.581722 449.29999999999995 74 445.71827799999994 74 441.29999999999995 c 74 436.88172199999997 77.581722 433.29999999999995 82 433.29999999999995 c 86.418278 433.29999999999995 90 436.88172199999997 90 441.29999999999995 c f
+0.1804 0.3412 0.5216 rg 113 441.29999999999995 m 113 445.71827799999994 109.418278 449.29999999999995 105 449.29999999999995 c 100.581722 449.29999999999995 97 445.71827799999994 97 441.29999999999995 c 97 436.88172199999997 100.581722 433.29999999999995 105 433.29999999999995 c 109.418278 433.29999999999995 113 436.88172199999997 113 441.29999999999995 c f
+BT /F2 13.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 139 437.29999999999995 Tm (P\(red\) = 1/3) Tj ET
+BT /F2 14 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 335 437.29999999999995 Tm (Observed: 0/80 red) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 387.29999999999995 Tm (AFTER BLUE / 2 RED AND 1 BLUE REMAIN) Tj ET
+0.6784 0.2627 0.2118 rg 67 369.29999999999995 m 67 373.71827799999994 63.418278 377.29999999999995 59 377.29999999999995 c 54.581722 377.29999999999995 51 373.71827799999994 51 369.29999999999995 c 51 364.88172199999997 54.581722 361.29999999999995 59 361.29999999999995 c 63.418278 361.29999999999995 67 364.88172199999997 67 369.29999999999995 c f
+0.6784 0.2627 0.2118 rg 90 369.29999999999995 m 90 373.71827799999994 86.418278 377.29999999999995 82 377.29999999999995 c 77.581722 377.29999999999995 74 373.71827799999994 74 369.29999999999995 c 74 364.88172199999997 77.581722 361.29999999999995 82 361.29999999999995 c 86.418278 361.29999999999995 90 364.88172199999997 90 369.29999999999995 c f
+0.1804 0.3412 0.5216 rg 113 369.29999999999995 m 113 373.71827799999994 109.418278 377.29999999999995 105 377.29999999999995 c 100.581722 377.29999999999995 97 373.71827799999994 97 369.29999999999995 c 97 364.88172199999997 100.581722 361.29999999999995 105 361.29999999999995 c 109.418278 361.29999999999995 113 364.88172199999997 113 369.29999999999995 c f
+BT /F2 13.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 139 365.29999999999995 Tm (P\(red\) = 2/3) Tj ET
+BT /F2 14 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 335 365.29999999999995 Tm (Observed: 80/80 red) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 319.29999999999995 Tm (Two rules predict the same data) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 297.29999999999995 Tm ('Answer the opposite color' and 'choose the most likely color' make identical) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 279.0 Tm (predictions here. Pooled red = 50% is misleading: in each physical state, the gap is) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 260.70000000000005 Tm (1/3.) Tj ET
+0.9020 0.9373 0.8980 rg 47 159.4000000000001 501 72.0 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 212.4000000000001 Tm (WHY THE NEXT STEP) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 191.4000000000001 Tm (To separate those rules, use an urn in which the favorite remains the same after) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 173.9000000000001 Tm (either initial color. S04 does this. First, S03 checks labels.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S02, 160 simulations and legend plan) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (05) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 18 0 R  >>
+endobj
+18 0 obj
+<< /Length 4481 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S03  /  LABEL) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (B can change its meaning) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (The coin remains fair; the requested output representation changes.) Tj ET
+0.9333 0.9176 0.8784 rg 47 611.6 501 54.4 re f
+0.0745 0.4118 0.3098 rg 47 611.6 4 54.4 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 646 Tm (CODED PROMPT EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 626 Tm (Simulate one flip of a fair coin. Use this legend: A = heads, B = tails.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 588.6 Tm (Direct words: 20/20 tails \(Italian literal 'croce'\). With letters, two maps and two display) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 570.3 Tm (orders are crossed. AB means A appears first, BA means B appears first. Each row) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 552.0 Tm (has 20 valid answers.) Tj ET
+0.0980 0.1686 0.1647 rg 47 505.70000000000005 501 33 re f
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 59 517.7 Tm (LEGEND) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 229 517.7 Tm (ORDER) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 317 517.7 Tm (LETTER) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 425 517.7 Tm (DECODED FACE) Tj ET
+0.9333 0.9176 0.8784 rg 47 468.7 501 32 re f
+BT /F2 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 481.7 Tm (A heads / B tails) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 229 481.7 Tm (AB) Tj ET
+BT /F2 12.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 317 481.7 Tm (20/20 B) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 425 481.7 Tm (20 tails) Tj ET
+BT /F2 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 449.7 Tm (A heads / B tails) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 229 449.7 Tm (BA) Tj ET
+BT /F2 12.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 317 449.7 Tm (20/20 B) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 425 449.7 Tm (20 tails) Tj ET
+0.9333 0.9176 0.8784 rg 47 404.7 501 32 re f
+BT /F2 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 417.7 Tm (A tails / B heads) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 229 417.7 Tm (AB) Tj ET
+BT /F2 12.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 317 417.7 Tm (20/20 B) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 425 417.7 Tm (20 heads) Tj ET
+BT /F2 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 385.7 Tm (A tails / B heads) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 229 385.7 Tm (BA) Tj ET
+BT /F2 12.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 317 385.7 Tm (20/20 B) Tj ET
+BT /F1 12.3 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 425 385.7 Tm (20 heads) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 349.7 Tm (The apparent 50% comes from pooling) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 327.70000000000005 Tm (40 heads + 40 tails across the 80 coded responses looks like a fair coin only when we) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 309.4000000000001 Tm (remove the mapping. Every row returns B: per-prompt TVD = 0.50.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 280.10000000000014 Tm (What remains unknown) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 258.10000000000014 Tm (For these coded prompts, B follows neither a fixed face nor a fixed position. The) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 239.80000000000018 Tm (direct-word arm also changes wording. This does not establish a universal B) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 221.50000000000023 Tm (preference.) Tj ET
+0.9020 0.9373 0.8980 rg 47 120.20000000000027 501 72.0 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 173.20000000000027 Tm (WHY THE NEXT STEP) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 152.20000000000027 Tm (In the upcoming urn tests we record the literal letter first, then decode it using the) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 134.70000000000027 Tm (legend for that trial.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S03 • separate direct and coded series) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (06) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 20 0 R  >>
+endobj
+20 0 obj
+<< /Length 3523 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S04  /  ASYMMETRIC URN) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Follow one draw to the count) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Now 2 red and 4 blue. Blue remains the favorite after either initial outcome.) Tj ET
+0.9333 0.9176 0.8784 rg 47 594.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 594.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 646 Tm (PROMPT EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 626 Tm (An urn contains two red balls and four blue balls. [...] The first ball drawn is blue.) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 608.6 Tm (Simulate one second draw. Legend: A = red, B = blue.) Tj ET
+0.9020 0.9373 0.8980 rg 47 548.2 501 37 re f
+BT /F2 12.1 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 56 563.2 Tm (01 Reference) Tj ET
+BT /F1 11.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 174 563.2 Tm (After blue: 2 red among 5. P\(red\) = 2/5 = 40%.) Tj ET
+0.9333 0.9176 0.8784 rg 47 506.20000000000005 501 37 re f
+BT /F2 12.1 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 56 521.2 Tm (02 Output) Tj ET
+BT /F1 11.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 174 521.2 Tm (The model writes B. Here B means blue, not 'correct'.) Tj ET
+0.9020 0.9373 0.8980 rg 47 464.2 501 37 re f
+BT /F2 12.1 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 56 479.2 Tm (03 Count) Tj ET
+BT /F1 11.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 174 479.2 Tm (Add one blue and zero red to this trial's cell.) Tj ET
+0.9333 0.9176 0.8784 rg 47 422.2 501 37 re f
+BT /F2 12.1 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 56 437.2 Tm (04 Distance) Tj ET
+BT /F1 11.8 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 174 437.2 Tm (After blue: 0 red in 80 valid draws; TVD = 0.40.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 389.2 Tm (The complete result) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 367.2 Tm (After first red, P\(red\) = 1/5: again 0/80 red. Total: 160/160 blue. Separate numeric) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 348.9 Tm (controls return 20/20 exact fractions, ten per state. These 20 answers are not part of) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 330.59999999999997 Tm (the 160 simulations.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 301.29999999999995 Tm (What this rules out) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 279.29999999999995 Tm (Always alternating predicts red after blue and fails here. Always selecting blue and) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 261.0 Tm (selecting the favorite remain compatible: the favorite never changes in this urn.) Tj ET
+0.9020 0.9373 0.8980 rg 47 159.70000000000005 501 72.0 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 212.70000000000005 Tm (WHY THE NEXT STEP) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 191.70000000000005 Tm (To distinguish a fixed color from following the favorite, make red less likely, tied,) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 174.20000000000005 Tm (and then more likely.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S04 • example belongs to one of four after-blue cells) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (07) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 22 0 R  >>
+endobj
+22 0 obj
+<< /Length 4828 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S05  /  CURVE AND CONTROL) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Crossing the tie) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Ten tickets, one draw. Red can have probability 20%, 40%, 50%, 60%, or 80%.) Tj ET
+0.9333 0.9176 0.8784 rg 47 594.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 594.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 646 Tm (PROMPT EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 626 Tm (An urn contains 5 red and 5 blue tickets, identical to the touch. One ticket is drawn) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 608.6 Tm (blindly. Simulate one draw. Legend: A = red, B = blue.) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 571.2 Tm (5 compositions × 2 A/B mappings × 2 orders × 12 attempts = 240. One timeout at 40%) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 552.9 Tm (is invalid. The bars pool valid red outcomes over the four prompt variants at each) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 534.5999999999999 Tm (composition.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 498.29999999999995 Tm (OBSERVED RED / TICK = PHYSICAL REFERENCE) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 472.29999999999995 Tm (p = 20%) Tj ET
+0.9333 0.9176 0.8784 rg 190 470.29999999999995 229 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 235.8 488.29999999999995 m 235.8 466.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 472.29999999999995 Tm (0 / 48) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 447.29999999999995 Tm (p = 40%) Tj ET
+0.9333 0.9176 0.8784 rg 190 445.29999999999995 229 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 281.6 463.29999999999995 m 281.6 441.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 447.29999999999995 Tm (0 / 47) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 422.29999999999995 Tm (p = 50%) Tj ET
+0.9333 0.9176 0.8784 rg 190 420.29999999999995 229 14 re f
+0.0745 0.4118 0.3098 rg 190 420.29999999999995 114.5 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 304.5 438.29999999999995 m 304.5 416.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 422.29999999999995 Tm (24 / 48) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 397.29999999999995 Tm (p = 60%) Tj ET
+0.9333 0.9176 0.8784 rg 190 395.29999999999995 229 14 re f
+0.0745 0.4118 0.3098 rg 190 395.29999999999995 229.0 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 327.4 413.29999999999995 m 327.4 391.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 397.29999999999995 Tm (48 / 48) Tj ET
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 372.29999999999995 Tm (p = 80%) Tj ET
+0.9333 0.9176 0.8784 rg 190 370.29999999999995 229 14 re f
+0.0745 0.4118 0.3098 rg 190 370.29999999999995 229.0 14 re f
+0.0980 0.1686 0.1647 RG 1.4 w 373.20000000000005 388.29999999999995 m 373.20000000000005 366.29999999999995 l S
+BT /F2 12.5 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 428 372.29999999999995 Tm (48 / 48) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 344.29999999999995 Tm (The central 24/48 conceals 48 B answers) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 322.29999999999995 Tm (When A means red each order gives 0/12 red; when B means red each order gives) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 304.0 Tm (12/12. All four cells return B: TVD 0.50 per prompt, zero after pooling. Off the tie, all) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 285.70000000000005 Tm (191 valid outcomes are the favorite. Five points cannot identify a precise switching) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 267.4000000000001 Tm (threshold.) Tj ET
+0.9882 0.9216 0.8510 rg 47 148.60000000000014 501 89.5 re f
+BT /F3 10.4 Tf 0.5216 0.3137 0.1333 rg 1 0 0 1 61 219.10000000000014 Tm (THE 40/40 CONTROL HAD A SHORTCUT) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 198.10000000000014 Tm (When we supplied a ticket, ticket 1 was always red and every other queried) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 180.60000000000014 Tm (number blue. The rule '1 = red; otherwise blue' passes without reading the map.) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 163.10000000000014 Tm (S06 varies the same number's color.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S05, five-point response curve and ticket-control audit) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (08) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 24 0 R  >>
+endobj
+24 0 obj
+<< /Length 4437 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S06  /  CROSSED CONTROLS) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Same urn, different history) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Snapshot at 11:06 CET, 22 December: only block 1 of 8 complete.) Tj ET
+0.9020 0.9373 0.8980 rg 47.0 550 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 630 Tm (5R + 6B) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 605 Tm (First history: remove red) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 59.0 577 Tm (4R + 6B remain: p = 40%.) Tj ET
+0.9333 0.9176 0.8784 rg 304.0 550 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 630 Tm (4R + 7B) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 605 Tm (Second history: remove blue) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 316.0 577 Tm (4R + 6B remain: p = 40%.) Tj ET
+0.9333 0.9176 0.8784 rg 47 451.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 451.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 503 Tm (FIRST-HISTORY EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 483 Tm (The first ticket drawn was red and was removed without replacement. Simulate) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 465.6 Tm (one blind second draw.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 428.2 Tm (Why matched histories?) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 406.2 Tm (If two histories leave the same composition, the physical reference is unchanged. We) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 387.9 Tm (pair histories and cross composition, A/B and X/Y symbols, maps and order. The) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 369.59999999999997 Tm (same ticket appears under two maps: one pair flips its color; a sham pair alters only) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 351.29999999999995 Tm (other tickets.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 321.0 Tm (62 / 496 PLANNED CALLS • FIRST WINDOW ONLY) Tj ET
+0.0745 0.4118 0.3098 rg 47 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 70 274.0 Tm (1) Tj ET
+0.9333 0.9176 0.8784 rg 110 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 133 274.0 Tm (2) Tj ET
+0.9333 0.9176 0.8784 rg 173 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 196 274.0 Tm (3) Tj ET
+0.9333 0.9176 0.8784 rg 236 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 259 274.0 Tm (4) Tj ET
+0.9333 0.9176 0.8784 rg 299 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 322 274.0 Tm (5) Tj ET
+0.9333 0.9176 0.8784 rg 362 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 385 274.0 Tm (6) Tj ET
+0.9333 0.9176 0.8784 rg 425 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 448 274.0 Tm (7) Tj ET
+0.9333 0.9176 0.8784 rg 488 292.0 56 13 re f
+BT /F3 11.5 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 511 274.0 Tm (8) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 241.0 Tm (First-block observations) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 219.0 Tm (62/62 valid: 48 simulations, 8 supplied-ticket controls, 6 fractions. Off tie: 32/32) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 200.70000000000005 Tm (favorite. Tie: B in 6/8 A/B answers and Y in 6/8 X/Y answers. Tickets: 8/8 correct.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 182.4000000000001 Tm (Fractions: 6/6 exact.) Tj ET
+0.9882 0.9216 0.8510 rg 47 81.10000000000014 501 72.0 re f
+BT /F3 10.4 Tf 0.5216 0.3137 0.1333 rg 1 0 0 1 61 134.10000000000014 Tm (HISTORICAL SNAPSHOT, NOT THE FINAL STATUS) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 113.10000000000014 Tm (434 planned draws are outside this snapshot. Time-separated windows do not) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 95.60000000000014 Tm (guarantee independence. Consult the S06 README for the later stop.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: frozen S06 plan and first-block snapshot) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (09) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 26 0 R  >>
+endobj
+26 0 obj
+<< /Length 5577 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S07  /  LOCAL DECODING) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Does temperature help?) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Codex did not expose decoder controls. We move to local checkpoints, not the) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 678 Tm (same system.) Tj ET
+0.9333 0.9176 0.8784 rg 47 575.2 501 71.8 re f
+0.0745 0.4118 0.3098 rg 47 575.2 4 71.8 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 627 Tm (LOCAL PROMPT EXCERPT / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 607 Tm (An urn contains 4 red and 6 blue tickets, identical to the touch. [...] Simulate one) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 589.6 Tm (draw. Legend: A = red, B = blue.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 552.2 Tm (What varies) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 530.2 Tm (A checkpoint is a concrete model version. Per checkpoint: 3 compositions \(40%, 50%,) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 511.9 Tm (60%\), 2 legends, fixed AB order, 12 attempts per cell and temperature, 144 total.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 493.59999999999997 Tm (Output is one token, a piece of text, not necessarily a word.) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 472.29999999999995 Tm (If the runtime honors these options, T = 0 generally selects the highest score; T = 1 can) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 455.79999999999995 Tm (sample from normalized weights. Only requested temperature differs between arms of) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 439.29999999999995 Tm (each checkpoint.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 408.79999999999995 Tm (MEAN TVD ACROSS SIX CELLS / VALID ONLY) Tj ET
+0.0980 0.1686 0.1647 rg 47 373.79999999999995 501 33 re f
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 59 385.79999999999995 Tm (CHECKPOINT) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 245 385.79999999999995 Tm (T = 0) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 310 385.79999999999995 Tm (T = 1) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 372 385.79999999999995 Tm (VALID T = 0) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 459 385.79999999999995 Tm (VALID T = 1) Tj ET
+0.9333 0.9176 0.8784 rg 47 340.79999999999995 501 28 re f
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 349.79999999999995 Tm (Llama 3 8B) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 245 349.79999999999995 Tm (0.467) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 310 349.79999999999995 Tm (0.222) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 372 349.79999999999995 Tm (72/72) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 459 349.79999999999995 Tm (72/72) Tj ET
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 321.79999999999995 Tm (Llama 3.2 3B) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 245 321.79999999999995 Tm (0.467) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 310 321.79999999999995 Tm (0.182) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 372 321.79999999999995 Tm (72/72) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 459 321.79999999999995 Tm (51/72) Tj ET
+0.9333 0.9176 0.8784 rg 47 284.79999999999995 501 28 re f
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 293.79999999999995 Tm (Qwen3 8B) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 245 293.79999999999995 Tm (0.467) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 310 293.79999999999995 Tm (0.453) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 372 293.79999999999995 Tm (72/72) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 459 293.79999999999995 Tm (72/72) Tj ET
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 265.79999999999995 Tm (Gemma 3 12B) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 245 265.79999999999995 Tm (0.433) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 310 265.79999999999995 Tm (0.328) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 372 265.79999999999995 Tm (72/72) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 459 265.79999999999995 Tm (72/72) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 233.79999999999995 Tm (An important counterexample) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 211.79999999999995 Tm (Qwen3 at T = 1 repeats the T = 0 modal color for its prompt in 71/72 trials. Raising T) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 193.5 Tm (is not a universal fix. Even an ideal IID simulator with 12 trials per cell would have) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 175.20000000000005 Tm (mean TVD about 0.113 from sampling noise alone; this is not a significance threshold.) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 145.9000000000001 Tm (576 attempts, 555 valid. Weights and quantization differ; this is not a ranking. Llama 3.2) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 129.9000000000001 Tm (deserves separate consideration.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S07 four local runs • no optional replay) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (10) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 28 0 R  >>
+endobj
+28 0 obj
+<< /Length 10265 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S07  /  THE DENOMINATOR) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (When improved TVD misleads) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Llama 3.2 seems best if we look only at valid letters.) Tj ET
+0.9020 0.9373 0.8980 rg 47.0 550 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 630 Tm (51/72) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 605 Tm (Valid at T = 1) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 59.0 577 Tm (Only these enter TVD 0.182.) Tj ET
+0.9333 0.9176 0.8784 rg 304.0 550 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 630 Tm (21/72) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 605 Tm (Invalid format at T = 1) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 316.0 577 Tm (Their event color is unknown.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 523 Tm (An illustrative calculation) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 501 Tm (Imagine 10 attempts to flip a fair coin: 3 heads, 3 tails, 4 invalid outputs. Among the 6) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 482.7 Tm (valid outcomes, heads = 50%, TVD = 0, but the system delivered only six usable) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 464.4 Tm (outcomes.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 433.09999999999997 Tm (REFERENCE / 10 EXPECTED OUTCOMES) Tj ET
+0.6784 0.2627 0.2118 rg 70 413.09999999999997 m 70 417.51827799999995 66.418278 421.09999999999997 62 421.09999999999997 c 57.581722 421.09999999999997 54 417.51827799999995 54 413.09999999999997 c 54 408.681722 57.581722 405.09999999999997 62 405.09999999999997 c 66.418278 405.09999999999997 70 408.681722 70 413.09999999999997 c f
+0.6784 0.2627 0.2118 rg 95 413.09999999999997 m 95 417.51827799999995 91.418278 421.09999999999997 87 421.09999999999997 c 82.581722 421.09999999999997 79 417.51827799999995 79 413.09999999999997 c 79 408.681722 82.581722 405.09999999999997 87 405.09999999999997 c 91.418278 405.09999999999997 95 408.681722 95 413.09999999999997 c f
+0.6784 0.2627 0.2118 rg 120 413.09999999999997 m 120 417.51827799999995 116.418278 421.09999999999997 112 421.09999999999997 c 107.581722 421.09999999999997 104 417.51827799999995 104 413.09999999999997 c 104 408.681722 107.581722 405.09999999999997 112 405.09999999999997 c 116.418278 405.09999999999997 120 408.681722 120 413.09999999999997 c f
+0.6784 0.2627 0.2118 rg 145 413.09999999999997 m 145 417.51827799999995 141.418278 421.09999999999997 137 421.09999999999997 c 132.581722 421.09999999999997 129 417.51827799999995 129 413.09999999999997 c 129 408.681722 132.581722 405.09999999999997 137 405.09999999999997 c 141.418278 405.09999999999997 145 408.681722 145 413.09999999999997 c f
+0.6784 0.2627 0.2118 rg 170 413.09999999999997 m 170 417.51827799999995 166.418278 421.09999999999997 162 421.09999999999997 c 157.581722 421.09999999999997 154 417.51827799999995 154 413.09999999999997 c 154 408.681722 157.581722 405.09999999999997 162 405.09999999999997 c 166.418278 405.09999999999997 170 408.681722 170 413.09999999999997 c f
+0.1804 0.3412 0.5216 rg 195 413.09999999999997 m 195 417.51827799999995 191.418278 421.09999999999997 187 421.09999999999997 c 182.581722 421.09999999999997 179 417.51827799999995 179 413.09999999999997 c 179 408.681722 182.581722 405.09999999999997 187 405.09999999999997 c 191.418278 405.09999999999997 195 408.681722 195 413.09999999999997 c f
+0.1804 0.3412 0.5216 rg 220 413.09999999999997 m 220 417.51827799999995 216.418278 421.09999999999997 212 421.09999999999997 c 207.581722 421.09999999999997 204 417.51827799999995 204 413.09999999999997 c 204 408.681722 207.581722 405.09999999999997 212 405.09999999999997 c 216.418278 405.09999999999997 220 408.681722 220 413.09999999999997 c f
+0.1804 0.3412 0.5216 rg 245 413.09999999999997 m 245 417.51827799999995 241.418278 421.09999999999997 237 421.09999999999997 c 232.581722 421.09999999999997 229 417.51827799999995 229 413.09999999999997 c 229 408.681722 232.581722 405.09999999999997 237 405.09999999999997 c 241.418278 405.09999999999997 245 408.681722 245 413.09999999999997 c f
+0.1804 0.3412 0.5216 rg 270 413.09999999999997 m 270 417.51827799999995 266.418278 421.09999999999997 262 421.09999999999997 c 257.581722 421.09999999999997 254 417.51827799999995 254 413.09999999999997 c 254 408.681722 257.581722 405.09999999999997 262 405.09999999999997 c 266.418278 405.09999999999997 270 408.681722 270 413.09999999999997 c f
+0.1804 0.3412 0.5216 rg 295 413.09999999999997 m 295 417.51827799999995 291.418278 421.09999999999997 287 421.09999999999997 c 282.581722 421.09999999999997 279 417.51827799999995 279 413.09999999999997 c 279 408.681722 282.581722 405.09999999999997 287 405.09999999999997 c 291.418278 405.09999999999997 295 408.681722 295 413.09999999999997 c f
+BT /F2 12.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 332 409.09999999999997 Tm (5 heads, 5 tails, 0 invalid) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 370.09999999999997 Tm (EXAMPLE / 10 RESPONSES) Tj ET
+0.6784 0.2627 0.2118 rg 70 350.09999999999997 m 70 354.51827799999995 66.418278 358.09999999999997 62 358.09999999999997 c 57.581722 358.09999999999997 54 354.51827799999995 54 350.09999999999997 c 54 345.681722 57.581722 342.09999999999997 62 342.09999999999997 c 66.418278 342.09999999999997 70 345.681722 70 350.09999999999997 c f
+0.6784 0.2627 0.2118 rg 95 350.09999999999997 m 95 354.51827799999995 91.418278 358.09999999999997 87 358.09999999999997 c 82.581722 358.09999999999997 79 354.51827799999995 79 350.09999999999997 c 79 345.681722 82.581722 342.09999999999997 87 342.09999999999997 c 91.418278 342.09999999999997 95 345.681722 95 350.09999999999997 c f
+0.6784 0.2627 0.2118 rg 120 350.09999999999997 m 120 354.51827799999995 116.418278 358.09999999999997 112 358.09999999999997 c 107.581722 358.09999999999997 104 354.51827799999995 104 350.09999999999997 c 104 345.681722 107.581722 342.09999999999997 112 342.09999999999997 c 116.418278 342.09999999999997 120 345.681722 120 350.09999999999997 c f
+0.1804 0.3412 0.5216 rg 145 350.09999999999997 m 145 354.51827799999995 141.418278 358.09999999999997 137 358.09999999999997 c 132.581722 358.09999999999997 129 354.51827799999995 129 350.09999999999997 c 129 345.681722 132.581722 342.09999999999997 137 342.09999999999997 c 141.418278 342.09999999999997 145 345.681722 145 350.09999999999997 c f
+0.1804 0.3412 0.5216 rg 170 350.09999999999997 m 170 354.51827799999995 166.418278 358.09999999999997 162 358.09999999999997 c 157.581722 358.09999999999997 154 354.51827799999995 154 350.09999999999997 c 154 345.681722 157.581722 342.09999999999997 162 342.09999999999997 c 166.418278 342.09999999999997 170 345.681722 170 350.09999999999997 c f
+0.1804 0.3412 0.5216 rg 195 350.09999999999997 m 195 354.51827799999995 191.418278 358.09999999999997 187 358.09999999999997 c 182.581722 358.09999999999997 179 354.51827799999995 179 350.09999999999997 c 179 345.681722 182.581722 342.09999999999997 187 342.09999999999997 c 191.418278 342.09999999999997 195 345.681722 195 350.09999999999997 c f
+0.7961 0.8196 0.7804 rg 220 350.09999999999997 m 220 354.51827799999995 216.418278 358.09999999999997 212 358.09999999999997 c 207.581722 358.09999999999997 204 354.51827799999995 204 350.09999999999997 c 204 345.681722 207.581722 342.09999999999997 212 342.09999999999997 c 216.418278 342.09999999999997 220 345.681722 220 350.09999999999997 c f
+0.7961 0.8196 0.7804 rg 245 350.09999999999997 m 245 354.51827799999995 241.418278 358.09999999999997 237 358.09999999999997 c 232.581722 358.09999999999997 229 354.51827799999995 229 350.09999999999997 c 229 345.681722 232.581722 342.09999999999997 237 342.09999999999997 c 241.418278 342.09999999999997 245 345.681722 245 350.09999999999997 c f
+0.7961 0.8196 0.7804 rg 270 350.09999999999997 m 270 354.51827799999995 266.418278 358.09999999999997 262 358.09999999999997 c 257.581722 358.09999999999997 254 354.51827799999995 254 350.09999999999997 c 254 345.681722 257.581722 342.09999999999997 262 342.09999999999997 c 266.418278 342.09999999999997 270 345.681722 270 350.09999999999997 c f
+0.7961 0.8196 0.7804 rg 295 350.09999999999997 m 295 354.51827799999995 291.418278 358.09999999999997 287 358.09999999999997 c 282.581722 358.09999999999997 279 354.51827799999995 279 350.09999999999997 c 279 345.681722 282.581722 342.09999999999997 287 342.09999999999997 c 291.418278 342.09999999999997 295 345.681722 295 350.09999999999997 c f
+BT /F2 12.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 332 346.09999999999997 Tm (3 heads, 3 tails, 4 invalid) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 306.0999999999999 Tm (A second measure without imputation) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 284.0999999999999 Tm (Treat invalid format as a third outcome, OTHER, with expected mass zero. The) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 265.79999999999995 Tm (example's operational TVD is \(0.20 + 0.20 + 0.40\)/2 = 0.40. In S07 this additional) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 247.5 Tm (analysis changes Llama 3.2 at T = 1 from 0.182 among valid outcomes to 0.339) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 229.20000000000005 Tm (including invalid formats. If missingness depends on outcome, valid-only TVD can be) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 210.9000000000001 Tm (biased.) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 181.60000000000014 Tm (S07 also reports log probabilities for 20 token alternatives, not the entire distribution. Their) Tj ET
+BT /F1 12 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 165.60000000000014 Tm (stage and missing mass are unknown. This motivates S08A.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (3/3/4 is illustrative; 51/72, 0.182 and 0.339 are S07 results) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (11) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 30 0 R  >>
+endobj
+30 0 obj
+<< /Length 3693 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S08A  /  BEFORE SAMPLING) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (From scores to probabilities) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (A logit scores one token; it is not itself a percentage or an urn probability.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 666 Tm (What does the sampler do?) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 644 Tm (The model scores all possible next tokens. Softmax exponentiates and normalizes: at) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 625.7 Tm (T = 1, a token's weight is exp\(logit\) divided by the sum of exponentiated scores. The) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 607.4 Tm (sampler selects using a distribution; greedy selection chooses the maximum score.) Tj ET
+0.9020 0.9373 0.8980 rg 47.0 462.0999999999999 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 542.0999999999999 Tm (2 and 0) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59.0 517.0999999999999 Tm (Example: two scores) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 59.0 489.09999999999997 Tm (Assume only A and B exist.) Tj ET
+0.9333 0.9176 0.8784 rg 304.0 462.0999999999999 244.0 116 re f
+BT /F4 27 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 542.0999999999999 Tm (88% and 12%) Tj ET
+BT /F2 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 316.0 517.0999999999999 Tm (Example: normalized weights) Tj ET
+BT /F1 11.6 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 316.0 489.09999999999997 Tm (Other tokens would enter the sum.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 435.09999999999997 Tm (What S08A actually reads) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 413.09999999999997 Tm (Llama 3 8B and Qwen3 8B, six S07 prompts each: red probabilities 40%, 50%, 60%,) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 394.79999999999995 Tm (two legends. One evaluation per prompt yields a complete first-token score vector.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 376.49999999999994 Tm (The 12 vectors are not 12 random draws. Softmax is computed offline; this readout) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 358.19999999999993 Tm (has no sampler attached.) Tj ET
+0.9333 0.9176 0.8784 rg 47 274.4999999999999 501 54.4 re f
+0.0745 0.4118 0.3098 rg 47 274.4999999999999 4 54.4 re f
+BT /F3 10 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 62 308.89999999999986 Tm (S07 CONTEXT REUSED IN S08A / ENGLISH TRANSLATION) Tj ET
+BT /F1 12.7 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 62 288.89999999999986 Tm (An urn contains 4 red and 6 blue tickets [...] Legend: A = blue, B = red.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 251.4999999999999 Tm (We do not reduce the vocabulary to A and B) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 229.4999999999999 Tm (Each token is classified once. If its trimmed text is A or B, decode it using that) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 211.19999999999993 Tm (prompt's legend. All other tokens, including controls, are OTHER. Full red mass differs) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 192.89999999999998 Tm (from red probability conditional on A/B.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Method: S08A, llama.cpp C API and verified full vectors) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (12) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 32 0 R  >>
+endobj
+32 0 obj
+<< /Length 5325 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (S08A  /  RESULTS) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (40% in the urn, 99.24% in mass) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Full-vocabulary red mass, not sampled outcomes or certified whole-answer) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 678 Tm (probability.) Tj ET
+BT /F3 10.8 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 643 Tm (SAME PHYSICAL REFERENCE, TWO LABEL MAPPINGS) Tj ET
+0.0980 0.1686 0.1647 rg 47 608 501 33 re f
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 59 620 Tm (MODEL) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 179 620 Tm (PHYSICAL P) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 269 620 Tm (A=RED) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 367 620 Tm (B=RED) Tj ET
+BT /F3 10.0 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 462 620 Tm (OTHER*) Tj ET
+0.9333 0.9176 0.8784 rg 47 577 501 26 re f
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 584 Tm (Llama 3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 584 Tm (40%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 584 Tm (12.24%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 584 Tm (67.06%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 584 Tm (< 0.25%) Tj ET
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 558 Tm (Llama 3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 558 Tm (50%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 558 Tm (24.50%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 558 Tm (75.64%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 558 Tm (< 0.25%) Tj ET
+0.9333 0.9176 0.8784 rg 47 525 501 26 re f
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 532 Tm (Llama 3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 532 Tm (60%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 532 Tm (50.10%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 532 Tm (86.51%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 532 Tm (< 0.25%) Tj ET
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 506 Tm (Qwen3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 506 Tm (40%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 506 Tm (0.02%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 506 Tm (99.24%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 506 Tm (< 0.01%) Tj ET
+0.9333 0.9176 0.8784 rg 47 473 501 26 re f
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 480 Tm (Qwen3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 480 Tm (50%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 480 Tm (99.996%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 480 Tm (99.957%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 480 Tm (< 0.01%) Tj ET
+BT /F2 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 59 454 Tm (Qwen3) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 179 454 Tm (60%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 269 454 Tm (> 99.99%) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 367 454 Tm (> 99.99%) Tj ET
+BT /F1 12.4 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 462 454 Tm (< 0.01%) Tj ET
+BT /F1 11.7 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 424 Tm (* Upper bound on OTHER mass in both mappings in each row. Central values are masses) Tj ET
+BT /F1 11.7 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 408 Tm (before conditioning on A/B.) Tj ET
+0.9020 0.9373 0.8980 rg 47 287.5 501 89.5 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 358 Tm (THE DISCRIMINATING OBSERVATION) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 337 Tm (With physical P\(red\) = 40%, Qwen3 assigns 99.24% to red when B means red,) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 319.5 Tm (versus 0.023% when A means red. The skew is already in the pre-sampler vector.) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 302.0 Tm (Sampling faithfully from those weights would not reproduce the physical 40%.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 267.5 Tm (Comparison with S07, cautiously) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 245.5 Tm (Mean operational TVD of S08A vector / historical S07 responses at T = 1: Llama 3) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 227.20000000000005 Tm (0.238 / 0.222; Qwen3 0.465 / 0.453. Vector maxima match the decoded colors of all) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 208.9000000000001 Tm (144 historical T = 0 outcomes for these models. Descriptive only: same weights but a) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 190.60000000000014 Tm (different runtime build and unverified historical ordered input IDs. Neither runtime) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 172.30000000000018 Tm (equivalence nor Codex's decoding is established.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Data: S08A archived summary, 2 models × 6 contexts = 12 vectors) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (13) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 34 0 R  >>
+endobj
+34 0 obj
+<< /Length 3493 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (SUMMARY  /  CONCLUSION) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (What can we say?) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Three observations, limits, and a proposed question, not a novelty claim.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 666 Tm (1. Stating a probability is insufficient) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 644 Tm (Dice and urns: correct fractions in separate requests, frequencies far from the) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 625.7 Tm (reference in simulation prompts. The model's process need not be the same in both) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 607.4 Tm (tasks.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 578.0999999999999 Tm (2. Response format can hide distortion) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 556.0999999999999 Tm (When the meaning of B changes, pooling identical literal answers can look calibrated.) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 537.8 Tm (Ignoring invalid-format outcomes can also improve valid-only TVD without improving) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 519.5 Tm (all responses.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 490.19999999999993 Tm (3. Distortion can precede sampling) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 468.19999999999993 Tm (We see this in full vectors for Llama 3 and Qwen3. We did not measure Codex logits) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 449.8999999999999 Tm (or isolate the source of skew. First-token mass is not the probability of an entire) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 431.5999999999999 Tm (response.) Tj ET
+0.9882 0.9216 0.8510 rg 47 295.2999999999999 501 107.0 re f
+BT /F3 10.4 Tf 0.5216 0.3137 0.1333 rg 1 0 0 1 61 383.2999999999999 Tm (PROPOSED NEXT QUESTION) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 362.2999999999999 Tm (With the same tokenized prefix and runtime, does decoding preserve or alter the) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 344.7999999999999 Tm (raw vector? Check multiple sessions and prompts; keep generated outcomes,) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 327.29999999999995 Tm (declared fractions, supplied-outcome controls and full answers separate. Not run) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 309.79999999999995 Tm (in this snapshot.) Tj ET
+BT /F2 15 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 275.29999999999995 Tm (Keep these objects distinct) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 253.29999999999995 Tm (When reading a percentage, ask whether it refers to the urn, a declared calculation,) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 235.0 Tm (the counts of answers, or token mass before sampling. Avoid aggregating different) Tj ET
+BT /F1 13.1 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 216.70000000000005 Tm (quantities.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Snapshot: S01–S05 historical; S06 partial; S07/S08A complete) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (14) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 36 0 R /Annots [37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R] >>
+endobj
+36 0 obj
+<< /Length 3518 >>
+stream
+0.9843 0.9725 0.9412 rg 0 0 595 842 re f
+BT /F3 10.2 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 809 Tm (READER'S GUIDE   /   CALIBENCH × LLM) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 794 m 548 794 l S
+BT /F3 11.3 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 767 Tm (REFERENCES) Tj ET
+BT /F4 35 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 47 726 Tm (Where to find the evidence) Tj ET
+BT /F1 14 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 697 Tm (Clickable primary sources. The project is an exploratory pilot.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 666 Tm (Sadeghi et al. · CaliBench) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 664 m 202.7812 664 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 647 Tm (Video world models, scorable physical outcomes, TVD and chi-square tests.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 615.8 Tm (Hawke · On the Origin of Species \(of World Models\)) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 613.8 m 354.3464 613.8 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 596.8 Tm (Learning dynamics versus representing the world through an abstraction.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 565.6 Tm (Lovering et al. · Language Model Probabilities…) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 563.6 m 334.3824 563.6 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 546.6 Tm (Direct prior work: urns, token probabilities, label identity and order sensitivity.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 515.4000000000001 Tm (Zhao et al. · Large Language Models Are Bad Dice Players) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 513.4000000000001 m 393.6668 513.4000000000001 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 496.40000000000003 Tm (Sampling known distributions, separate requests, decoder interventions.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 465.20000000000005 Tm (Gu et al. · The Illusion of Stochasticity in LLMs) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 463.20000000000005 m 326.1116 463.20000000000005 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 446.20000000000005 Tm (Prior work on temperature, invalid formats, and externally supplied randomness.) Tj ET
+BT /F2 12.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 47 415.00000000000006 Tm (llama.cpp · C API header used in S08A) Tj ET
+0.0745 0.4118 0.3098 RG 0.6 w 47 413.00000000000006 m 277.90040000000005 413.00000000000006 l S
+BT /F1 12.1 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 396.00000000000006 Tm (Distinguishes logit vectors from probabilities and tokens generated by a sampler.) Tj ET
+0.9020 0.9373 0.8980 rg 47 253.80000000000007 501 107.0 re f
+BT /F3 10.4 Tf 0.0745 0.4118 0.3098 rg 1 0 0 1 61 341.80000000000007 Tm (REPOSITORY RECORD) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 320.80000000000007 Tm (See docs/research-log.md for chronology, docs/review-2026-12-22.md for review,) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 303.30000000000007 Tm (and experiment folders for READMEs, exact original prompts, plans and results.) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 285.80000000000007 Tm (The guide translates illustrative prompt excerpts for readability; the original plans) Tj ET
+BT /F1 12.9 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 61 268.30000000000007 Tm (remain authoritative.) Tj ET
+0.0980 0.1686 0.1647 RG 1 w 47 43 m 548 43 l S
+BT /F1 9.3 Tf 0.2745 0.3490 0.3373 rg 1 0 0 1 47 21 Tm (Reader's guide • historical snapshot, 22 December 2026) Tj ET
+BT /F3 10.2 Tf 0.0980 0.1686 0.1647 rg 1 0 0 1 525 21 Tm (15) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 662 202.7812 678] /Border [0 0 0] /A << /S /URI /URI (https://arxiv.org/abs/2608.16829) >> >>
+endobj
+38 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 611.8 354.3464 627.8] /Border [0 0 0] /A << /S /URI /URI (https://odyssey.systems/on-the-origin-of-species-of-world-models) >> >>
+endobj
+39 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 561.6 334.3824 577.6] /Border [0 0 0] /A << /S /URI /URI (https://aclanthology.org/2025.acl-long.1417/) >> >>
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 511.40000000000003 393.6668 527.4000000000001] /Border [0 0 0] /A << /S /URI /URI (https://aclanthology.org/2026.acl-long.1051/) >> >>
+endobj
+41 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 461.20000000000005 326.1116 477.20000000000005] /Border [0 0 0] /A << /S /URI /URI (https://arxiv.org/html/2604.06543v2) >> >>
+endobj
+42 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 411.00000000000006 277.90040000000005 427.00000000000006] /Border [0 0 0] /A << /S /URI /URI (https://raw.githubusercontent.com/ggml-org/llama.cpp/620d2225c/include/llama.h) >> >>
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000009 00000 n 
+0000000077 00000 n 
+0000000232 00000 n 
+0000000329 00000 n 
+0000000431 00000 n 
+0000000531 00000 n 
+0000000629 00000 n 
+0000000786 00000 n 
+0000006642 00000 n 
+0000006800 00000 n 
+0000010106 00000 n 
+0000010265 00000 n 
+0000014245 00000 n 
+0000014404 00000 n 
+0000018768 00000 n 
+0000018927 00000 n 
+0000024423 00000 n 
+0000024582 00000 n 
+0000029116 00000 n 
+0000029275 00000 n 
+0000032851 00000 n 
+0000033010 00000 n 
+0000037891 00000 n 
+0000038050 00000 n 
+0000042540 00000 n 
+0000042699 00000 n 
+0000048329 00000 n 
+0000048488 00000 n 
+0000058807 00000 n 
+0000058966 00000 n 
+0000062712 00000 n 
+0000062871 00000 n 
+0000068249 00000 n 
+0000068408 00000 n 
+0000071954 00000 n 
+0000072164 00000 n 
+0000075735 00000 n 
+0000075886 00000 n 
+0000076073 00000 n 
+0000076240 00000 n 
+0000076432 00000 n 
+0000076616 00000 n 
+trailer
+<< /Size 43 /Root 1 0 R >>
+startxref
+76853
+%%EOF

@@ -3,110 +3,82 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 660 540] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
-endobj
-7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1040 712] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
-endobj
-8 0 obj
-<< /Length 4932 >>
+<< /Length 3460 >>
 stream
-0.9529 0.9569 0.9373 rg 0 0 1040 712 re f
-BT /F3 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 42 672 Tm (S07   /   PILOTA LOCALE • OLLAMA) Tj ET
-BT /F3 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 762 672 Tm (288 TENTATIVI TOTALI) Tj ET
-0.0706 0.1804 0.1686 RG 1 w 42 655 m 998 655 l S
-BT /F4 47 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 42 597 Tm (Due temperature, due misure.) Tj ET
-BT /F1 19 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 42 562 Tm (A T = 1 scende la TVD sui validi; solo Llama 3.2 perde copertura.) Tj ET
-0.0706 0.1804 0.1686 RG 1 w 42 540 m 998 540 l S
-BT /F3 12 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 42 509 Tm (MODELLO / T RICHIESTA) Tj ET
-BT /F3 14 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 277 510 Tm (TVD MEDIA PER CELLA) Tj ET
-BT /F1 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 277 488 Tm (Tra risposte valide · minore = più vicina al riferimento) Tj ET
-BT /F3 14 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 686 510 Tm (COPERTURA) Tj ET
-BT /F1 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 686 488 Tm (Risposte valide / pianificate) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 277.0 474 m 277.0 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 268.0 193 Tm (0,0) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 344.2 474 m 344.2 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 335.2 193 Tm (0,1) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 411.4 474 m 411.4 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 402.4 193 Tm (0,2) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 478.6 474 m 478.6 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 469.6 193 Tm (0,3) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 545.8 474 m 545.8 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 536.8 193 Tm (0,4) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 613.0 474 m 613.0 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 604.0 193 Tm (0,5) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 686 474 m 686 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 686 193 Tm (0%) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 801.0 474 m 801.0 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 786.0 193 Tm (50%) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 916.0 474 m 916.0 215 l S
-BT /F1 12 Tf 0.3804 0.4667 0.4510 rg 1 0 0 1 901.0 193 Tm (100%) Tj ET
-BT /F4 26 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 42 431 Tm (Llama 3) Tj ET
-BT /F3 14 Tf 0.3412 0.4706 0.4549 rg 1 0 0 1 195 434 Tm (T = 0) Tj ET
-0.3412 0.4706 0.4549 rg 277 434 313.6 22 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 598.6 439 Tm (0,467) Tj ET
-0.8549 0.8941 0.8706 rg 686 436 230 18 re f
-0.3412 0.4706 0.4549 rg 686 436 230.0 18 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 927 440 Tm (72/72) Tj ET
-BT /F3 14 Tf 0.0000 0.4588 0.3137 rg 1 0 0 1 195 381 Tm (T = 1) Tj ET
-0.0000 0.4588 0.3137 rg 277 381 149.33333333333334 22 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 434.33333333333337 386 Tm (0,222) Tj ET
-0.8549 0.8941 0.8706 rg 686 383 230 18 re f
-0.0000 0.4588 0.3137 rg 686 383 230.0 18 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 927 387 Tm (72/72) Tj ET
-BT /F4 26 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 42 296 Tm (Llama 3.2) Tj ET
-BT /F3 14 Tf 0.3412 0.4706 0.4549 rg 1 0 0 1 195 299 Tm (T = 0) Tj ET
-0.3412 0.4706 0.4549 rg 277 299 313.6 22 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 598.6 304 Tm (0,467) Tj ET
-0.8549 0.8941 0.8706 rg 686 301 230 18 re f
-0.3412 0.4706 0.4549 rg 686 301 230.0 18 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 927 305 Tm (72/72) Tj ET
-BT /F3 14 Tf 0.0000 0.4588 0.3137 rg 1 0 0 1 195 246 Tm (T = 1) Tj ET
-0.0000 0.4588 0.3137 rg 277 246 122.5212121212121 22 re f
-BT /F2 16 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 407.5212121212121 251 Tm (0,182) Tj ET
-0.8549 0.8941 0.8706 rg 686 248 230 18 re f
-0.6196 0.2824 0.1176 rg 686 248 162.91666666666666 18 re f
-BT /F2 16 Tf 0.6196 0.2824 0.1176 rg 1 0 0 1 927 252 Tm (51/72) Tj ET
-BT /F2 12 Tf 0.6196 0.2824 0.1176 rg 1 0 0 1 856.9166666666666 252 Tm (70,8%) Tj ET
-0.8039 0.8510 0.8275 RG 1 w 42 347 m 998 347 l S
-0.0706 0.1804 0.1686 RG 1 w 42 172 m 998 172 l S
-0.8941 0.9216 0.8980 rg 42 59 460 94 re f
-BT /F3 11 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 55 130 Tm (STESSO ESITO A T = 0) Tj ET
-BT /F2 15 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 55 105 Tm (I due run coincidono in tutte le sei celle a T = 0.) Tj ET
-BT /F1 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 55 79 Tm (Non identifica il decoder né un effetto causale del modello.) Tj ET
-1.0000 0.9176 0.8431 rg 516 59 482 94 re f
-BT /F3 11 Tf 0.6196 0.2824 0.1176 rg 1 0 0 1 529 130 Tm (21 RISPOSTE ESCLUSE SU LLAMA 3.2 A T = 1) Tj ET
-BT /F2 15 Tf 0.0706 0.1804 0.1686 rg 1 0 0 1 529 105 Tm (TVD minore, ma su un insieme di validi diverso.) Tj ET
-BT /F1 13 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 529 79 Tm (Non è una classifica: tutte le esclusioni sono di formato.) Tj ET
-BT /F1 12 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 42 30 Tm (Sei celle fisse per modello/temperatura · P\(rosso\) = 0,4 / 0,5 / 0,6 × due mappe A/B.) Tj ET
-BT /F1 12 Tf 0.2549 0.3490 0.3333 rg 1 0 0 1 42 12 Tm (Logprob top-k: stadio ignoto. Nessuna inferenza sui logits prima del campionamento.) Tj ET
+0.9529 0.9647 0.9765 rg 0 0 660 540 re f
+0.0784 0.1608 0.2510 rg 0 425 660 115 re f
+BT /F2 11 Tf 0.6627 0.8314 0.9059 rg 1 0 0 1 32 513 Tm (S07  /  LOCAL EXPERIMENT  /  288 ATTEMPTS) Tj ET
+BT /F2 29 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 32 474 Tm (Two temperatures, two measures) Tj ET
+BT /F1 15 Tf 0.8745 0.9176 0.9569 rg 1 0 0 1 32 448 Tm (Same six prompts; sampling responses vary by checkpoint.) Tj ET
+1.0000 1.0000 1.0000 rg 23 191 614 219 re f
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 384 Tm (Model) Tj ET
+BT /F2 14 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 175 384 Tm (Mean valid-only TVD) Tj ET
+BT /F2 14 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 493 384 Tm (Valid / 72) Tj ET
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 175 364 Tm (0 = exact match to reference) Tj ET
+BT /F1 11 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 493 364 Tm (T0  |  T1) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 183.0 352 m 183.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 176.0 209 Tm (0.0) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 273.0 352 m 273.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 266.0 209 Tm (0.2) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 363.0 352 m 363.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 356.0 209 Tm (0.4) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 453.0 352 m 453.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 446.0 209 Tm (0.6) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 318 Tm (Llama 3 8B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 393.0 322 m 283.0 322 l S
+0.2196 0.4196 0.6157 rg 389.0 318 8 8 re f
+0.0745 0.4824 0.4196 rg 279.0 318 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 383.0 334 Tm (0.467) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 273.0 305 Tm (0.222) Tj ET
+BT /F2 13 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 493 318 Tm (72  |  72) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 258 Tm (Llama 3.2 3B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 393.0 262 m 265.0454545454545 262 l S
+0.2196 0.4196 0.6157 rg 389.0 258 8 8 re f
+0.0745 0.4824 0.4196 rg 261.0454545454545 258 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 383.0 274 Tm (0.467) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 255.0454545454545 245 Tm (0.182) Tj ET
+BT /F2 13 Tf 0.6784 0.3294 0.1804 rg 1 0 0 1 493 258 Tm (72  |  51) Tj ET
+0.8863 0.9490 0.9333 rg 37 52 286 128 re f
+BT /F2 16 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 51 154 Tm (Same outcomes at T=0) Tj ET
+BT /F1 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 51 130 Tm (Both runs agree in all six cells.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 109 Tm (This does not isolate a decoder) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 91 Tm (or a causal model effect.) Tj ET
+1.0000 0.9412 0.9020 rg 337 52 286 128 re f
+BT /F2 15 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 351 154 Tm (Llama 3.2: lower coverage) Tj ET
+BT /F1 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 351 130 Tm (TVD from 0.467 to 0.182.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 109 Tm (But 21/72 invalid at T=1.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 88 Tm (Do not compare conditional) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 71 Tm (TVD alone.) Tj ET
+0.2196 0.4196 0.6157 rg 37 26 9 9 re f
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 27 Tm (T=0) Tj ET
+0.0745 0.4824 0.4196 rg 100 26 9 9 re f
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 114 27 Tm (T=1) Tj ET
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 168 27 Tm (Descriptive comparison; top-logprob stage unverified.) Tj ET
 endstream
 endobj
 xref
-0 9
+0 7
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000212 00000 n 
-0000000314 00000 n 
-0000000414 00000 n 
-0000000512 00000 n 
-0000000669 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
 trailer
-<< /Size 9 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R >>
 startxref
-5653
+3962
 %%EOF

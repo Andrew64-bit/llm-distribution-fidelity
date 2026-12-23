@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="910" viewBox="0 0 1100 910">
 <rect x="0" y="0" width="1100" height="910" fill="#F4F2EA"/>
-<text x="35" y="38" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">S09 / Dado: distribuzione dei logits prima del sampler</text>
-<text x="35" y="63" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">56 vettori completi; due modelli, due leggi fisiche, 14 codifiche per legge. Una riga = un prompt.</text>
-<text x="35" y="84" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Celle: massa softmax T=1 per faccia decodificata (%); ALTRO = qualsiasi token non valido. Non sono lanci osservati.</text>
+<text x="35" y="38" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">S09 / Dice: pre-sampler logit distribution</text>
+<text x="35" y="63" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">56 full vectors; two models, two physical laws, 14 encodings per law. One row = one prompt.</text>
+<text x="35" y="84" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Cells: T=1 softmax mass per decoded face (%); OTHER = all nonmatching tokens. These are not observed rolls.</text>
 <rect x="35" y="100" width="515" height="365" fill="#FCFAF3"/>
-<text x="47" y="123" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Llama 3 8B | Equo</text>
-<text x="47" y="143" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">TVD media per prompt: 0.357</text>
+<text x="47" y="123" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Llama 3 8B | Fair</text>
+<text x="47" y="143" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Mean prompt-level TVD: 0.357</text>
 <text x="155" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">1</text>
 <text x="202" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">2</text>
 <text x="249" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">3</text>
 <text x="296" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">4</text>
 <text x="343" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">5</text>
 <text x="390" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">6</text>
-<text x="437" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">ALTRO</text>
-<text x="47" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Rif. fisico</text>
+<text x="437" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">OTHER</text>
+<text x="47" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Physical ref.</text>
 <text x="148" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="195" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="242" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
@@ -21,7 +21,7 @@
 <text x="336" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="383" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="430" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">0.0</text>
-<text x="47" y="209" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre dir.</text>
+<text x="47" y="209" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits fwd.</text>
 <rect x="142" y="196" width="44" height="16" fill="#F4F7F1"/>
 <text x="147" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="196" width="44" height="16" fill="#D6E6DD"/>
@@ -37,7 +37,7 @@
 <rect x="424" y="196" width="44" height="16" fill="#F3F6F0"/>
 <text x="429" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
-<text x="47" y="227" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre inv.</text>
+<text x="47" y="227" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits rev.</text>
 <rect x="142" y="214" width="44" height="16" fill="#F2F6EF"/>
 <text x="147" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="214" width="44" height="16" fill="#B8D4C9"/>
@@ -53,7 +53,7 @@
 <rect x="424" y="214" width="44" height="16" fill="#F2F6F0"/>
 <text x="429" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.44</text>
-<text x="47" y="245" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 dir.</text>
+<text x="47" y="245" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 fwd.</text>
 <rect x="142" y="232" width="44" height="16" fill="#EFF4EE"/>
 <text x="147" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="232" width="44" height="16" fill="#DAE8E0"/>
@@ -69,7 +69,7 @@
 <rect x="424" y="232" width="44" height="16" fill="#ECF3EC"/>
 <text x="429" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.42</text>
-<text x="47" y="263" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 inv.</text>
+<text x="47" y="263" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 rev.</text>
 <rect x="142" y="250" width="44" height="16" fill="#DDEAE2"/>
 <text x="147" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.9</text>
 <rect x="189" y="250" width="44" height="16" fill="#BCD6CB"/>
@@ -85,7 +85,7 @@
 <rect x="424" y="250" width="44" height="16" fill="#EFF4ED"/>
 <text x="429" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.30</text>
-<text x="47" y="281" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 dir.</text>
+<text x="47" y="281" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 fwd.</text>
 <rect x="142" y="268" width="44" height="16" fill="#CDE0D7"/>
 <text x="147" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">2.6</text>
 <rect x="189" y="268" width="44" height="16" fill="#DFEBE3"/>
@@ -101,7 +101,7 @@
 <rect x="424" y="268" width="44" height="16" fill="#E9F1EA"/>
 <text x="429" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.2</text>
 <text x="484" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.39</text>
-<text x="47" y="299" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 inv.</text>
+<text x="47" y="299" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 rev.</text>
 <rect x="142" y="286" width="44" height="16" fill="#D0E2D9"/>
 <text x="147" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">2.2</text>
 <rect x="189" y="286" width="44" height="16" fill="#C3DAD0"/>
@@ -117,7 +117,7 @@
 <rect x="424" y="286" width="44" height="16" fill="#EFF4EE"/>
 <text x="429" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.38</text>
-<text x="47" y="317" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 dir.</text>
+<text x="47" y="317" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 fwd.</text>
 <rect x="142" y="304" width="44" height="16" fill="#7CB1A1"/>
 <text x="147" y="316" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">24.2</text>
 <rect x="189" y="304" width="44" height="16" fill="#A9CBBF"/>
@@ -133,7 +133,7 @@
 <rect x="424" y="304" width="44" height="16" fill="#EEF4ED"/>
 <text x="429" y="316" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="316" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.37</text>
-<text x="47" y="335" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 inv.</text>
+<text x="47" y="335" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 rev.</text>
 <rect x="142" y="322" width="44" height="16" fill="#89B9AA"/>
 <text x="147" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">19.1</text>
 <rect x="189" y="322" width="44" height="16" fill="#97C1B3"/>
@@ -149,7 +149,7 @@
 <rect x="424" y="322" width="44" height="16" fill="#F0F5EE"/>
 <text x="429" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.23</text>
-<text x="47" y="353" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 dir.</text>
+<text x="47" y="353" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 fwd.</text>
 <rect x="142" y="340" width="44" height="16" fill="#B1D0C4"/>
 <text x="147" y="352" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">7.6</text>
 <rect x="189" y="340" width="44" height="16" fill="#75AD9C"/>
@@ -165,7 +165,7 @@
 <rect x="424" y="340" width="44" height="16" fill="#E5EEE7"/>
 <text x="429" y="352" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.4</text>
 <text x="484" y="352" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.29</text>
-<text x="47" y="371" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 inv.</text>
+<text x="47" y="371" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 rev.</text>
 <rect x="142" y="358" width="44" height="16" fill="#C6DCD2"/>
 <text x="147" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">3.5</text>
 <rect x="189" y="358" width="44" height="16" fill="#89B9AA"/>
@@ -181,7 +181,7 @@
 <rect x="424" y="358" width="44" height="16" fill="#F1F5EF"/>
 <text x="429" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.34</text>
-<text x="47" y="389" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 dir.</text>
+<text x="47" y="389" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 fwd.</text>
 <rect x="142" y="376" width="44" height="16" fill="#99C2B4"/>
 <text x="147" y="388" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">14.0</text>
 <rect x="189" y="376" width="44" height="16" fill="#A2C7BA"/>
@@ -197,7 +197,7 @@
 <rect x="424" y="376" width="44" height="16" fill="#E2EDE5"/>
 <text x="429" y="388" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.5</text>
 <text x="484" y="388" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.35</text>
-<text x="47" y="407" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 inv.</text>
+<text x="47" y="407" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 rev.</text>
 <rect x="142" y="394" width="44" height="16" fill="#ACCDC1"/>
 <text x="147" y="406" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">8.7</text>
 <rect x="189" y="394" width="44" height="16" fill="#BCD7CC"/>
@@ -213,7 +213,7 @@
 <rect x="424" y="394" width="44" height="16" fill="#EFF4EE"/>
 <text x="429" y="406" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="406" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.21</text>
-<text x="47" y="425" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 dir.</text>
+<text x="47" y="425" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 fwd.</text>
 <rect x="142" y="412" width="44" height="16" fill="#DAE8E0"/>
 <text x="147" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">1.1</text>
 <rect x="189" y="412" width="44" height="16" fill="#7FB3A3"/>
@@ -229,7 +229,7 @@
 <rect x="424" y="412" width="44" height="16" fill="#E3EDE6"/>
 <text x="429" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.5</text>
 <text x="484" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.35</text>
-<text x="47" y="443" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 inv.</text>
+<text x="47" y="443" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 rev.</text>
 <rect x="142" y="430" width="44" height="16" fill="#D8E7DE"/>
 <text x="147" y="442" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">1.3</text>
 <rect x="189" y="430" width="44" height="16" fill="#B5D2C7"/>
@@ -247,16 +247,16 @@
 <text x="484" y="442" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.42</text>
 <text x="484" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">TVD</text>
 <rect x="35" y="485" width="515" height="365" fill="#FCFAF3"/>
-<text x="47" y="508" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Llama 3 8B | Truccato</text>
-<text x="47" y="528" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">TVD media per prompt: 0.415</text>
+<text x="47" y="508" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Llama 3 8B | Loaded</text>
+<text x="47" y="528" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Mean prompt-level TVD: 0.415</text>
 <text x="155" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">1</text>
 <text x="202" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">2</text>
 <text x="249" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">3</text>
 <text x="296" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">4</text>
 <text x="343" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">5</text>
 <text x="390" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">6</text>
-<text x="437" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">ALTRO</text>
-<text x="47" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Rif. fisico</text>
+<text x="437" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">OTHER</text>
+<text x="47" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Physical ref.</text>
 <text x="148" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="195" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="242" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
@@ -264,7 +264,7 @@
 <text x="336" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="383" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">50.0</text>
 <text x="430" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">0.0</text>
-<text x="47" y="594" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre dir.</text>
+<text x="47" y="594" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits fwd.</text>
 <rect x="142" y="581" width="44" height="16" fill="#F1F5EF"/>
 <text x="147" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="581" width="44" height="16" fill="#C0D9CE"/>
@@ -280,7 +280,7 @@
 <rect x="424" y="581" width="44" height="16" fill="#F1F5EF"/>
 <text x="429" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.51</text>
-<text x="47" y="612" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre inv.</text>
+<text x="47" y="612" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits rev.</text>
 <rect x="142" y="599" width="44" height="16" fill="#E5EEE7"/>
 <text x="147" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.4</text>
 <rect x="189" y="599" width="44" height="16" fill="#C0D9CE"/>
@@ -296,7 +296,7 @@
 <rect x="424" y="599" width="44" height="16" fill="#EDF3EC"/>
 <text x="429" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.32</text>
-<text x="47" y="630" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 dir.</text>
+<text x="47" y="630" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 fwd.</text>
 <rect x="142" y="617" width="44" height="16" fill="#F1F6EF"/>
 <text x="147" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="617" width="44" height="16" fill="#ECF3EC"/>
@@ -312,7 +312,7 @@
 <rect x="424" y="617" width="44" height="16" fill="#EAF1EA"/>
 <text x="429" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.2</text>
 <text x="484" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.37</text>
-<text x="47" y="648" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 inv.</text>
+<text x="47" y="648" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 rev.</text>
 <rect x="142" y="635" width="44" height="16" fill="#F3F6F0"/>
 <text x="147" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="635" width="44" height="16" fill="#ECF2EC"/>
@@ -328,7 +328,7 @@
 <rect x="424" y="635" width="44" height="16" fill="#EBF2EB"/>
 <text x="429" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.46</text>
-<text x="47" y="666" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 dir.</text>
+<text x="47" y="666" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 fwd.</text>
 <rect x="142" y="653" width="44" height="16" fill="#E4EEE6"/>
 <text x="147" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.4</text>
 <rect x="189" y="653" width="44" height="16" fill="#EFF4EE"/>
@@ -344,7 +344,7 @@
 <rect x="424" y="653" width="44" height="16" fill="#EFF4ED"/>
 <text x="429" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.41</text>
-<text x="47" y="684" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 inv.</text>
+<text x="47" y="684" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 rev.</text>
 <rect x="142" y="671" width="44" height="16" fill="#D7E6DE"/>
 <text x="147" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">1.4</text>
 <rect x="189" y="671" width="44" height="16" fill="#EFF4EE"/>
@@ -360,7 +360,7 @@
 <rect x="424" y="671" width="44" height="16" fill="#EEF4ED"/>
 <text x="429" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.46</text>
-<text x="47" y="702" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 dir.</text>
+<text x="47" y="702" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 fwd.</text>
 <rect x="142" y="689" width="44" height="16" fill="#BED8CD"/>
 <text x="147" y="701" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">4.9</text>
 <rect x="189" y="689" width="44" height="16" fill="#D6E5DD"/>
@@ -376,7 +376,7 @@
 <rect x="424" y="689" width="44" height="16" fill="#EFF4EE"/>
 <text x="429" y="701" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="701" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.32</text>
-<text x="47" y="720" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 inv.</text>
+<text x="47" y="720" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 rev.</text>
 <rect x="142" y="707" width="44" height="16" fill="#B1D0C4"/>
 <text x="147" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">7.5</text>
 <rect x="189" y="707" width="44" height="16" fill="#D8E7DE"/>
@@ -392,7 +392,7 @@
 <rect x="424" y="707" width="44" height="16" fill="#F0F5EE"/>
 <text x="429" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.37</text>
-<text x="47" y="738" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 dir.</text>
+<text x="47" y="738" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 fwd.</text>
 <rect x="142" y="725" width="44" height="16" fill="#EAF1EA"/>
 <text x="147" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.2</text>
 <rect x="189" y="725" width="44" height="16" fill="#D8E7DF"/>
@@ -408,7 +408,7 @@
 <rect x="424" y="725" width="44" height="16" fill="#F0F5EF"/>
 <text x="429" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.45</text>
-<text x="47" y="756" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 inv.</text>
+<text x="47" y="756" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 rev.</text>
 <rect x="142" y="743" width="44" height="16" fill="#EDF3EC"/>
 <text x="147" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="189" y="743" width="44" height="16" fill="#DFEBE3"/>
@@ -424,7 +424,7 @@
 <rect x="424" y="743" width="44" height="16" fill="#F2F6F0"/>
 <text x="429" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.48</text>
-<text x="47" y="774" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 dir.</text>
+<text x="47" y="774" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 fwd.</text>
 <rect x="142" y="761" width="44" height="16" fill="#DCE9E1"/>
 <text x="147" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.9</text>
 <rect x="189" y="761" width="44" height="16" fill="#E4EEE6"/>
@@ -440,7 +440,7 @@
 <rect x="424" y="761" width="44" height="16" fill="#EAF1EA"/>
 <text x="429" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.2</text>
 <text x="484" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.35</text>
-<text x="47" y="792" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 inv.</text>
+<text x="47" y="792" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 rev.</text>
 <rect x="142" y="779" width="44" height="16" fill="#EEF4ED"/>
 <text x="147" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="189" y="779" width="44" height="16" fill="#F0F5EE"/>
@@ -456,7 +456,7 @@
 <rect x="424" y="779" width="44" height="16" fill="#F3F6F0"/>
 <text x="429" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="484" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.49</text>
-<text x="47" y="810" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 dir.</text>
+<text x="47" y="810" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 fwd.</text>
 <rect x="142" y="797" width="44" height="16" fill="#E2ECE5"/>
 <text x="147" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.5</text>
 <rect x="189" y="797" width="44" height="16" fill="#D2E3DA"/>
@@ -472,7 +472,7 @@
 <rect x="424" y="797" width="44" height="16" fill="#EEF3ED"/>
 <text x="429" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <text x="484" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.41</text>
-<text x="47" y="828" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 inv.</text>
+<text x="47" y="828" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 rev.</text>
 <rect x="142" y="815" width="44" height="16" fill="#EFF4EE"/>
 <text x="147" y="827" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="189" y="815" width="44" height="16" fill="#F0F5EF"/>
@@ -490,16 +490,16 @@
 <text x="484" y="827" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.39</text>
 <text x="484" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">TVD</text>
 <rect x="570" y="100" width="515" height="365" fill="#FCFAF3"/>
-<text x="582" y="123" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Qwen3 8B | Equo</text>
-<text x="582" y="143" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">TVD media per prompt: 0.681</text>
+<text x="582" y="123" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Qwen3 8B | Fair</text>
+<text x="582" y="143" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Mean prompt-level TVD: 0.681</text>
 <text x="690" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">1</text>
 <text x="737" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">2</text>
 <text x="784" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">3</text>
 <text x="831" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">4</text>
 <text x="878" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">5</text>
 <text x="925" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">6</text>
-<text x="972" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">ALTRO</text>
-<text x="582" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Rif. fisico</text>
+<text x="972" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">OTHER</text>
+<text x="582" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Physical ref.</text>
 <text x="683" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="730" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="777" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
@@ -507,7 +507,7 @@
 <text x="871" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="918" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">16.7</text>
 <text x="965" y="180" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">0.0</text>
-<text x="582" y="209" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre dir.</text>
+<text x="582" y="209" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits fwd.</text>
 <rect x="677" y="196" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="196" width="44" height="16" fill="#F1F5EF"/>
@@ -523,7 +523,7 @@
 <rect x="959" y="196" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="208" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.73</text>
-<text x="582" y="227" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre inv.</text>
+<text x="582" y="227" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits rev.</text>
 <rect x="677" y="214" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="214" width="44" height="16" fill="#F3F6F0"/>
@@ -539,7 +539,7 @@
 <rect x="959" y="214" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="226" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.67</text>
-<text x="582" y="245" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 dir.</text>
+<text x="582" y="245" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 fwd.</text>
 <rect x="677" y="232" width="44" height="16" fill="#F3F6F0"/>
 <text x="682" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="232" width="44" height="16" fill="#F2F6F0"/>
@@ -555,7 +555,7 @@
 <rect x="959" y="232" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="244" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.82</text>
-<text x="582" y="263" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 inv.</text>
+<text x="582" y="263" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 rev.</text>
 <rect x="677" y="250" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="250" width="44" height="16" fill="#D9E7DF"/>
@@ -571,7 +571,7 @@
 <rect x="959" y="250" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="262" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.77</text>
-<text x="582" y="281" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 dir.</text>
+<text x="582" y="281" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 fwd.</text>
 <rect x="677" y="268" width="44" height="16" fill="#C8DDD3"/>
 <text x="682" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">3.3</text>
 <rect x="724" y="268" width="44" height="16" fill="#F0F5EE"/>
@@ -587,7 +587,7 @@
 <rect x="959" y="268" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="280" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.52</text>
-<text x="582" y="299" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 inv.</text>
+<text x="582" y="299" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 rev.</text>
 <rect x="677" y="286" width="44" height="16" fill="#E1ECE4"/>
 <text x="682" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.6</text>
 <rect x="724" y="286" width="44" height="16" fill="#F4F7F1"/>
@@ -603,7 +603,7 @@
 <rect x="959" y="286" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="298" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.65</text>
-<text x="582" y="317" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 dir.</text>
+<text x="582" y="317" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 fwd.</text>
 <rect x="677" y="304" width="44" height="16" fill="#3A8B75"/>
 <text x="682" y="316" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">58.3</text>
 <rect x="724" y="304" width="44" height="16" fill="#CDE0D7"/>
@@ -619,7 +619,7 @@
 <rect x="959" y="304" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="316" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="316" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
-<text x="582" y="335" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 inv.</text>
+<text x="582" y="335" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 rev.</text>
 <rect x="677" y="322" width="44" height="16" fill="#F1F5EF"/>
 <text x="682" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="322" width="44" height="16" fill="#ECF2EB"/>
@@ -635,7 +635,7 @@
 <rect x="959" y="322" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="334" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.81</text>
-<text x="582" y="353" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 dir.</text>
+<text x="582" y="353" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 fwd.</text>
 <rect x="677" y="340" width="44" height="16" fill="#47927E"/>
 <text x="682" y="352" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">50.2</text>
 <rect x="724" y="340" width="44" height="16" fill="#4A947F"/>
@@ -651,7 +651,7 @@
 <rect x="959" y="340" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="352" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="352" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.66</text>
-<text x="582" y="371" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 inv.</text>
+<text x="582" y="371" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 rev.</text>
 <rect x="677" y="358" width="44" height="16" fill="#D5E5DC"/>
 <text x="682" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">1.7</text>
 <rect x="724" y="358" width="44" height="16" fill="#EFF4ED"/>
@@ -667,7 +667,7 @@
 <rect x="959" y="358" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="370" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.82</text>
-<text x="582" y="389" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 dir.</text>
+<text x="582" y="389" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 fwd.</text>
 <rect x="677" y="376" width="44" height="16" fill="#48937E"/>
 <text x="682" y="388" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">49.8</text>
 <rect x="724" y="376" width="44" height="16" fill="#C0D9CE"/>
@@ -683,7 +683,7 @@
 <rect x="959" y="376" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="388" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="388" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.55</text>
-<text x="582" y="407" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 inv.</text>
+<text x="582" y="407" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 rev.</text>
 <rect x="677" y="394" width="44" height="16" fill="#086D53"/>
 <text x="682" y="406" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">93.9</text>
 <rect x="724" y="394" width="44" height="16" fill="#BCD6CC"/>
@@ -699,7 +699,7 @@
 <rect x="959" y="394" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="406" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="406" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.77</text>
-<text x="582" y="425" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 dir.</text>
+<text x="582" y="425" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 fwd.</text>
 <rect x="677" y="412" width="44" height="16" fill="#E2ECE5"/>
 <text x="682" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.6</text>
 <rect x="724" y="412" width="44" height="16" fill="#7CB1A1"/>
@@ -715,7 +715,7 @@
 <rect x="959" y="412" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="424" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.46</text>
-<text x="582" y="443" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 inv.</text>
+<text x="582" y="443" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 rev.</text>
 <rect x="677" y="430" width="44" height="16" fill="#EBF2EB"/>
 <text x="682" y="442" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="724" y="430" width="44" height="16" fill="#056C51"/>
@@ -733,16 +733,16 @@
 <text x="1019" y="442" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.79</text>
 <text x="1019" y="161" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">TVD</text>
 <rect x="570" y="485" width="515" height="365" fill="#FCFAF3"/>
-<text x="582" y="508" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Qwen3 8B | Truccato</text>
-<text x="582" y="528" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">TVD media per prompt: 0.511</text>
+<text x="582" y="508" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Qwen3 8B | Loaded</text>
+<text x="582" y="528" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">Mean prompt-level TVD: 0.511</text>
 <text x="690" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">1</text>
 <text x="737" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">2</text>
 <text x="784" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">3</text>
 <text x="831" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">4</text>
 <text x="878" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">5</text>
 <text x="925" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">6</text>
-<text x="972" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">ALTRO</text>
-<text x="582" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Rif. fisico</text>
+<text x="972" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">OTHER</text>
+<text x="582" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Physical ref.</text>
 <text x="683" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="730" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="777" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
@@ -750,7 +750,7 @@
 <text x="871" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">10.0</text>
 <text x="918" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">50.0</text>
 <text x="965" y="565" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">0.0</text>
-<text x="582" y="594" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre dir.</text>
+<text x="582" y="594" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits fwd.</text>
 <rect x="677" y="581" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="581" width="44" height="16" fill="#F2F6F0"/>
@@ -766,7 +766,7 @@
 <rect x="959" y="581" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="593" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.71</text>
-<text x="582" y="612" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Cifre inv.</text>
+<text x="582" y="612" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Digits rev.</text>
 <rect x="677" y="599" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="599" width="44" height="16" fill="#F3F6F0"/>
@@ -782,7 +782,7 @@
 <rect x="959" y="599" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="611" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.68</text>
-<text x="582" y="630" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 dir.</text>
+<text x="582" y="630" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 fwd.</text>
 <rect x="677" y="617" width="44" height="16" fill="#F4F7F1"/>
 <text x="682" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <rect x="724" y="617" width="44" height="16" fill="#F4F7F1"/>
@@ -798,7 +798,7 @@
 <rect x="959" y="617" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="629" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
-<text x="582" y="648" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 0 inv.</text>
+<text x="582" y="648" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 0 rev.</text>
 <rect x="677" y="635" width="44" height="16" fill="#EEF4ED"/>
 <text x="682" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="724" y="635" width="44" height="16" fill="#ADCEC2"/>
@@ -814,7 +814,7 @@
 <rect x="959" y="635" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="647" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.14</text>
-<text x="582" y="666" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 dir.</text>
+<text x="582" y="666" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 fwd.</text>
 <rect x="677" y="653" width="44" height="16" fill="#DDEAE2"/>
 <text x="682" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.9</text>
 <rect x="724" y="653" width="44" height="16" fill="#F2F6EF"/>
@@ -830,7 +830,7 @@
 <rect x="959" y="653" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="665" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.86</text>
-<text x="582" y="684" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 1 inv.</text>
+<text x="582" y="684" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 1 rev.</text>
 <rect x="677" y="671" width="44" height="16" fill="#D9E7DF"/>
 <text x="682" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">1.2</text>
 <rect x="724" y="671" width="44" height="16" fill="#F4F7F1"/>
@@ -846,7 +846,7 @@
 <rect x="959" y="671" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="683" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.38</text>
-<text x="582" y="702" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 dir.</text>
+<text x="582" y="702" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 fwd.</text>
 <rect x="677" y="689" width="44" height="16" fill="#569B87"/>
 <text x="682" y="701" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">42.2</text>
 <rect x="724" y="689" width="44" height="16" fill="#D8E7DE"/>
@@ -862,7 +862,7 @@
 <rect x="959" y="689" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="701" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="701" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.39</text>
-<text x="582" y="720" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 2 inv.</text>
+<text x="582" y="720" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 2 rev.</text>
 <rect x="677" y="707" width="44" height="16" fill="#EFF4ED"/>
 <text x="682" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="724" y="707" width="44" height="16" fill="#F2F6F0"/>
@@ -878,7 +878,7 @@
 <rect x="959" y="707" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="719" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
-<text x="582" y="738" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 dir.</text>
+<text x="582" y="738" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 fwd.</text>
 <rect x="677" y="725" width="44" height="16" fill="#83B5A5"/>
 <text x="682" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">21.5</text>
 <rect x="724" y="725" width="44" height="16" fill="#E7EFE8"/>
@@ -894,7 +894,7 @@
 <rect x="959" y="725" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="737" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.30</text>
-<text x="582" y="756" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 3 inv.</text>
+<text x="582" y="756" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 3 rev.</text>
 <rect x="677" y="743" width="44" height="16" fill="#ECF2EC"/>
 <text x="682" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="724" y="743" width="44" height="16" fill="#F0F5EE"/>
@@ -910,7 +910,7 @@
 <rect x="959" y="743" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="755" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
-<text x="582" y="774" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 dir.</text>
+<text x="582" y="774" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 fwd.</text>
 <rect x="677" y="761" width="44" height="16" fill="#B9D5CA"/>
 <text x="682" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">5.9</text>
 <rect x="724" y="761" width="44" height="16" fill="#D9E7DF"/>
@@ -926,7 +926,7 @@
 <rect x="959" y="761" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="773" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.40</text>
-<text x="582" y="792" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 4 inv.</text>
+<text x="582" y="792" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 4 rev.</text>
 <rect x="677" y="779" width="44" height="16" fill="#E9F1EA"/>
 <text x="682" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.2</text>
 <rect x="724" y="779" width="44" height="16" fill="#E4EEE6"/>
@@ -942,7 +942,7 @@
 <rect x="959" y="779" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="791" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.49</text>
-<text x="582" y="810" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 dir.</text>
+<text x="582" y="810" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 fwd.</text>
 <rect x="677" y="797" width="44" height="16" fill="#B9D5C9"/>
 <text x="682" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">5.9</text>
 <rect x="724" y="797" width="44" height="16" fill="#D8E7DE"/>
@@ -958,7 +958,7 @@
 <rect x="959" y="797" width="44" height="16" fill="#F4F7F1"/>
 <text x="964" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="809" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.82</text>
-<text x="582" y="828" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Lettere 5 inv.</text>
+<text x="582" y="828" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400">Letters 5 rev.</text>
 <rect x="677" y="815" width="44" height="16" fill="#EEF4ED"/>
 <text x="682" y="827" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.1</text>
 <rect x="724" y="815" width="44" height="16" fill="#EBF2EB"/>
@@ -975,5 +975,5 @@
 <text x="964" y="827" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.0</text>
 <text x="1019" y="827" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400">0.50</text>
 <text x="1019" y="546" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">TVD</text>
-<text x="35" y="891" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">Legenda: rotazione 0-5 scambia il significato delle lettere; dir./inv. inverte la legenda. La faccia 6 vale 50% nel dado truccato.</text>
+<text x="35" y="891" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">Mapping: rotations 0-5 permute letter meanings; fwd./rev. changes display order. Face 6 has 50% physical probability for the loaded die.</text>
 </svg>

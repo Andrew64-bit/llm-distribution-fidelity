@@ -45,3 +45,5 @@ A local STOP file halts further launches, and a crash interrupts the block; insp
 ## Interpretation and limitations
 Report literal choices, decoded color frequencies and TVD per condition, per-block consistency, both-correct paired control scores, and separately fraction correctness. For x valid red responses, m missing and N planned attempts, the planned frequency can lie anywhere in [x/N,(x+m)/N]. At ties do not let equal-weight aggregation hide a fixed label preference. A simple alternative policy or shared serving randomness can still produce clustered outcomes. The block-based optional tests in [protocol](protocol.md) control error only under stated block independence or conditional-calibration assumptions, not because IDs differ or hours pass. No equivalence conclusion from non-significance. No mechanistic conclusion about a language model's internal representation.
 
+
+The original prompts, historical records and corresponding schema values remain in Italian for reproducibility (e.g. `rosso` = red and `blu` = blue); this is not a translation of the experimental inputs.

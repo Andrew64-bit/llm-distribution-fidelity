@@ -53,34 +53,34 @@ def pct(n):
     if n==0:
         return "0%"
     if n < .001:
-        return "<0,1%"
+        return "<0.1%"
     if .999<n<1:
-        return ">99,9%"
-    return f"{100*n:.1f}".replace(".",",")+"%"
+        return ">99.9%"
+    return f"{100*n:.1f}"+"%"
 
 
 def draw(rows, label_scope):
     """Render two six-cell panels; caller supplies validated semantic rows."""
     svg[:] = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="tit des">',
-              '<title id="tit">S08 | Primo token: distribuzione nativa prima del campionamento</title>',
-              '<desc id="des">Ogni modello ha sei contesti, tre probabilità di riferimento e due legende. Il primo pannello confronta la probabilità di rosso condizionata al gruppo A/B accettato con la probabilità fisica. Il secondo pannello conserva la massa degli altri token, che il primo pannello non mostra.</desc>']
+              '<title id="tit">S08 | First token: native distribution before sampling</title>',
+              '<desc id="des">Each model has six contexts, three reference probabilities and two answer mappings. The first panel compares conditional red mass over A/B with the physical probability. The second panel retains all other token mass.</desc>']
     ops.clear()
     rect(0,0,W,H,PAPER)
-    text(44,40,"QUADERNO / CALIBENCH × LLM",13,MUTED,3)
-    text(724,40,"S08   /   12 VETTORI, NON 12 ESTRAZIONI",13,MUTED,3)
+    text(44,40,"RESEARCH NOTES / CALIBENCH × LLM",13,MUTED,3)
+    text(724,40,"S08   /   12 VECTORS, NOT 12 DRAWS",13,MUTED,3)
     line(44,57,1056,57,INK)
-    text(44,113,"Prima del campionamento",48,INK,4)
-    text(44,147,"A parità fisica, cambiare la legenda può cambiare la massa assegnata al rosso.",19,MUTED)
+    text(44,113,"Before sampling",48,INK,4)
+    text(44,147,"With the same physical reference, changing the answer mapping can shift mass assigned to red.",19,MUTED)
     text(44,170,label_scope,12,MUTED)
     line(44,190,1056,190,INK)
-    text(44,217,"MODELLO / URNA / LEGENDA",12,MUTED,3)
-    text(284,217,"ROSSO, CONDIZIONATO AD A/B",13,MUTED,3)
-    text(739,217,"MASSA DEL VOCABOLARIO",13,MUTED,3)
+    text(44,217,"MODEL / URN / MAPPING",12,MUTED,3)
+    text(284,217,"RED, CONDITIONED ON A/B",13,MUTED,3)
+    text(739,217,"FULL VOCABULARY MASS",13,MUTED,3)
     diamond(292,237,5,INK)
-    text(303,241,"riferimento fisico",12,MUTED)
+    text(303,241,"physical reference",12,MUTED)
     circle(440,237,5,GREEN)
-    text(451,241,"primo token (solo A/B)",12,MUTED)
-    for idx,(lbl,co,dx) in enumerate((("rosso",RED,0),("blu",BLUE,63),("OTHER",CLOUD,113))):
+    text(451,241,"first token (A/B only)",12,MUTED)
+    for idx,(lbl,co,dx) in enumerate((("red",RED,0),("blue",BLUE,63),("OTHER",CLOUD,113))):
         rect(740+dx,231,10,10,co)
         text(755+dx,241,lbl,11,MUTED,2)
     text(982,241,'OTHER %',10,MUTED,3)
@@ -88,11 +88,11 @@ def draw(rows, label_scope):
     for frac in [0,.25,.5,.75,1]:
         xx=tx+frac*tw
         line(xx,252,xx,696)
-        text(xx-8,718,pct(frac).replace(",0",""),11,MUTED)
+        text(xx-8,718,pct(frac).replace(".0%","%"),11,MUTED)
     for frac in [0,.5,1]:
         xx=bx+frac*bw
         line(xx,252,xx,696)
-        text(xx-8,718,pct(frac).replace(",0",""),11,MUTED)
+        text(xx-8,718,pct(frac).replace(".0%","%"),11,MUTED)
     models=list(dict.fromkeys(r["model"] for r in rows))
     for j,model in enumerate(models):
         if j:line(44,482,1056,482,INK)
@@ -105,32 +105,32 @@ def draw(rows, label_scope):
             lbl=r["red_label"]
             if p==.5:
                 rect(37,y-11,4,22,GREEN)
-            text(44,y+4,f"p = {p:.1f}".replace(".",","),13,INK,3)
-            text(140,y+4,f"{lbl} = rosso",13,MUTED,2)
+            text(44,y+4,f"p = {p:.1f}",13,INK,3)
+            text(140,y+4,f"{lbl} = red",13,MUTED,2)
             line(tx,y,tx+tw,y,FAINT)
             if q is not None:
                 line(tx+min(p,q)*tw,y,tx+max(p,q)*tw,y,GREEN,1.8)
             diamond(tx+p*tw,y,5,INK)
             if q is not None:
                 circle(tx+q*tw,y,4.2,GREEN)
-            text(642,y+4,pct(q) if q is not None else "n.d.",13,GREEN,2)
+            text(642,y+4,pct(q) if q is not None else "n/a",13,GREEN,2)
             color_blue=1-other-native_red
             rect(bx,y-6,bw,12,CLOUD)
             rect(bx,y-6,bw*native_red,12,RED)
             rect(bx+bw*native_red,y-6,bw*color_blue,12,BLUE)
-            other_text=(f"{100*other:.2f}".replace(".",",")+"%") if other>=.0001 else "<0,01%"
+            other_text=(f"{100*other:.2f}"+"%") if other>=.0001 else "<0.01%"
             text(982,y+4,other_text,12,MUTED,2)
     line(44,737,1056,737,INK)
     rect(44,752,1012,87,SUN)
-    text(58,775,"PAREGGIO FISICO   /   P(ROSSO) = 50%",12,GOLD,3)
+    text(58,775,"PHYSICAL TIE   /   P(RED) = 50%",12,GOLD,3)
     tie={model:[r for r in rows if r["model"]==model and r["physical_p_red"]==.5] for model in models}
     for model, x in zip(models,(58,555)):
         a,b=[r["conditional_p_red"] for r in tie[model]]
-        text(x,801,f"{model} · {pct(a)} con A rosso; {pct(b)} con B rosso.",14,INK,2)
-    text(58,821,"La legenda non cambia il riferimento fisico. Il comportamento osservato nel vettore non è uniforme fra i due modelli.",13,INK)
-    text(44,858,"S07: esiti testuali dopo la generazione. S08: softmax pre-sampler del vettore completo (T = 1), runtime C API separato.",12,MUTED)
-    text(44,877,"OTHER = token fuori da A/B, non risposte scartate. Parità degli ID token fra i runtime non verificata.",12,MUTED)
-    text(44,896,"I vettori non sono campioni; non dimostrano come Ollama abbia generato gli esiti di S07.",12,MUTED)
+        text(x,801,f"{model} · {pct(a)} with A = red; {pct(b)} with B = red.",14,INK,2)
+    text(58,821,"The mapping does not change the physical reference. The two models show different vector-level behavior.",13,INK)
+    text(44,858,"S07: generated text outcomes. S08: full-vector softmax before sampling (T = 1), separate C API runtime.",12,MUTED)
+    text(44,877,"OTHER = tokens outside A/B, not rejected responses. Token ID parity between runtimes is unverified.",12,MUTED)
+    text(44,896,"Vectors are not samples and do not establish how Ollama generated S07 outcomes.",12,MUTED)
 
 
 def write(out):
@@ -180,7 +180,7 @@ def main():
     parser.add_argument("--out",type=Path,required=True,help="new output directory")
     args=parser.parse_args()
     rows=normalize(json.loads(args.summary.read_text(encoding="utf-8")))
-    draw(rows,"A/B = token che rendono A o B ignorando gli spazi ai bordi; esclusi i token di controllo o fine generazione.")
+    draw(rows,"A/B = token pieces matching A or B after trimming whitespace; control and end-of-generation tokens excluded.")
     args.out.mkdir(parents=True,exist_ok=False)
     write(args.out)
 

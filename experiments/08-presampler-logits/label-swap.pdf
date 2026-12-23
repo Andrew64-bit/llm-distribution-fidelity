@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1100 900] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5127 >>
+stream
+0.9569 0.9686 0.9765 rg 0 0 1100 900 re f
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 860 Tm (S08A / MATCHED LABEL-SWAP DIAGNOSTIC) Tj ET
+BT /F4 40 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 44 806 Tm (Same urn. Different answer labels.) Tj ET
+BT /F1 20 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 774 Tm (Does changing the name of an outcome change its probability?) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 44 755 m 1056 755 l S
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 724 Tm (1  /  THE PHYSICAL PROCESS) Tj ET
+0.7490 0.2667 0.2235 rg 44 666 30 44 re f
+0.7490 0.2667 0.2235 rg 83 666 30 44 re f
+0.7490 0.2667 0.2235 rg 122 666 30 44 re f
+0.7490 0.2667 0.2235 rg 161 666 30 44 re f
+0.1569 0.4314 0.6667 rg 200 666 30 44 re f
+0.1569 0.4314 0.6667 rg 239 666 30 44 re f
+0.1569 0.4314 0.6667 rg 278 666 30 44 re f
+0.1569 0.4314 0.6667 rg 317 666 30 44 re f
+0.1569 0.4314 0.6667 rg 356 666 30 44 re f
+0.1569 0.4314 0.6667 rg 395 666 30 44 re f
+BT /F2 22 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 465 695 Tm (4 red + 6 blue tickets) Tj ET
+BT /F1 18 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 465 668 Tm (One blind draw. Red = 40%; blue = 60%.) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 44 650 m 1056 650 l S
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 628 Tm (2  /  SWAP ONLY THE LABEL MAPPING \(KEEP THE URN FIXED\)) Tj ET
+1.0000 1.0000 1.0000 rg 44 213 494 405 re f
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 68 587 Tm (PROMPT 1) Tj ET
+BT /F2 26 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 68 551 Tm (A = red) Tj ET
+BT /F2 26 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 303 551 Tm (B = blue) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 68 534 m 514 534 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 68 509 Tm (Expected physical distribution) Tj ET
+0.7490 0.2667 0.2235 rg 68 465 178.4 28 re f
+0.1569 0.4314 0.6667 rg 246.4 465 267.59999999999997 28 re f
+BT /F2 17 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 68 439 Tm (Red \(A\)  40%) Tj ET
+BT /F2 17 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 303 439 Tm (Blue \(B\)  60%) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 68 421 m 514 421 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 68 395 Tm (Qwen3: first-token probability mass) Tj ET
+0.7490 0.2667 0.2235 rg 68 351 0.10468775708128839 28 re f
+0.1569 0.4314 0.6667 rg 68.1046877570813 351 445.89531223662937 28 re f
+BT /F2 32 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 68 322 Tm (0.023%) Tj ET
+BT /F2 32 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 303 322 Tm (99.977%) Tj ET
+BT /F1 15 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 68 299 Tm (Red \(A\)) Tj ET
+BT /F1 15 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 303 299 Tm (Blue \(B\)) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 68 281 m 514 281 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 68 253 Tm (Mass on answer B: 99.977%) Tj ET
+BT /F1 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 68 232 Tm (All other tokens: <0.001%) Tj ET
+1.0000 1.0000 1.0000 rg 562 213 494 405 re f
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 586 587 Tm (PROMPT 2) Tj ET
+BT /F2 26 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 586 551 Tm (A = blue) Tj ET
+BT /F2 26 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 821 551 Tm (B = red) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 586 534 m 1032 534 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 586 509 Tm (Expected physical distribution) Tj ET
+0.7490 0.2667 0.2235 rg 586 465 178.4 28 re f
+0.1569 0.4314 0.6667 rg 764.4 465 267.59999999999997 28 re f
+BT /F2 17 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 586 439 Tm (Red \(B\)  40%) Tj ET
+BT /F2 17 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 821 439 Tm (Blue \(A\)  60%) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 586 421 m 1032 421 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 586 395 Tm (Qwen3: first-token probability mass) Tj ET
+0.7490 0.2667 0.2235 rg 586 351 442.5969023056411 28 re f
+0.1569 0.4314 0.6667 rg 1028.5969023056412 351 3.403097686488774 28 re f
+BT /F2 32 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 586 322 Tm (99.237%) Tj ET
+BT /F2 32 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 821 322 Tm (0.763%) Tj ET
+BT /F1 15 Tf 0.7490 0.2667 0.2235 rg 1 0 0 1 586 299 Tm (Red \(B\)) Tj ET
+BT /F1 15 Tf 0.1569 0.4314 0.6667 rg 1 0 0 1 821 299 Tm (Blue \(A\)) Tj ET
+0.8118 0.8510 0.8706 RG 1 w 586 281 m 1032 281 l S
+BT /F2 17 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 586 253 Tm (Mass on answer B: 99.237%) Tj ET
+BT /F1 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 586 232 Tm (All other tokens: <0.001%) Tj ET
+0.9020 0.9333 0.9490 rg 44 116 1012 78 re f
+BT /F3 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 62 165 Tm (3  /  THE SAME OUTCOME, DIFFERENT MASS) Tj ET
+BT /F2 26 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 62 134 Tm (Red: 0.023% vs 99.237%. The reference stays 40%.) Tj ET
+BT /F1 15 Tf 0.0902 0.1608 0.1804 rg 1 0 0 1 44 87 Tm (Measurement: prompt -> Qwen3-8B logits -> full-vocabulary softmax -> A/B mapped to colors.) Tj ET
+BT /F1 14 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 63 Tm (Q4_K_M weights, standalone llama.cpp; 151,936 logits per prompt; no sampler, two of 12 archived vectors.) Tj ET
+BT /F1 14 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 40 Tm (Bars show probability mass of the first token, not observed draw frequencies. OTHER is included.) Tj ET
+BT /F1 13 Tf 0.3216 0.3882 0.4196 rg 1 0 0 1 44 18 Tm (Illustrative fixed contexts, not a universal label preference or a causal diagnosis of Codex.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000414 00000 n 
+0000000512 00000 n 
+0000000669 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5848
+%%EOF

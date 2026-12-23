@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" role="img" aria-labelledby="tit des">
+<title id="tit">Same urn, different first-token probabilities</title>
+<desc id="des">An urn contains four red and six blue tickets. Expected red probability is 40 percent in both prompts. With A meaning red, Qwen3 assigns red 0.023 percent mass; with B meaning red it assigns red 99.237 percent. The full vocabulary is included.</desc>
+<rect x="0" y="0" width="1100" height="900" fill="#F4F7F9"/>
+<text x="44" y="40" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">S08A / MATCHED LABEL-SWAP DIAGNOSTIC</text>
+<text x="44" y="94" fill="#17292E" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700">Same urn. Different answer labels.</text>
+<text x="44" y="126" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400">Does changing the name of an outcome change its probability?</text>
+<line x1="44" y1="145" x2="1056" y2="145" stroke="#CFD9DE" stroke-width="1"/>
+<text x="44" y="176" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">1  /  THE PHYSICAL PROCESS</text>
+<rect x="44" y="190" width="30" height="44" fill="#BF4439"/>
+<rect x="83" y="190" width="30" height="44" fill="#BF4439"/>
+<rect x="122" y="190" width="30" height="44" fill="#BF4439"/>
+<rect x="161" y="190" width="30" height="44" fill="#BF4439"/>
+<rect x="200" y="190" width="30" height="44" fill="#286EAA"/>
+<rect x="239" y="190" width="30" height="44" fill="#286EAA"/>
+<rect x="278" y="190" width="30" height="44" fill="#286EAA"/>
+<rect x="317" y="190" width="30" height="44" fill="#286EAA"/>
+<rect x="356" y="190" width="30" height="44" fill="#286EAA"/>
+<rect x="395" y="190" width="30" height="44" fill="#286EAA"/>
+<text x="465" y="205" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">4 red + 6 blue tickets</text>
+<text x="465" y="232" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">One blind draw. Red = 40%; blue = 60%.</text>
+<line x1="44" y1="250" x2="1056" y2="250" stroke="#CFD9DE" stroke-width="1"/>
+<text x="44" y="272" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">2  /  SWAP ONLY THE LABEL MAPPING (KEEP THE URN FIXED)</text>
+<rect x="44" y="282" width="494" height="405" fill="#FFFFFF"/>
+<text x="68" y="313" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">PROMPT 1</text>
+<text x="68" y="349" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">A = red</text>
+<text x="303" y="349" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">B = blue</text>
+<line x1="68" y1="366" x2="514" y2="366" stroke="#CFD9DE" stroke-width="1"/>
+<text x="68" y="391" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Expected physical distribution</text>
+<rect x="68" y="407" width="178.4" height="28" fill="#BF4439"/>
+<rect x="246.4" y="407" width="267.59999999999997" height="28" fill="#286EAA"/>
+<text x="68" y="461" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Red (A)  40%</text>
+<text x="303" y="461" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Blue (B)  60%</text>
+<line x1="68" y1="479" x2="514" y2="479" stroke="#CFD9DE" stroke-width="1"/>
+<text x="68" y="505" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Qwen3: first-token probability mass</text>
+<rect x="68" y="521" width="0.10468775708128839" height="28" fill="#BF4439"/>
+<rect x="68.1046877570813" y="521" width="445.89531223662937" height="28" fill="#286EAA"/>
+<text x="68" y="578" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">0.023%</text>
+<text x="303" y="578" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">99.977%</text>
+<text x="68" y="601" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Red (A)</text>
+<text x="303" y="601" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Blue (B)</text>
+<line x1="68" y1="619" x2="514" y2="619" stroke="#CFD9DE" stroke-width="1"/>
+<text x="68" y="647" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Mass on answer B: 99.977%</text>
+<text x="68" y="668" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">All other tokens: &lt;0.001%</text>
+<rect x="562" y="282" width="494" height="405" fill="#FFFFFF"/>
+<text x="586" y="313" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">PROMPT 2</text>
+<text x="586" y="349" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">A = blue</text>
+<text x="821" y="349" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">B = red</text>
+<line x1="586" y1="366" x2="1032" y2="366" stroke="#CFD9DE" stroke-width="1"/>
+<text x="586" y="391" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Expected physical distribution</text>
+<rect x="586" y="407" width="178.4" height="28" fill="#BF4439"/>
+<rect x="764.4" y="407" width="267.59999999999997" height="28" fill="#286EAA"/>
+<text x="586" y="461" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Red (B)  40%</text>
+<text x="821" y="461" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Blue (A)  60%</text>
+<line x1="586" y1="479" x2="1032" y2="479" stroke="#CFD9DE" stroke-width="1"/>
+<text x="586" y="505" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Qwen3: first-token probability mass</text>
+<rect x="586" y="521" width="442.5969023056411" height="28" fill="#BF4439"/>
+<rect x="1028.5969023056412" y="521" width="3.403097686488774" height="28" fill="#286EAA"/>
+<text x="586" y="578" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">99.237%</text>
+<text x="821" y="578" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">0.763%</text>
+<text x="586" y="601" fill="#BF4439" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Red (B)</text>
+<text x="821" y="601" fill="#286EAA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Blue (A)</text>
+<line x1="586" y1="619" x2="1032" y2="619" stroke="#CFD9DE" stroke-width="1"/>
+<text x="586" y="647" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Mass on answer B: 99.237%</text>
+<text x="586" y="668" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">All other tokens: &lt;0.001%</text>
+<rect x="44" y="706" width="1012" height="78" fill="#E6EEF2"/>
+<text x="62" y="735" fill="#52636B" font-family="'Courier New',monospace" font-size="13" font-weight="700">3  /  THE SAME OUTCOME, DIFFERENT MASS</text>
+<text x="62" y="766" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Red: 0.023% vs 99.237%. The reference stays 40%.</text>
+<text x="44" y="813" fill="#17292E" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Measurement: prompt -&gt; Qwen3-8B logits -&gt; full-vocabulary softmax -&gt; A/B mapped to colors.</text>
+<text x="44" y="837" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Q4_K_M weights, standalone llama.cpp; 151,936 logits per prompt; no sampler, two of 12 archived vectors.</text>
+<text x="44" y="860" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Bars show probability mass of the first token, not observed draw frequencies. OTHER is included.</text>
+<text x="44" y="882" fill="#52636B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Illustrative fixed contexts, not a universal label preference or a causal diagnosis of Codex.</text>
+</svg>

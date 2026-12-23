@@ -13,7 +13,9 @@ Read the [chronological research log](docs/research-log.md) for the motivations 
 - S08A: in two illustrative urn contexts with physical P(red)=0.4, Qwen3-8B Q4_K_M assigned red first-token mass 0.0002347 and 0.9923697 under two answer mappings. These are full-vocabulary softmax masses of standalone pre-sampler vectors, not empirical response frequencies or a causal diagnosis.
 - S09: full first-token logits in six-way fair and loaded dice contexts show further representation sensitivity; 56 vectors, no new sampled outcomes.
 
-![Presampler probability readout](experiments/08-presampler-logits/readout.svg)
+![Same urn, different answer labels: expected and measured first-token probability mass](experiments/08-presampler-logits/label-swap.svg)
+
+[All 12 contexts and method](experiments/08-presampler-logits/README.md#observations) · [Download figure (PDF)](experiments/08-presampler-logits/label-swap.pdf)
 
 The [review](docs/review-2026-12-22.md) records limits and related literature. The [English experiment guide](docs/experiment-guide-S01-S08.pdf) is a dated explanatory snapshot predating S09 and the S06 stop; the current experiment pages govern status.
 

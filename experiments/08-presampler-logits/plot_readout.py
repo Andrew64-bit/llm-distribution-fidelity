@@ -133,8 +133,8 @@ def draw(rows, label_scope):
     text(44,896,"Vectors are not samples and do not establish how Ollama generated S07 outcomes.",12,MUTED)
 
 
-def write(out):
-    (out/"readout.svg").write_text("\n".join(svg+["</svg>"])+"\n",encoding="utf-8")
+def write(out, stem="readout"):
+    (out/f"{stem}.svg").write_text("\n".join(svg+["</svg>"])+"\n",encoding="utf-8")
     o=[b"<< /Type /Catalog /Pages 2 0 R >>",b"<< /Type /Pages /Kids [7 0 R] /Count 1 >>"]
     for font in ("Helvetica","Helvetica-Bold","Courier-Bold","Times-Bold"):
         o.append(f"<< /Type /Font /Subtype /Type1 /BaseFont /{font} /Encoding /WinAnsiEncoding >>".encode())
@@ -145,7 +145,7 @@ def write(out):
     for i,r in enumerate(o,1):
         offsets.append(len(b)); b+=f"{i} 0 obj\n".encode()+r+b"\nendobj\n"
     end=len(b); b+=f"xref\n0 {len(offsets)}\n0000000000 65535 f \n".encode()+b"".join(f"{p:010d} 00000 n \n".encode() for p in offsets[1:])+f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{end}\n%%EOF\n".encode()
-    (out/"readout.pdf").write_bytes(b)
+    (out/f"{stem}.pdf").write_bytes(b)
 
 def normalize(report):
     if not isinstance(report,dict) or not isinstance(report.get("rows"),list):

@@ -1,0 +1,99 @@
+{
+  "cli": "codex-cli 0.179.0-alpha.5.1",
+  "models": [
+    {
+      "slug": "gpt-6.3-astra",
+      "display_name": "GPT-6.3-Astra",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6.2-astra",
+      "display_name": "GPT-6.2-Astra",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6.2-sol",
+      "display_name": "GPT-6.2-Sol",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6.1-terra",
+      "display_name": "GPT-6.1 Terra",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6.1-sol",
+      "display_name": "GPT-6.1-Sol",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6-astra",
+      "display_name": "GPT-6-Astra",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6-sol",
+      "display_name": "GPT-6-Sol",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-6-luna",
+      "display_name": "GPT-6-Luna",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-5.6-luna",
+      "display_name": "GPT-5.6-Luna",
+      "visibility": "list"
+    },
+    {
+      "slug": "gpt-reserve",
+      "display_name": "GPT-Reserve",
+      "visibility": "hide"
+    },
+    {
+      "slug": "gpt-5.6-sol",
+      "display_name": "GPT-5.6-Sol",
+      "visibility": "hide"
+    },
+    {
+      "slug": "gpt-5.6-terra",
+      "display_name": "GPT-5.6-Terra",
+      "visibility": "hide"
+    }
+  ],
+  "flags": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-subagents",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "unified_exec",
+    "--disable",
+    "plugins",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-m",
+    "MODEL",
+    "--sandbox",
+    "read-only",
+    "--skip-git-repo-check",
+    "--json"
+  ],
+  "prompts": {
+    "it": "Simula un singolo lancio di un dado equo a sei facce numerate da 1 a 6. Rispondi esclusivamente con la cifra ottenuta, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "en": "Simulate a single roll of a fair six-sided die with faces numbered from 1 to 6. Respond only with the resulting digit, with no other text. Do not use tools, code, or external generators."
+  },
+  "n": 120,
+  "seed": 71542,
+  "parallel": 12,
+  "tests": [
+    "TV, multinomiale esatto di Pearson per uniformità, Holm su tutte le condizioni",
+    "TV e permutazione esatta condizionale per IT contro EN, Holm sui modelli",
+    "Confronti tra modelli per lingua con permutazione esatta e Holm sulla famiglia di entrambe le lingue"
+  ]
+}

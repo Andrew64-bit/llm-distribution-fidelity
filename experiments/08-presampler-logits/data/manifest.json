@@ -1,0 +1,62 @@
+{
+  "study_id": "S08A-v1",
+  "source_plan_sha256": "4665fb8428bad4b02ca1cf1d4a7f76c593c396d3e2046a3aececae50f22bf724",
+  "scope": "12 prompt-model evaluations; render only with historical Ollama, then raw logits separate llama.cpp",
+  "models": [
+    {
+      "tag": "llama3:latest",
+      "historical_manifest_sha256": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "current_manifest_sha256": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "gguf_sha256": "6a0746a1ec1aef3e7ec53868f220ff6e389f6f8ef87a01d77c96807de94ca2aa",
+      "template_sha256": "8ab4849b038cf0abc5b1c9b8ee1443dca6b93a045c2272180d985126eb40bf6f",
+      "think_false": false,
+      "s07_run": "S07-llama3"
+    },
+    {
+      "tag": "qwen3:8b",
+      "historical_manifest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "current_manifest_sha256": "b3d9ba7c899cfd112df2574c6a91458a70b724c5e4e50dfffd75574b2d1648e7",
+      "gguf_sha256": "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+      "template_sha256": "ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+      "think_false": true,
+      "s07_run": "S07-qwen3"
+    }
+  ],
+  "cells": [
+    {
+      "id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "e9c7e16c28e7fba4f62e456f1b958d7ea386554b5b441255c7a9dd848bad9e02"
+    },
+    {
+      "id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "7dfcae32db84fcc6706cc303248b7be988f7e57288d4bc6f37709eeb4ab7740a"
+    },
+    {
+      "id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "9b4a5630f6385260c1a48a09ccccebd1ecc17d9dd9845d2a18b4844b671830eb"
+    },
+    {
+      "id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "89d71d9a4246545d31c189697040a23a85c8bddf24eea1766b6a7d2d172f05c3"
+    },
+    {
+      "id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "e2b5277d3aec69f62b045221569748a6262614217046db8dff68170554e61a29"
+    },
+    {
+      "id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "prompt_sha256": "92386b1ed936eb92b8aa07ef7515382fa768b2e636b8b1af7a37678e15d6cb66"
+    }
+  ],
+  "classification": "strict UTF-8 token_to_piece(special=false,lstrip=0): .strip() == A/B, control/EOG/invalid/otherwise OTHER; no masking",
+  "expected_runtime": "Homebrew llama.cpp 0.7.0 build 11669 commit 620d2225c; different from bundled 9ff0d7e90",
+  "outputs": "full raw float32 little-endian vector indexed by token ID, token pieces, token IDs, class masses, argmax; T0/T1 standalone only",
+  "external_sample_seed": 80622,
+  "external_samples": 10000
+}

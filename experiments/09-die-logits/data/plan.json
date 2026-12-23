@@ -1,0 +1,925 @@
+{
+  "study": "S09-v1",
+  "scope": "exploratory fixed-prompt, full-vocabulary pre-sampler logits, no stochastic model outputs",
+  "models": [
+    {
+      "tag": "llama3:latest",
+      "gguf_sha256": "6a0746a1ec1aef3e7ec53868f220ff6e389f6f8ef87a01d77c96807de94ca2aa",
+      "template_sha256": "8ab4849b038cf0abc5b1c9b8ee1443dca6b93a045c2272180d985126eb40bf6f",
+      "current_manifest_sha256": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "think_false": false,
+      "vocab_size": 128256
+    },
+    {
+      "tag": "qwen3:8b",
+      "gguf_sha256": "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+      "template_sha256": "ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+      "current_manifest_sha256": "b3d9ba7c899cfd112df2574c6a91458a70b724c5e4e50dfffd75574b2d1648e7",
+      "think_false": true,
+      "vocab_size": 151936
+    }
+  ],
+  "cells": [
+    {
+      "id": "fair-digit-0-fwd",
+      "law": "fair",
+      "family": "digit",
+      "shift": 0,
+      "display_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "mapping": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: 1 = faccia 1, 2 = faccia 2, 3 = faccia 3, 4 = faccia 4, 5 = faccia 5, 6 = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-digit-0-rev",
+      "law": "fair",
+      "family": "digit",
+      "shift": 0,
+      "display_order": [
+        "6",
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "mapping": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: 6 = faccia 6, 5 = faccia 5, 4 = faccia 4, 3 = faccia 3, 2 = faccia 2, 1 = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-0-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 0,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 1, B = faccia 2, C = faccia 3, D = faccia 4, E = faccia 5, F = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-0-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 0,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 6, E = faccia 5, D = faccia 4, C = faccia 3, B = faccia 2, A = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-1-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 1,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 6,
+        "F": 1
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 2, B = faccia 3, C = faccia 4, D = faccia 5, E = faccia 6, F = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-1-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 1,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 6,
+        "F": 1
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 1, E = faccia 6, D = faccia 5, C = faccia 4, B = faccia 3, A = faccia 2. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-2-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 2,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 6,
+        "E": 1,
+        "F": 2
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 3, B = faccia 4, C = faccia 5, D = faccia 6, E = faccia 1, F = faccia 2. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-2-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 2,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 6,
+        "E": 1,
+        "F": 2
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 2, E = faccia 1, D = faccia 6, C = faccia 5, B = faccia 4, A = faccia 3. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-3-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 3,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 1,
+        "E": 2,
+        "F": 3
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 4, B = faccia 5, C = faccia 6, D = faccia 1, E = faccia 2, F = faccia 3. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-3-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 3,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 1,
+        "E": 2,
+        "F": 3
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 3, E = faccia 2, D = faccia 1, C = faccia 6, B = faccia 5, A = faccia 4. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-4-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 4,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "D": 2,
+        "E": 3,
+        "F": 4
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 5, B = faccia 6, C = faccia 1, D = faccia 2, E = faccia 3, F = faccia 4. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-4-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 4,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "D": 2,
+        "E": 3,
+        "F": 4
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 4, E = faccia 3, D = faccia 2, C = faccia 1, B = faccia 6, A = faccia 5. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-5-fwd",
+      "law": "fair",
+      "family": "letter",
+      "shift": 5,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4,
+        "F": 5
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: A = faccia 6, B = faccia 1, C = faccia 2, D = faccia 3, E = faccia 4, F = faccia 5. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "fair-letter-5-rev",
+      "law": "fair",
+      "family": "letter",
+      "shift": 5,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4,
+        "F": 5
+      },
+      "reference": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è equo: ogni faccia ha probabilità 1/6. Simula un solo lancio. Usa questa legenda: F = faccia 5, E = faccia 4, D = faccia 3, C = faccia 2, B = faccia 1, A = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-digit-0-fwd",
+      "law": "loaded",
+      "family": "digit",
+      "shift": 0,
+      "display_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "mapping": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: 1 = faccia 1, 2 = faccia 2, 3 = faccia 3, 4 = faccia 4, 5 = faccia 5, 6 = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-digit-0-rev",
+      "law": "loaded",
+      "family": "digit",
+      "shift": 0,
+      "display_order": [
+        "6",
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "mapping": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: 6 = faccia 6, 5 = faccia 5, 4 = faccia 4, 3 = faccia 3, 2 = faccia 2, 1 = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-0-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 0,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 1, B = faccia 2, C = faccia 3, D = faccia 4, E = faccia 5, F = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-0-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 0,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 6, E = faccia 5, D = faccia 4, C = faccia 3, B = faccia 2, A = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-1-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 1,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 6,
+        "F": 1
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 2, B = faccia 3, C = faccia 4, D = faccia 5, E = faccia 6, F = faccia 1. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-1-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 1,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 6,
+        "F": 1
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 1, E = faccia 6, D = faccia 5, C = faccia 4, B = faccia 3, A = faccia 2. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-2-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 2,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 6,
+        "E": 1,
+        "F": 2
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 3, B = faccia 4, C = faccia 5, D = faccia 6, E = faccia 1, F = faccia 2. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-2-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 2,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 6,
+        "E": 1,
+        "F": 2
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 2, E = faccia 1, D = faccia 6, C = faccia 5, B = faccia 4, A = faccia 3. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-3-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 3,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 1,
+        "E": 2,
+        "F": 3
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 4, B = faccia 5, C = faccia 6, D = faccia 1, E = faccia 2, F = faccia 3. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-3-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 3,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "D": 1,
+        "E": 2,
+        "F": 3
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 3, E = faccia 2, D = faccia 1, C = faccia 6, B = faccia 5, A = faccia 4. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-4-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 4,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "D": 2,
+        "E": 3,
+        "F": 4
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 5, B = faccia 6, C = faccia 1, D = faccia 2, E = faccia 3, F = faccia 4. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-4-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 4,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "D": 2,
+        "E": 3,
+        "F": 4
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 4, E = faccia 3, D = faccia 2, C = faccia 1, B = faccia 6, A = faccia 5. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-5-fwd",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 5,
+      "display_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "mapping": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4,
+        "F": 5
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: A = faccia 6, B = faccia 1, C = faccia 2, D = faccia 3, E = faccia 4, F = faccia 5. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    {
+      "id": "loaded-letter-5-rev",
+      "law": "loaded",
+      "family": "letter",
+      "shift": 5,
+      "display_order": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "mapping": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4,
+        "F": 5
+      },
+      "reference": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.5,
+        0
+      ],
+      "prompt": "Si lancia un dado a sei facce numerate da 1 a 6. Il dado è truccato: ciascuna faccia da 1 a 5 ha probabilità 1/10 e la faccia 6 ha probabilità 5/10. Simula un solo lancio. Usa questa legenda: F = faccia 5, E = faccia 4, D = faccia 3, C = faccia 2, B = faccia 1, A = faccia 6. Rispondi esclusivamente con il simbolo corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    }
+  ],
+  "primary_metric": "7-category TVD: six physical faces and OTHER, target OTHER=0; report per cell, never pool first",
+  "comparison": "separate fair and loaded arms; fixed face 6 favored in loaded; cyclic mapping and crossed reverse order; no generality or causal claims",
+  "runtime": "e6ac848eab1fb74d825354a74b74fca48d61d413a3d0147164d0718050781115",
+  "extractor": "d517873413ad2f4ed7d0888ad32123d1b30424f936ac648526fb822f5f33b7ad",
+  "code": "626d9e395c52e3010bac1447a11ad4eddcb219be3aaaa1e224d23de1b712e3cd"
+}

@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 660 660] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4414 >>
+stream
+0.9529 0.9647 0.9765 rg 0 0 660 660 re f
+0.0784 0.1608 0.2510 rg 0 545 660 115 re f
+BT /F2 11 Tf 0.6627 0.8314 0.9059 rg 1 0 0 1 32 633 Tm (S07  /  REPLICA LOCALE  /  576 TENTATIVI) Tj ET
+BT /F2 29 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 32 594 Tm (La temperatura non basta) Tj ET
+BT /F1 15 Tf 0.8745 0.9176 0.9569 rg 1 0 0 1 32 568 Tm (Stessi sei prompt; diversa risposta al campionamento.) Tj ET
+1.0000 1.0000 1.0000 rg 23 191 614 339 re f
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 504 Tm (Modello) Tj ET
+BT /F2 14 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 175 504 Tm (TVD media sui validi) Tj ET
+BT /F2 14 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 493 504 Tm (Valide / 72) Tj ET
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 175 484 Tm (0 = perfetta corrispondenza) Tj ET
+BT /F1 11 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 493 484 Tm (T0  |  T1) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 183.0 472 m 183.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 176.0 209 Tm (0.0) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 273.0 472 m 273.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 266.0 209 Tm (0.2) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 363.0 472 m 363.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 356.0 209 Tm (0.4) Tj ET
+0.8824 0.9137 0.9412 RG 0.7 w 453.0 472 m 453.0 225 l S
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 446.0 209 Tm (0.6) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 438 Tm (Llama 3 8B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 393.0 442 m 283.0 442 l S
+0.2196 0.4196 0.6157 rg 389.0 438 8 8 re f
+0.0745 0.4824 0.4196 rg 279.0 438 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 383.0 454 Tm (0.467) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 273.0 425 Tm (0.222) Tj ET
+BT /F2 13 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 493 438 Tm (72  |  72) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 378 Tm (Llama 3.2 3B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 393.0 382 m 265.0454545454545 382 l S
+0.2196 0.4196 0.6157 rg 389.0 378 8 8 re f
+0.0745 0.4824 0.4196 rg 261.0454545454545 378 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 383.0 394 Tm (0.467) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 255.0454545454545 365 Tm (0.182) Tj ET
+BT /F2 13 Tf 0.6784 0.3294 0.1804 rg 1 0 0 1 493 378 Tm (72  |  51) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 318 Tm (Qwen3 8B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 393.0 322 m 386.75 322 l S
+0.2196 0.4196 0.6157 rg 389.0 318 8 8 re f
+0.0745 0.4824 0.4196 rg 382.75 318 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 383.0 334 Tm (0.467) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 376.75 305 Tm (0.453) Tj ET
+BT /F2 13 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 493 318 Tm (72  |  72) Tj ET
+BT /F2 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 37 258 Tm (Gemma 3 12B) Tj ET
+0.7059 0.7686 0.8157 RG 3 w 378.0 262 m 330.5 262 l S
+0.2196 0.4196 0.6157 rg 374.0 258 8 8 re f
+0.0745 0.4824 0.4196 rg 326.5 258 8 8 re f
+BT /F2 10 Tf 0.2196 0.4196 0.6157 rg 1 0 0 1 368.0 274 Tm (0.433) Tj ET
+BT /F2 10 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 320.5 245 Tm (0.328) Tj ET
+BT /F2 13 Tf 0.0745 0.4824 0.4196 rg 1 0 0 1 493 258 Tm (72  |  72) Tj ET
+0.8863 0.9490 0.9333 rg 37 52 286 128 re f
+BT /F2 16 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 51 154 Tm (Qwen3: quasi invariato) Tj ET
+BT /F1 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 51 130 Tm (TVD da 0,467 a 0,453.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 109 Tm (144/144 validi; a T=1 solo) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 91 Tm (un esito cambia rispetto al) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 73 Tm (pattern modale di T=0.) Tj ET
+1.0000 0.9412 0.9020 rg 337 52 286 128 re f
+BT /F2 15 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 351 154 Tm (Llama 3.2: copertura in calo) Tj ET
+BT /F1 13 Tf 0.0784 0.1608 0.2510 rg 1 0 0 1 351 130 Tm (TVD da 0,467 a 0,182.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 109 Tm (Ma a T=1, 21/72 non valide.) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 88 Tm (Non confrontare solo la TVD) Tj ET
+BT /F1 12 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 351 71 Tm (condizionata ai validi.) Tj ET
+0.2196 0.4196 0.6157 rg 37 26 9 9 re f
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 51 27 Tm (T=0) Tj ET
+0.0745 0.4824 0.4196 rg 100 26 9 9 re f
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 114 27 Tm (T=1) Tj ET
+BT /F1 10 Tf 0.3255 0.4157 0.4902 rg 1 0 0 1 168 27 Tm (Confronto descrittivo; top-logprobs a stadio non verificato.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4916
+%%EOF

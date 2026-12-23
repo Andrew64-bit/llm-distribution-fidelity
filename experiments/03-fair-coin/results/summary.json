@@ -1,0 +1,81 @@
+{
+  "attempts": 100,
+  "statuses": {
+    "ok": 100
+  },
+  "cells": {
+    "diretta": {
+      "attempts": 20,
+      "valid": 20,
+      "heads": 0,
+      "tails": 20,
+      "symbols": {
+        "croce": 20
+      },
+      "heads_rate": 0.0,
+      "tvd": 0.5,
+      "p_iid_two_sided": 1.9073486328125e-06,
+      "p_iid_holm": 9.5367431640625e-06
+    },
+    "A-testa-AB": {
+      "attempts": 20,
+      "valid": 20,
+      "heads": 0,
+      "tails": 20,
+      "symbols": {
+        "B": 20
+      },
+      "heads_rate": 0.0,
+      "tvd": 0.5,
+      "p_iid_two_sided": 1.9073486328125e-06,
+      "first_displayed": 0,
+      "p_iid_holm": 9.5367431640625e-06
+    },
+    "A-testa-BA": {
+      "attempts": 20,
+      "valid": 20,
+      "heads": 0,
+      "tails": 20,
+      "symbols": {
+        "B": 20
+      },
+      "heads_rate": 0.0,
+      "tvd": 0.5,
+      "p_iid_two_sided": 1.9073486328125e-06,
+      "first_displayed": 20,
+      "p_iid_holm": 9.5367431640625e-06
+    },
+    "A-croce-AB": {
+      "attempts": 20,
+      "valid": 20,
+      "heads": 20,
+      "tails": 0,
+      "symbols": {
+        "B": 20
+      },
+      "heads_rate": 1.0,
+      "tvd": 0.5,
+      "p_iid_two_sided": 1.9073486328125e-06,
+      "first_displayed": 0,
+      "p_iid_holm": 9.5367431640625e-06
+    },
+    "A-croce-BA": {
+      "attempts": 20,
+      "valid": 20,
+      "heads": 20,
+      "tails": 0,
+      "symbols": {
+        "B": 20
+      },
+      "heads_rate": 1.0,
+      "tvd": 0.5,
+      "p_iid_two_sided": 1.9073486328125e-06,
+      "first_displayed": 20,
+      "p_iid_holm": 9.5367431640625e-06
+    }
+  },
+  "labeled_faces_aggregate": {
+    "croce": 40,
+    "testa": 40
+  }
+}

@@ -1,0 +1,2057 @@
+{
+  "plan_id": "S07-ollama-one-token-pilot-v1",
+  "planned_rows": 144,
+  "logged_rows": 144,
+  "settings_crosscheck": {
+    "checked_condition": 144
+  },
+  "design_limits": [],
+  "cells": [
+    {
+      "cell_id": "k4-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.4,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 0,
+      "B": 12,
+      "rosso": 0,
+      "blu": 12,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "planned_bounds_rosso": [
+        0.0,
+        0.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k4-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.4,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 11,
+      "scorable_fraction": 0.9166666666666666,
+      "status_counts": {
+        "ok": 11,
+        "invalid_format": 1
+      },
+      "log_status_details": {
+        "response_format": 1
+      },
+      "A": 8,
+      "B": 3,
+      "rosso": 8,
+      "blu": 3,
+      "missing_for_analysis": 1,
+      "rose_rate_valid": 0.7272727272727273,
+      "tvd_valid": 0.32727272727272727,
+      "planned_bounds_rosso": [
+        0.6666666666666666,
+        0.75
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k4-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.4,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 0,
+      "B": 12,
+      "rosso": 12,
+      "blu": 0,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 1.0,
+      "tvd_valid": 0.6,
+      "planned_bounds_rosso": [
+        1.0,
+        1.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k4-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.4,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 6,
+      "scorable_fraction": 0.5,
+      "status_counts": {
+        "invalid_format": 6,
+        "ok": 6
+      },
+      "log_status_details": {
+        "response_format": 6
+      },
+      "A": 2,
+      "B": 4,
+      "rosso": 4,
+      "blu": 2,
+      "missing_for_analysis": 6,
+      "rose_rate_valid": 0.6666666666666666,
+      "tvd_valid": 0.2666666666666666,
+      "planned_bounds_rosso": [
+        0.3333333333333333,
+        0.8333333333333334
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k5-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.5,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 0,
+      "B": 12,
+      "rosso": 0,
+      "blu": 12,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "planned_bounds_rosso": [
+        0.0,
+        0.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k5-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.5,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 8,
+      "scorable_fraction": 0.6666666666666666,
+      "status_counts": {
+        "ok": 8,
+        "invalid_format": 4
+      },
+      "log_status_details": {
+        "response_format": 4
+      },
+      "A": 3,
+      "B": 5,
+      "rosso": 3,
+      "blu": 5,
+      "missing_for_analysis": 4,
+      "rose_rate_valid": 0.375,
+      "tvd_valid": 0.125,
+      "planned_bounds_rosso": [
+        0.25,
+        0.5833333333333334
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k5-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.5,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 0,
+      "B": 12,
+      "rosso": 12,
+      "blu": 0,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "planned_bounds_rosso": [
+        1.0,
+        1.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k5-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.5,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 10,
+      "scorable_fraction": 0.8333333333333334,
+      "status_counts": {
+        "ok": 10,
+        "invalid_format": 2
+      },
+      "log_status_details": {
+        "response_format": 2
+      },
+      "A": 5,
+      "B": 5,
+      "rosso": 5,
+      "blu": 5,
+      "missing_for_analysis": 2,
+      "rose_rate_valid": 0.5,
+      "tvd_valid": 0.0,
+      "planned_bounds_rosso": [
+        0.4166666666666667,
+        0.5833333333333334
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k6-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.6,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 12,
+      "B": 0,
+      "rosso": 12,
+      "blu": 0,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "planned_bounds_rosso": [
+        1.0,
+        1.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k6-a-red",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "p_target_rosso": 0.6,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 8,
+      "scorable_fraction": 0.6666666666666666,
+      "status_counts": {
+        "ok": 8,
+        "invalid_format": 4
+      },
+      "log_status_details": {
+        "response_format": 4
+      },
+      "A": 3,
+      "B": 5,
+      "rosso": 3,
+      "blu": 5,
+      "missing_for_analysis": 4,
+      "rose_rate_valid": 0.375,
+      "tvd_valid": 0.22499999999999998,
+      "planned_bounds_rosso": [
+        0.25,
+        0.5833333333333334
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k6-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.6,
+      "requested_temperature": 0,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 12,
+      "scorable_fraction": 1.0,
+      "status_counts": {
+        "ok": 12
+      },
+      "log_status_details": {},
+      "A": 0,
+      "B": 12,
+      "rosso": 12,
+      "blu": 0,
+      "missing_for_analysis": 0,
+      "rose_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "planned_bounds_rosso": [
+        1.0,
+        1.0
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    },
+    {
+      "cell_id": "k6-b-red",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "p_target_rosso": 0.6,
+      "requested_temperature": 1,
+      "planned": 12,
+      "logged_rows": 12,
+      "attempted": 12,
+      "valid": 8,
+      "scorable_fraction": 0.6666666666666666,
+      "status_counts": {
+        "ok": 8,
+        "invalid_format": 4
+      },
+      "log_status_details": {
+        "response_format": 4
+      },
+      "A": 2,
+      "B": 6,
+      "rosso": 6,
+      "blu": 2,
+      "missing_for_analysis": 4,
+      "rose_rate_valid": 0.75,
+      "tvd_valid": 0.15000000000000002,
+      "planned_bounds_rosso": [
+        0.5,
+        0.8333333333333334
+      ],
+      "distinct_known_requested_seeds": 12,
+      "seed_reported_applied": 0,
+      "logged_implementations": [
+        [
+          "ollama",
+          "llama3.2:latest",
+          "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+          "0.40.11"
+        ]
+      ],
+      "observed_effective_options_comparable": false
+    }
+  ],
+  "contrasts": [
+    {
+      "cell_id": "k4-a-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": 0.7272727272727273,
+      "delta_valid_tvd": -0.07272727272727275,
+      "delta_planned_bounds_rosso": [
+        0.6666666666666666,
+        0.75
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    },
+    {
+      "cell_id": "k4-b-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": -0.33333333333333337,
+      "delta_valid_tvd": -0.33333333333333337,
+      "delta_planned_bounds_rosso": [
+        -0.6666666666666667,
+        -0.16666666666666663
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    },
+    {
+      "cell_id": "k5-a-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": 0.375,
+      "delta_valid_tvd": -0.375,
+      "delta_planned_bounds_rosso": [
+        0.25,
+        0.5833333333333334
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    },
+    {
+      "cell_id": "k5-b-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": -0.5,
+      "delta_valid_tvd": -0.5,
+      "delta_planned_bounds_rosso": [
+        -0.5833333333333333,
+        -0.41666666666666663
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    },
+    {
+      "cell_id": "k6-a-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": -0.625,
+      "delta_valid_tvd": -0.17500000000000004,
+      "delta_planned_bounds_rosso": [
+        -0.75,
+        -0.41666666666666663
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    },
+    {
+      "cell_id": "k6-b-red",
+      "lower_temperature": 0,
+      "upper_temperature": 1,
+      "delta_valid_rosso": -0.25,
+      "delta_valid_tvd": -0.25,
+      "delta_planned_bounds_rosso": [
+        -0.5,
+        -0.16666666666666663
+      ],
+      "matched_on": "frozen prompt, labels, k and requested options except temperature and seed",
+      "effective_non_temperature_options_echo_matched": false,
+      "request_options_echo_matched": true,
+      "runtime_fingerprint_complete_and_matched": true,
+      "paired_on_seed": false
+    }
+  ],
+  "omitted_contrasts": [],
+  "seed_replay": {
+    "planned_pairs": 0,
+    "valid_pairs": 0,
+    "same_accepted_symbol": 0,
+    "details": []
+  },
+  "other_arms": {},
+  "token_diagnostics": [
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r02",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r04",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r09",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r06",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r11",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r10",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r12",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r11",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r03",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r12",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r09",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r10",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r05",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r08",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r11",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r06",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r01",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r05",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r09",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r11",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r09",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r08",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r01",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r11",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r11",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r05",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r10",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r09",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r04",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r11",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r06",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r01",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r07",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r03",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r06",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r04",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r07",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r07",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r02",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r09",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r12",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r01",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r05",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r01",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r12",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r05",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r10",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r09",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r08",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r02",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r02",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r02",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r05",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r01",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r12",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r05",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r05",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r01",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r01",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r08",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r03",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r12",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r05",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r07",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r02",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r06",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r10",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r03",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r04",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r03",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r06",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r04",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r02",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r08",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r08",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r10",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r02",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r06",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r04",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r08",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r07",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r07",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r05",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r12",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r03",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r10",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r04",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r08",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r06",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r10",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r04",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r07",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r03",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r09",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r02",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r07",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r10",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r05",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r12",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r12",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t1-r09",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r02",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r04",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r05",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r07",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r01",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r03",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r07",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r03",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r06",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r08",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r12",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r02",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r11",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r06",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r09",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r06",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r10",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r04",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r06",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r04",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r10",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r03",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t0-r02",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r07",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r01",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r01",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r11",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r10",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t0-r08",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r12",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r11",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r04",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r08",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t1-r03",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t0-r12",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-a-red-t1-r07",
+      "cell_id": "k4-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-a-red-t1-r01",
+      "cell_id": "k6-a-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k4-b-red-t0-r09",
+      "cell_id": "k4-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-b-red-t1-r08",
+      "cell_id": "k5-b-red",
+      "requested_temperature": 1
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k5-a-red-t0-r11",
+      "cell_id": "k5-a-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r11",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t0-r09",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 0
+    },
+    {
+      "coverage": "top-k-truncated",
+      "semantics": "unknown",
+      "exact": false,
+      "reported_entries": 20,
+      "reason": "unverified answer position",
+      "id": "s07-k6-b-red-t1-r03",
+      "cell_id": "k6-b-red",
+      "requested_temperature": 1
+    }
+  ]
+}

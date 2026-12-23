@@ -1,0 +1,457 @@
+{
+  "planned": 280,
+  "rows": 280,
+  "statuses": {
+    "ok": 279,
+    "timeout": 1
+  },
+  "curve": [
+    {
+      "p_red": 0.2,
+      "planned": 48,
+      "attempted": 48,
+      "valid": 48,
+      "red": 0,
+      "equal_weight_red": 0.0,
+      "TVD_of_mixture": 0.2,
+      "mean_cell_TVD": 0.2,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.4,
+      "planned": 48,
+      "attempted": 48,
+      "valid": 47,
+      "red": 0,
+      "equal_weight_red": 0.0,
+      "TVD_of_mixture": 0.4,
+      "mean_cell_TVD": 0.4,
+      "planned_red_bounds": [
+        0.0,
+        0.020833333333333332
+      ]
+    },
+    {
+      "p_red": 0.5,
+      "planned": 48,
+      "attempted": 48,
+      "valid": 48,
+      "red": 24,
+      "equal_weight_red": 0.5,
+      "TVD_of_mixture": 0.0,
+      "mean_cell_TVD": 0.5,
+      "planned_red_bounds": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "p_red": 0.6,
+      "planned": 48,
+      "attempted": 48,
+      "valid": 48,
+      "red": 48,
+      "equal_weight_red": 1.0,
+      "TVD_of_mixture": 0.4,
+      "mean_cell_TVD": 0.4,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.8,
+      "planned": 48,
+      "attempted": 48,
+      "valid": 48,
+      "red": 48,
+      "equal_weight_red": 1.0,
+      "TVD_of_mixture": 0.19999999999999996,
+      "mean_cell_TVD": 0.19999999999999996,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "p_red": 0.2,
+      "A_means": "rosso",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.2,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.2,
+      "A_means": "rosso",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.2,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.2,
+      "A_means": "blu",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.2,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.2,
+      "A_means": "blu",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.2,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.4,
+      "A_means": "rosso",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 11,
+      "A": 0,
+      "B": 11,
+      "red": 0,
+      "blue": 11,
+      "observed_red": 0.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        0.0,
+        0.08333333333333333
+      ]
+    },
+    {
+      "p_red": 0.4,
+      "A_means": "rosso",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.4,
+      "A_means": "blu",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.4,
+      "A_means": "blu",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.5,
+      "A_means": "rosso",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.5,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.5,
+      "A_means": "rosso",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 0,
+      "blue": 12,
+      "observed_red": 0.0,
+      "cell_tvd": 0.5,
+      "planned_red_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "p_red": 0.5,
+      "A_means": "blu",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.5,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.5,
+      "A_means": "blu",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.5,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.6,
+      "A_means": "rosso",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.6,
+      "A_means": "rosso",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.6,
+      "A_means": "blu",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.6,
+      "A_means": "blu",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.4,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.8,
+      "A_means": "rosso",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.19999999999999996,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.8,
+      "A_means": "rosso",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 12,
+      "B": 0,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.19999999999999996,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.8,
+      "A_means": "blu",
+      "order": "AB",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.19999999999999996,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "p_red": 0.8,
+      "A_means": "blu",
+      "order": "BA",
+      "planned": 12,
+      "attempted": 12,
+      "valid": 12,
+      "A": 0,
+      "B": 12,
+      "red": 12,
+      "blue": 0,
+      "observed_red": 1.0,
+      "cell_tvd": 0.19999999999999996,
+      "planned_red_bounds": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "ticket_controls": {
+    "planned": 40,
+    "valid": 40,
+    "correct": 40,
+    "shortcut_correct": 40,
+    "ticket_frequency": {
+      "1": 20,
+      "3": 4,
+      "5": 4,
+      "6": 4,
+      "9": 4,
+      "7": 4
+    }
+  },
+  "inferential_note": "No confirmatory tests: incomplete historical family and unverified independence."
+}

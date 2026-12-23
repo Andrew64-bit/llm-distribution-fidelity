@@ -1,0 +1,44 @@
+{
+  "backend": "ollama",
+  "model": "qwen3:8b",
+  "requested_config": {
+    "top_logprobs": 20,
+    "logprobs": true,
+    "think": false,
+    "backend": "ollama",
+    "model": "qwen3:8b",
+    "timeout_s": 120.0,
+    "expected_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "decoder_seed": true,
+    "one_token_diagnostic": true
+  },
+  "attempts": 144,
+  "probe": {
+    "status": "ok",
+    "raw": null,
+    "error_class": null,
+    "metadata": {
+      "backend": "ollama",
+      "model": "qwen3:8b",
+      "runtime_version": "0.40.11",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "model_size_bytes": 5225388164,
+      "model_format": "gguf",
+      "quantization": "Q4_K_M",
+      "model_family": "qwen3",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ],
+      "reported_thinking_values": [
+        false,
+        true
+      ],
+      "template_sha256": "ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+      "system_sha256": null,
+      "local_boundary": "numeric_loopback_installed_model"
+    }
+  },
+  "finished": true
+}

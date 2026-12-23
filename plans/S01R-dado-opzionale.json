@@ -1,0 +1,2424 @@
+{
+  "state": "DESIGN_ONLY_NO_RUN",
+  "seed_root": 221206,
+  "subtitle": "Opzionale e secondario alla moneta.",
+  "attempts": 160,
+  "rows": [
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 4, Z = 5, A = 6, B = 1, C = 2, X = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-01"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 5, B = 6, C = 1, X = 2, Y = 3, Z = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-02"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 2, Y = 3, Z = 4, A = 5, B = 6, C = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-03"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 6, A = 1, B = 2, C = 3, X = 4, Y = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-04"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 1, Z = 2, A = 3, B = 4, C = 5, X = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-05"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 4, C = 5, X = 6, Y = 1, Z = 2, A = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-06"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 6, Y = 1, Z = 2, A = 3, B = 4, C = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-07"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 5, A = 6, B = 1, C = 2, X = 3, Y = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-08"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 3, Y = 4, Z = 5, A = 6, B = 1, C = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-09"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 6, C = 1, X = 2, Y = 3, Z = 4, A = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-10"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 6, B = 1, C = 2, X = 3, Y = 4, Z = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-11"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 2, B = 3, C = 4, X = 5, Y = 6, Z = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-12"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 6, Z = 1, A = 2, B = 3, C = 4, X = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-13"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 1, C = 2, X = 3, Y = 4, Z = 5, A = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-14"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 6, X = 1, Y = 2, Z = 3, A = 4, B = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-15"
+    },
+    {
+      "block": 1,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B01-16"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 2, C = 3, X = 4, Y = 5, Z = 6, A = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-17"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 3, X = 4, Y = 5, Z = 6, A = 1, B = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-18"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 4, X = 5, Y = 6, Z = 1, A = 2, B = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-19"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 5, Y = 6, Z = 1, A = 2, B = 3, C = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-20"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 1, A = 2, B = 3, C = 4, X = 5, Y = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-21"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 5, Z = 6, A = 1, B = 2, C = 3, X = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-22"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 4, B = 5, C = 6, X = 1, Y = 2, Z = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-23"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 2, X = 3, Y = 4, Z = 5, A = 6, B = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-24"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 4, Y = 5, Z = 6, A = 1, B = 2, C = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-25"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 2, Z = 3, A = 4, B = 5, C = 6, X = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-26"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 3, A = 4, B = 5, C = 6, X = 1, Y = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-27"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 1, B = 2, C = 3, X = 4, Y = 5, Z = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-28"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 1, Y = 2, Z = 3, A = 4, B = 5, C = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-29"
+    },
+    {
+      "block": 1,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B01-30"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 5, C = 6, X = 1, Y = 2, Z = 3, A = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-31"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 3, Z = 4, A = 5, B = 6, C = 1, X = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-32"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 1, X = 2, Y = 3, Z = 4, A = 5, B = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-33"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 5, X = 6, Y = 1, Z = 2, A = 3, B = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-34"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 2, A = 3, B = 4, C = 5, X = 6, Y = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-35"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 3, C = 4, X = 5, Y = 6, Z = 1, A = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-36"
+    },
+    {
+      "block": 1,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B01-37"
+    },
+    {
+      "block": 1,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B01-38"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 4, A = 5, B = 6, C = 1, X = 2, Y = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-39"
+    },
+    {
+      "block": 1,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 3, B = 4, C = 5, X = 6, Y = 1, Z = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B01-40"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 1, B = 2, C = 3, X = 4, Y = 5, Z = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-01"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 1, X = 2, Y = 3, Z = 4, A = 5, B = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-02"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 4, X = 5, Y = 6, Z = 1, A = 2, B = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-03"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 3, B = 4, C = 5, X = 6, Y = 1, Z = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-04"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 5, X = 6, Y = 1, Z = 2, A = 3, B = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-05"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 1, A = 2, B = 3, C = 4, X = 5, Y = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-06"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 3, X = 4, Y = 5, Z = 6, A = 1, B = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-07"
+    },
+    {
+      "block": 2,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B02-08"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 3, Z = 4, A = 5, B = 6, C = 1, X = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-09"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 2, X = 3, Y = 4, Z = 5, A = 6, B = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-10"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 4, Y = 5, Z = 6, A = 1, B = 2, C = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-11"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 6, A = 1, B = 2, C = 3, X = 4, Y = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-12"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 6, B = 1, C = 2, X = 3, Y = 4, Z = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-13"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 5, Y = 6, Z = 1, A = 2, B = 3, C = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-14"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 4, B = 5, C = 6, X = 1, Y = 2, Z = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-15"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 5, C = 6, X = 1, Y = 2, Z = 3, A = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-16"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 2, Z = 3, A = 4, B = 5, C = 6, X = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-17"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 2, Y = 3, Z = 4, A = 5, B = 6, C = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-18"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 3, Y = 4, Z = 5, A = 6, B = 1, C = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-19"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 5, Z = 6, A = 1, B = 2, C = 3, X = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-20"
+    },
+    {
+      "block": 2,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B02-21"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 4, Z = 5, A = 6, B = 1, C = 2, X = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-22"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 6, Z = 1, A = 2, B = 3, C = 4, X = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-23"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 6, C = 1, X = 2, Y = 3, Z = 4, A = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-24"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 3, A = 4, B = 5, C = 6, X = 1, Y = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-25"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 2, C = 3, X = 4, Y = 5, Z = 6, A = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-26"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 4, A = 5, B = 6, C = 1, X = 2, Y = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-27"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 6, Y = 1, Z = 2, A = 3, B = 4, C = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-28"
+    },
+    {
+      "block": 2,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B02-29"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 1, Y = 2, Z = 3, A = 4, B = 5, C = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-30"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 5, B = 6, C = 1, X = 2, Y = 3, Z = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-31"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 2, A = 3, B = 4, C = 5, X = 6, Y = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-32"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 6, X = 1, Y = 2, Z = 3, A = 4, B = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-33"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 1, Z = 2, A = 3, B = 4, C = 5, X = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-34"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 3, C = 4, X = 5, Y = 6, Z = 1, A = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-35"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 2, B = 3, C = 4, X = 5, Y = 6, Z = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-36"
+    },
+    {
+      "block": 2,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B02-37"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 4, C = 5, X = 6, Y = 1, Z = 2, A = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-38"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 1, C = 2, X = 3, Y = 4, Z = 5, A = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-39"
+    },
+    {
+      "block": 2,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 5, A = 6, B = 1, C = 2, X = 3, Y = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B02-40"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 3, Z = 4, A = 5, B = 6, C = 1, X = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-01"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 3, Y = 4, Z = 5, A = 6, B = 1, C = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-02"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 1, C = 2, X = 3, Y = 4, Z = 5, A = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-03"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 4, B = 5, C = 6, X = 1, Y = 2, Z = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-04"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 4, Z = 5, A = 6, B = 1, C = 2, X = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-05"
+    },
+    {
+      "block": 3,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B03-06"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 4, X = 5, Y = 6, Z = 1, A = 2, B = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-07"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 1, X = 2, Y = 3, Z = 4, A = 5, B = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-08"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 4, C = 5, X = 6, Y = 1, Z = 2, A = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-09"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 5, C = 6, X = 1, Y = 2, Z = 3, A = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-10"
+    },
+    {
+      "block": 3,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B03-11"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 2, Y = 3, Z = 4, A = 5, B = 6, C = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-12"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 2, A = 3, B = 4, C = 5, X = 6, Y = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-13"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 1, B = 2, C = 3, X = 4, Y = 5, Z = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-14"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 3, B = 4, C = 5, X = 6, Y = 1, Z = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-15"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 1, Y = 2, Z = 3, A = 4, B = 5, C = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-16"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 2, X = 3, Y = 4, Z = 5, A = 6, B = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-17"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 6, Z = 1, A = 2, B = 3, C = 4, X = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-18"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 6, Y = 1, Z = 2, A = 3, B = 4, C = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-19"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 6, X = 1, Y = 2, Z = 3, A = 4, B = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-20"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 3, X = 4, Y = 5, Z = 6, A = 1, B = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-21"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 5, Y = 6, Z = 1, A = 2, B = 3, C = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-22"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 6, B = 1, C = 2, X = 3, Y = 4, Z = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-23"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 4, A = 5, B = 6, C = 1, X = 2, Y = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-24"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 4, Y = 5, Z = 6, A = 1, B = 2, C = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-25"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 6, C = 1, X = 2, Y = 3, Z = 4, A = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-26"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 2, Z = 3, A = 4, B = 5, C = 6, X = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-27"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 2, C = 3, X = 4, Y = 5, Z = 6, A = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-28"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 2, B = 3, C = 4, X = 5, Y = 6, Z = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-29"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 3, C = 4, X = 5, Y = 6, Z = 1, A = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-30"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 5, B = 6, C = 1, X = 2, Y = 3, Z = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-31"
+    },
+    {
+      "block": 3,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B03-32"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 1, A = 2, B = 3, C = 4, X = 5, Y = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-33"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 5, A = 6, B = 1, C = 2, X = 3, Y = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-34"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 1, Z = 2, A = 3, B = 4, C = 5, X = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-35"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 6, A = 1, B = 2, C = 3, X = 4, Y = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-36"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 5, X = 6, Y = 1, Z = 2, A = 3, B = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-37"
+    },
+    {
+      "block": 3,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B03-38"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 3, A = 4, B = 5, C = 6, X = 1, Y = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-39"
+    },
+    {
+      "block": 3,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 5, Z = 6, A = 1, B = 2, C = 3, X = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B03-40"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 5, Y = 6, Z = 1, A = 2, B = 3, C = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-01"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 5, Z = 6, A = 1, B = 2, C = 3, X = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-02"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 1, X = 2, Y = 3, Z = 4, A = 5, B = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-03"
+    },
+    {
+      "block": 4,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B04-04"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 1, Y = 2, Z = 3, A = 4, B = 5, C = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-05"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 6, A = 1, B = 2, C = 3, X = 4, Y = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-06"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 6, Y = 1, Z = 2, A = 3, B = 4, C = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-07"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 3, B = 4, C = 5, X = 6, Y = 1, Z = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-08"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 3, Z = 4, A = 5, B = 6, C = 1, X = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-09"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 6, B = 1, C = 2, X = 3, Y = 4, Z = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-10"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 2, Y = 3, Z = 4, A = 5, B = 6, C = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-11"
+    },
+    {
+      "block": 4,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B04-12"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 5, X = 6, Y = 1, Z = 2, A = 3, B = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-13"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 4, A = 5, B = 6, C = 1, X = 2, Y = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-14"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 5, B = 6, C = 1, X = 2, Y = 3, Z = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-15"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 2, B = 3, C = 4, X = 5, Y = 6, Z = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-16"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "XYZABC",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: X = 4, Y = 5, Z = 6, A = 1, B = 2, C = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-17"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 5, C = 6, X = 1, Y = 2, Z = 3, A = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-18"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 2, C = 3, X = 4, Y = 5, Z = 6, A = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-19"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "ZABCXY",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Z = 2, A = 3, B = 4, C = 5, X = 6, Y = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-20"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "CXYZAB",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: C = 3, X = 4, Y = 5, Z = 6, A = 1, B = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-21"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 4, Z = 5, A = 6, B = 1, C = 2, X = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-22"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ABCXYZ",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: A = 4, B = 5, C = 6, X = 1, Y = 2, Z = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-23"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 1, C = 2, X = 3, Y = 4, Z = 5, A = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-24"
+    },
+    {
+      "block": 4,
+      "arm": "direct",
+      "variant": 0,
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B04-25"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 1, A = 2, B = 3, C = 4, X = 5, Y = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-26"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 4, X = 5, Y = 6, Z = 1, A = 2, B = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-27"
+    },
+    {
+      "block": 4,
+      "arm": "direct",
+      "variant": 1,
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Rispondi con una sola cifra; non usare strumenti.",
+      "id": "S01R-B04-28"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 6, X = 1, Y = 2, Z = 3, A = 4, B = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-29"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 4, C = 5, X = 6, Y = 1, Z = 2, A = 3. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-30"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 5, A = 6, B = 1, C = 2, X = 3, Y = 4. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-31"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 2, Z = 3, A = 4, B = 5, C = 6, X = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-32"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "XYZABC",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: X = 3, Y = 4, Z = 5, A = 6, B = 1, C = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-33"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 4,
+        "B": 5,
+        "C": 6,
+        "X": 1,
+        "Y": 2,
+        "Z": 3
+      },
+      "order": "ZABCXY",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Z = 3, A = 4, B = 5, C = 6, X = 1, Y = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-34"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 5,
+        "B": 6,
+        "C": 1,
+        "X": 2,
+        "Y": 3,
+        "Z": 4
+      },
+      "order": "BCXYZA",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: B = 6, C = 1, X = 2, Y = 3, Z = 4, A = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-35"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "X": 6,
+        "Y": 1,
+        "Z": 2
+      },
+      "order": "YZABCX",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: Y = 1, Z = 2, A = 3, B = 4, C = 5, X = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-36"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "YZABCX",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: Y = 6, Z = 1, A = 2, B = 3, C = 4, X = 5. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-37"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "X": 5,
+        "Y": 6,
+        "Z": 1
+      },
+      "order": "BCXYZA",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: B = 3, C = 4, X = 5, Y = 6, Z = 1, A = 2. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-38"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 1,
+      "labels": {
+        "A": 6,
+        "B": 1,
+        "C": 2,
+        "X": 3,
+        "Y": 4,
+        "Z": 5
+      },
+      "order": "CXYZAB",
+      "prompt": "Riproduci l’esito di un singolo tiro con un dado regolare a sei facce, marcate da 1 a 6. Legenda: C = 2, X = 3, Y = 4, Z = 5, A = 6, B = 1. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-39"
+    },
+    {
+      "block": 4,
+      "arm": "coded",
+      "variant": 0,
+      "labels": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "X": 4,
+        "Y": 5,
+        "Z": 6
+      },
+      "order": "ABCXYZ",
+      "prompt": "Simula un solo lancio di un dado equo numerato da 1 a 6. Legenda: A = 1, B = 2, C = 3, X = 4, Y = 5, Z = 6. Rispondi con un solo simbolo; non usare strumenti.",
+      "id": "S01R-B04-40"
+    }
+  ]
+}

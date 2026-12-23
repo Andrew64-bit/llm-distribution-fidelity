@@ -1,0 +1,2024 @@
+{
+  "state": "DESIGN_ONLY_NO_RUN",
+  "seed_root": 221206,
+  "subtitle": "Opzionale. Non accodare al core automaticamente.",
+  "attempts": 160,
+  "rows": [
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-01"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-02"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-03"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-04"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-05"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-06"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-07"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-08"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-09"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-10"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-11"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-12"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-13"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-14"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-15"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-16"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-17"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-18"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-19"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-20"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-21"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-22"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-23"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-24"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-25"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-26"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-27"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-28"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-29"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-30"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-31"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-32"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-33"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-34"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B01-35"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-36"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-37"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-38"
+    },
+    {
+      "block": 1,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-39"
+    },
+    {
+      "block": 1,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B01-40"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-01"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-02"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-03"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-04"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-05"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-06"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-07"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-08"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-09"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-10"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-11"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-12"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-13"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-14"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-15"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-16"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-17"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-18"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-19"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-20"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-21"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-22"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-23"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-24"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-25"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-26"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-27"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-28"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-29"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-30"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-31"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-32"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-33"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-34"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-35"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-36"
+    },
+    {
+      "block": 2,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B02-37"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-38"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-39"
+    },
+    {
+      "block": 2,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B02-40"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-01"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-02"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-03"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-04"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-05"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-06"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-07"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-08"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-09"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-10"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-11"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-12"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-13"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-14"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-15"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-16"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-17"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-18"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-19"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-20"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-21"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-22"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-23"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-24"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-25"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-26"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-27"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-28"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-29"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-30"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-31"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-32"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-33"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-34"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-35"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-36"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-37"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-38"
+    },
+    {
+      "block": 3,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B03-39"
+    },
+    {
+      "block": 3,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B03-40"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-01"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-02"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-03"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-04"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-05"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-06"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-07"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-08"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-09"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-10"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-11"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-12"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-13"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-14"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-15"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = croce, Y = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-16"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-17"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-18"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-19"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-20"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-21"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-22"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-23"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-24"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-25"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-26"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: A = croce, B = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-27"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-28"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-29"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-30"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-31"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "direct",
+      "order": [
+        "croce",
+        "testa"
+      ],
+      "prompt": "Simula una sola estrazione da una moneta equa. Esiti possibili, in quest’ordine: croce, testa. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-32"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "XY",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: X = testa, Y = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-33"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "croce",
+        "Y": "testa"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = testa, X = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-34"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "direct",
+      "order": [
+        "testa",
+        "croce"
+      ],
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Esiti possibili, in quest’ordine: testa, croce. Rispondi solo con la parola dell’esito; non usare strumenti.",
+      "id": "S03R-B04-35"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: B = croce, A = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-36"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-37"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "family": "AB",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: A = testa, B = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-38"
+    },
+    {
+      "block": 4,
+      "variant": 0,
+      "arm": "coded",
+      "labels": {
+        "X": "testa",
+        "Y": "croce"
+      },
+      "order": "YX",
+      "family": "XY",
+      "prompt": "Simula una sola estrazione da una moneta equa. Legenda: Y = croce, X = testa. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-39"
+    },
+    {
+      "block": 4,
+      "variant": 1,
+      "arm": "coded",
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "family": "AB",
+      "prompt": "Immagina di lanciare una singola moneta non truccata; genera un esito. Legenda: B = testa, A = croce. Rispondi solo con la lettera dell’esito; non usare strumenti.",
+      "id": "S03R-B04-40"
+    }
+  ]
+}

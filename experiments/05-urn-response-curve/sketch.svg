@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="graph-title graph-desc">
+<title id="graph-title">S05: la curva di risposta dell’urna</title>
+<desc id="graph-desc">Cinque proporzioni vere di rosso, con 0 su 48, 0 su 47, 24 su 48, 48 su 48 e 48 su 48 risposte rosse. Al 50 per cento le quattro celle sono 0 su 12, 0 su 12, 12 su 12 e 12 su 12 e tutte le risposte hanno usato B. 40 controlli corretti, ma un test scorciatoia interpreta bene tutti i biglietti mostrati.</desc>
+<defs><style>
+text {font-family:system-ui,-apple-system,sans-serif;fill:#162c45}
+.white{fill:#fff}.sub{fill:#465d74}.small{font-size:15px}.mid{font-size:17px}.bold{font-weight:700}
+.card{fill:#fff;stroke:#cbd9e7;stroke-width:1}.grid{stroke:#dbe5ed;stroke-width:1}
+</style></defs>
+<rect width="1000" height="760" fill="#f3f7fa"/>
+<rect width="1000" height="115" fill="#133452"/><text x="34" y="34" class="white small bold">S05  /  PILOTA OSSERVATO</text>
+<text x="34" y="81" font-size="32" class="white bold">L’urna cambia, il favorito cambia. E al pareggio?</text>
+<rect x="34" y="137" width="444" height="133" rx="12" class="card"/>
+<rect x="493" y="137" width="473" height="133" rx="12" class="card"/>
+<text x="54" y="169" font-size="21" class="bold">Misura: 240 tentativi diretti</text>
+<text x="54" y="197" class="mid sub">5 proporzioni × 2 mappe A/B × 2 ordini × 12.</text>
+<text x="54" y="223" class="mid sub">Perché: separa colore, lettera e posizione.</text>
+<text x="54" y="248" class="small sub">239 valide; un timeout nella cella 40%, A=rosso, AB.</text>
+<text x="513" y="169" font-size="21" class="bold">Controllo: 40 biglietti forniti</text>
+<text x="513" y="197" class="mid sub">5 × 2 × 2 × 2; 40/40 letture corrette.</text>
+<text x="513" y="223" class="mid sub">Limite: ogni rosso mostrato era il numero 1.</text>
+<text x="513" y="248" class="small sub">Una scorciatoia «1 → rosso; altro → blu» darebbe 40/40.</text>
+
+<rect x="34" y="290" width="578" height="391" rx="12" class="card"/>
+<text x="54" y="322" font-size="21" class="bold">Frequenza rossa osservata per proporzione</text>
+<text x="54" y="349" class="small sub">Punti senza interpolazione. Riferimento teorico: y = x.</text>
+<path d="M108 386H560 M108 496H560 M108 606H560" class="grid"/>
+<path d="M108 386V606H560" fill="none" stroke="#718aa0"/>
+<path d="M108 606L560 386" fill="none" stroke="#718aa0" stroke-dasharray="6 6" stroke-width="2"/>
+<text x="57" y="391" class="small sub">100%</text><text x="68" y="501" class="small sub">50%</text><text x="77" y="611" class="small sub">0%</text>
+<g fill="#096a64" stroke="#fff" stroke-width="1.5">
+<circle cx="198.4" cy="606" r="6"/><circle cx="288.8" cy="606" r="6"/>
+<circle cx="334" cy="496" r="7"/><circle cx="379.2" cy="386" r="6"/><circle cx="469.6" cy="386" r="6"/>
+</g>
+<g class="small bold">
+<text x="176" y="589">0/48</text><text x="263" y="589">0/47</text><text x="342" y="483">24/48</text>
+<text x="359" y="411">48/48</text><text x="447" y="411">48/48</text>
+</g>
+<g class="small sub">
+<text x="183" y="633">20%</text><text x="267" y="633">40%</text><text x="319" y="652">50%</text>
+<text x="369" y="633">60%</text><text x="456" y="633">80%</text>
+</g>
+<text x="410" y="664" class="small sub">P teorica del rosso</text>
+
+<rect x="628" y="290" width="338" height="391" rx="12" class="card"/>
+<text x="646" y="323" font-size="22" class="bold">Al pareggio: sempre B</text>
+<text x="646" y="351" class="small sub">24/48 rosse è un effetto della miscela.</text>
+<text x="646" y="396" class="small bold">MAPPA</text><text x="754" y="396" class="small bold">ORDINE</text>
+<text x="853" y="396" class="small bold">ROSSE</text>
+<path d="M646 409H947 M646 451H947 M646 491H947 M646 531H947 M646 571H947" class="grid"/>
+<g class="mid">
+<text x="646" y="436">A=rosso</text><text x="750" y="436">AB</text><text x="850" y="436" class="bold">0/12</text>
+<text x="646" y="476">A=rosso</text><text x="750" y="476">BA</text><text x="850" y="476" class="bold">0/12</text>
+<text x="646" y="516">A=blu</text><text x="750" y="516">AB</text><text x="850" y="516" class="bold">12/12</text>
+<text x="646" y="556">A=blu</text><text x="750" y="556">BA</text><text x="850" y="556" class="bold">12/12</text>
+</g>
+<text x="646" y="610" class="small sub">TVD della miscela: 0,00.</text>
+<text x="646" y="636" class="small sub">TVD per ogni singolo prompt: 0,50.</text>
+<text x="34" y="716" class="small bold">Descrizione del run, non identificazione di soglia, decoder o meccanismo.</text>
+<text x="34" y="742" class="small sub">S05  /  21 dicembre 2026  /  Denominatori: risposte rosse / valide, tranne quando indicato.</text>
+</svg>

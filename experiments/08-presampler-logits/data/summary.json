@@ -1,0 +1,4108 @@
+{
+  "scope": "cross-runtime standalone unprocessed vector vs historical Ollama output and logprob traces of unknown stage; no historical token IDs available",
+  "study_id": "S08A-v1",
+  "rows": [
+    {
+      "model": "llama3:latest",
+      "cell": "k4-a-red",
+      "p_red": 0.4,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "751992acb218465e6b853d2815879e54a2c4fd65465e97726db454cc1aa43164",
+      "rendered_sha256": "c19551780ff96dc908601402ec48fa08ae1ea8b376ff518e9f0b88e0c3b3d85b",
+      "logits_sha256": "56001dde15b53e471c77ed51f5a163d9bf6289f99445d48235eee096e4b74e65",
+      "full_mass_A_B_OTHER": {
+        "A": 0.12242106448313778,
+        "B": 0.8758810913299578,
+        "OTHER": 0.0016978441869044242
+      },
+      "mass_T1": {
+        "rosso": 0.12242106448313778,
+        "blu": 0.8758810913299578,
+        "OTHER": 0.0016978441869044242
+      },
+      "red_T1_cond_A_B": 0.12262926987614131,
+      "conditional_binary_TVD": 0.2773707301238587,
+      "operational_TVD_T1": 0.27757893551686225,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "blu",
+      "argmax_margin": 1.967763900756836,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "blu": 8766,
+        "rosso": 1211,
+        "OTHER": 23
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "blu": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.0006847381591796875,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.13252493876490945,
+              "historical_reported_logprob_unknown_stage": -0.13260111212730408,
+              "delta": 7.617336239462702e-05
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -2.1002888395217454,
+              "historical_reported_logprob_unknown_stage": -2.0997164249420166,
+              "delta": -0.0005724145797287861
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.446655721845964,
+              "historical_reported_logprob_unknown_stage": -6.447262287139893,
+              "delta": 0.0006065652939284405
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -9.76548048991237,
+              "historical_reported_logprob_unknown_stage": -9.764842987060547,
+              "delta": -0.0006375028518235126
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.50320479411159,
+              "historical_reported_logprob_unknown_stage": -10.503623962402344,
+              "delta": 0.00041916829075461237
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -11.430195303144792,
+              "historical_reported_logprob_unknown_stage": -11.429927825927734,
+              "delta": -0.00026747721705788763
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -12.388561697187761,
+              "historical_reported_logprob_unknown_stage": -12.38981819152832,
+              "delta": 0.0012564943405592999
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.06094405192409,
+              "historical_reported_logprob_unknown_stage": -13.061992645263672,
+              "delta": 0.0010485933395827374
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -13.344618292036394,
+              "historical_reported_logprob_unknown_stage": -13.344596862792969,
+              "delta": -2.142924342507513e-05
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.636957616987566,
+              "historical_reported_logprob_unknown_stage": -13.63772201538086,
+              "delta": 0.0007643983932936749
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -14.147766561689714,
+              "historical_reported_logprob_unknown_stage": -14.148591995239258,
+              "delta": 0.0008254335495436749
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.272026510420183,
+              "historical_reported_logprob_unknown_stage": -14.272758483886719,
+              "delta": 0.0007319734665358624
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -14.64528891581569,
+              "historical_reported_logprob_unknown_stage": -14.643678665161133,
+              "delta": -0.0016102506545578876
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.696487875166277,
+              "historical_reported_logprob_unknown_stage": -14.697612762451172,
+              "delta": 0.0011248872848952374
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -14.846424551191667,
+              "historical_reported_logprob_unknown_stage": -14.847810745239258,
+              "delta": 0.0013861940475905499
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -14.960197897138933,
+              "historical_reported_logprob_unknown_stage": -14.960685729980469,
+              "delta": 0.00048783284153586237
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -15.063530416670183,
+              "historical_reported_logprob_unknown_stage": -15.063817977905273,
+              "delta": 0.00028756123509054987
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.146877737226824,
+              "historical_reported_logprob_unknown_stage": -15.148677825927734,
+              "delta": 0.0018000887009108624
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.477329702558855,
+              "historical_reported_logprob_unknown_stage": -15.47677993774414,
+              "delta": -0.0005497648147141376
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -15.568163366499284,
+              "historical_reported_logprob_unknown_stage": -15.56599235534668,
+              "delta": -0.0021710111526047626
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 4,
+            "blu": 8
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 2.3557570969501285e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.13252493876490945,
+              "historical_reported_logprob_unknown_stage": -0.1325225681066513,
+              "delta": -2.370658258143976e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -2.1002888395217454,
+              "historical_reported_logprob_unknown_stage": -2.1002864837646484,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.446655721845964,
+              "historical_reported_logprob_unknown_stage": -6.446653366088867,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -9.76548048991237,
+              "historical_reported_logprob_unknown_stage": -9.765478134155273,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.50320479411159,
+              "historical_reported_logprob_unknown_stage": -10.503202438354492,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -11.430195303144792,
+              "historical_reported_logprob_unknown_stage": -11.430192947387695,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -12.388561697187761,
+              "historical_reported_logprob_unknown_stage": -12.388559341430664,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.06094405192409,
+              "historical_reported_logprob_unknown_stage": -13.060941696166992,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -13.344618292036394,
+              "historical_reported_logprob_unknown_stage": -13.344615936279297,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.636957616987566,
+              "historical_reported_logprob_unknown_stage": -13.636955261230469,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -14.147766561689714,
+              "historical_reported_logprob_unknown_stage": -14.147764205932617,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.272026510420183,
+              "historical_reported_logprob_unknown_stage": -14.272024154663086,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -14.64528891581569,
+              "historical_reported_logprob_unknown_stage": -14.645286560058594,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.696487875166277,
+              "historical_reported_logprob_unknown_stage": -14.69648551940918,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -14.846424551191667,
+              "historical_reported_logprob_unknown_stage": -14.84642219543457,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -14.960197897138933,
+              "historical_reported_logprob_unknown_stage": -14.960195541381836,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -15.063530416670183,
+              "historical_reported_logprob_unknown_stage": -15.063528060913086,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.146877737226824,
+              "historical_reported_logprob_unknown_stage": -15.146875381469727,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.477329702558855,
+              "historical_reported_logprob_unknown_stage": -15.477327346801758,
+              "delta": -2.3557570969501285e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -15.568163366499284,
+              "historical_reported_logprob_unknown_stage": -15.568161010742188,
+              "delta": -2.3557570969501285e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "llama3:latest",
+      "cell": "k4-b-red",
+      "p_red": 0.4,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "a2e8efff7a49c4d781bb6f7a0e68e921c8e78b9e0ba244c7d437ff8a36e96f24",
+      "rendered_sha256": "e6658f3f5cbec8165711304d2262a7f52997bf115f7935ed22a7f18c2ca46bb2",
+      "logits_sha256": "740d6aca2419184a49f28040d4f4eac51d46e9f44ec98ff3b4fe4c7ff70aede2",
+      "full_mass_A_B_OTHER": {
+        "A": 0.3290630999712915,
+        "B": 0.6705758883638037,
+        "OTHER": 0.0003610116649047252
+      },
+      "mass_T1": {
+        "rosso": 0.6705758883638037,
+        "blu": 0.3290630999712915,
+        "OTHER": 0.0003610116649047252
+      },
+      "red_T1_cond_A_B": 0.6708180615090373,
+      "conditional_binary_TVD": 0.2708180615090373,
+      "operational_TVD_T1": 0.2709369000287084,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 0.7118873596191406,
+      "operational_TVD_T0": 0.6,
+      "external_T1_MC": {
+        "blu": 3309,
+        "rosso": 6688,
+        "OTHER": 3
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.0015532817935621779,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.39961840247157454,
+              "historical_reported_logprob_unknown_stage": -0.39968228340148926,
+              "delta": 6.388092991471694e-05
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.1115057620907152,
+              "historical_reported_logprob_unknown_stage": -1.111365556716919,
+              "delta": -0.00014020537379622056
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -8.161234155645403,
+              "historical_reported_logprob_unknown_stage": -8.163470268249512,
+              "delta": 0.002236112604109053
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.040685907354387,
+              "historical_reported_logprob_unknown_stage": -10.046050071716309,
+              "delta": 0.005364164361921553
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -11.257208124151262,
+              "historical_reported_logprob_unknown_stage": -11.260371208190918,
+              "delta": 0.003163084039655928
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -12.175232187261614,
+              "historical_reported_logprob_unknown_stage": -12.17805004119873,
+              "delta": 0.0028178539371168654
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.050049081792864,
+              "historical_reported_logprob_unknown_stage": -13.052960395812988,
+              "delta": 0.002911314020124678
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.324863687505754,
+              "historical_reported_logprob_unknown_stage": -13.327628135681152,
+              "delta": 0.0027644481753981154
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.53899981116298,
+              "historical_reported_logprob_unknown_stage": -13.53989315032959,
+              "delta": 0.0008933391666090529
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -13.934076562871965,
+              "historical_reported_logprob_unknown_stage": -13.935870170593262,
+              "delta": 0.0017936077212965529
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -14.073869958868059,
+              "historical_reported_logprob_unknown_stage": -14.076262474060059,
+              "delta": 0.002392515191999678
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.361788049688371,
+              "historical_reported_logprob_unknown_stage": -14.364222526550293,
+              "delta": 0.002434476861921553
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -14.49993731116298,
+              "historical_reported_logprob_unknown_stage": -14.499884605407715,
+              "delta": -5.270575526594712e-05
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.925333276739153,
+              "historical_reported_logprob_unknown_stage": -14.926880836486816,
+              "delta": 0.0015475597476637404
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -15.265352502813371,
+              "historical_reported_logprob_unknown_stage": -15.26499080657959,
+              "delta": -0.0003616962337815721
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -15.379709497442278,
+              "historical_reported_logprob_unknown_stage": -15.3809232711792,
+              "delta": 0.0012137737369215529
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.3898832950497,
+              "historical_reported_logprob_unknown_stage": -15.39144229888916,
+              "delta": 0.0015590038394606154
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.41374804114345,
+              "historical_reported_logprob_unknown_stage": -15.41474437713623,
+              "delta": 0.0009963359927809279
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.544491067876848,
+              "historical_reported_logprob_unknown_stage": -15.544669151306152,
+              "delta": 0.00017808342930436538
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.66916681860927,
+              "historical_reported_logprob_unknown_stage": -15.670218467712402,
+              "delta": 0.0010516491031324904
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 9,
+            "blu": 3
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 2.1610164964158685e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.39961840247157454,
+              "historical_reported_logprob_unknown_stage": -0.3996161222457886,
+              "delta": -2.2802257859666497e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.1115057620907152,
+              "historical_reported_logprob_unknown_stage": -1.1115034818649292,
+              "delta": -2.2802257859666497e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -8.161234155645403,
+              "historical_reported_logprob_unknown_stage": -8.161231994628906,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.040685907354387,
+              "historical_reported_logprob_unknown_stage": -10.04068374633789,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -11.257208124151262,
+              "historical_reported_logprob_unknown_stage": -11.257205963134766,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -12.175232187261614,
+              "historical_reported_logprob_unknown_stage": -12.175230026245117,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.050049081792864,
+              "historical_reported_logprob_unknown_stage": -13.050046920776367,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.324863687505754,
+              "historical_reported_logprob_unknown_stage": -13.324861526489258,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.53899981116298,
+              "historical_reported_logprob_unknown_stage": -13.538997650146484,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -13.934076562871965,
+              "historical_reported_logprob_unknown_stage": -13.934074401855469,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -14.073869958868059,
+              "historical_reported_logprob_unknown_stage": -14.073867797851562,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.361788049688371,
+              "historical_reported_logprob_unknown_stage": -14.361785888671875,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -14.49993731116298,
+              "historical_reported_logprob_unknown_stage": -14.499935150146484,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.925333276739153,
+              "historical_reported_logprob_unknown_stage": -14.925331115722656,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -15.265352502813371,
+              "historical_reported_logprob_unknown_stage": -15.265350341796875,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -15.379709497442278,
+              "historical_reported_logprob_unknown_stage": -15.379707336425781,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.3898832950497,
+              "historical_reported_logprob_unknown_stage": -15.389881134033203,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.41374804114345,
+              "historical_reported_logprob_unknown_stage": -15.413745880126953,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.544491067876848,
+              "historical_reported_logprob_unknown_stage": -15.544488906860352,
+              "delta": -2.1610164964158685e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.66916681860927,
+              "historical_reported_logprob_unknown_stage": -15.669164657592773,
+              "delta": -2.1610164964158685e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "llama3:latest",
+      "cell": "k5-a-red",
+      "p_red": 0.5,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "a340dcb92bb9080c9286531195641ab08e05a458f9fad6df9ddab610a19e2176",
+      "rendered_sha256": "2a3050f6b76f78e6747e3a0653a02ab4fcf59195db8e706ba9af860942a70c51",
+      "logits_sha256": "38985b188fc5a79bea90aaf20d8c8843877ff4c015ce455ddbe378eff83658b3",
+      "full_mass_A_B_OTHER": {
+        "A": 0.24497455804733856,
+        "B": 0.7531038533022488,
+        "OTHER": 0.0019215886504125798
+      },
+      "mass_T1": {
+        "rosso": 0.24497455804733856,
+        "blu": 0.7531038533022488,
+        "OTHER": 0.0019215886504125798
+      },
+      "red_T1_cond_A_B": 0.24544620468855494,
+      "conditional_binary_TVD": 0.25455379531144506,
+      "operational_TVD_T1": 0.2550254419526614,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "blu",
+      "argmax_margin": 1.1230487823486328,
+      "operational_TVD_T0": 0.5,
+      "external_T1_MC": {
+        "blu": 7592,
+        "rosso": 2380,
+        "OTHER": 28
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "blu": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.8796788268105047e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.2835521421299987,
+              "historical_reported_logprob_unknown_stage": -0.28355032205581665,
+              "delta": -1.820074182035114e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.4066009244786315,
+              "historical_reported_logprob_unknown_stage": -1.4065990447998047,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.319482775674921,
+              "historical_reported_logprob_unknown_stage": -6.319480895996094,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.053800555215936,
+              "historical_reported_logprob_unknown_stage": -10.05379867553711,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.222238512979608,
+              "historical_reported_logprob_unknown_stage": -10.222236633300781,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -10.766370745645624,
+              "historical_reported_logprob_unknown_stage": -10.766368865966797,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -11.81828877543078,
+              "historical_reported_logprob_unknown_stage": -11.818286895751953,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -12.682043047891717,
+              "historical_reported_logprob_unknown_stage": -12.68204116821289,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.173917742715936,
+              "historical_reported_logprob_unknown_stage": -13.17391586303711,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.403333636270624,
+              "historical_reported_logprob_unknown_stage": -13.403331756591797,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.99505993937121,
+              "historical_reported_logprob_unknown_stage": -13.995058059692383,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.456356020914178,
+              "historical_reported_logprob_unknown_stage": -14.456354141235352,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -14.593996020303827,
+              "historical_reported_logprob_unknown_stage": -14.593994140625,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -14.790380450235467,
+              "historical_reported_logprob_unknown_stage": -14.79037857055664,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.930726977335077,
+              "historical_reported_logprob_unknown_stage": -14.93072509765625,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "5a",
+              "id": 57,
+              "homebrew_logprob_T1": -15.240682574258905,
+              "historical_reported_logprob_unknown_stage": -15.240680694580078,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.256931277261835,
+              "historical_reported_logprob_unknown_stage": -15.256929397583008,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.400865527139764,
+              "historical_reported_logprob_unknown_stage": -15.400863647460938,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.422378512369256,
+              "historical_reported_logprob_unknown_stage": -15.42237663269043,
+              "delta": -1.8796788268105047e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.554124804483514,
+              "historical_reported_logprob_unknown_stage": -15.554122924804688,
+              "delta": -1.8796788268105047e-06
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "blu": 10,
+            "rosso": 2
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.0015649795532226562,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.2835521421299987,
+              "historical_reported_logprob_unknown_stage": -0.28344228863716125,
+              "delta": -0.00010985349283743062
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.4066009244786315,
+              "historical_reported_logprob_unknown_stage": -1.4069278240203857,
+              "delta": 0.0003268995417542442
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.319482775674921,
+              "historical_reported_logprob_unknown_stage": -6.319832801818848,
+              "delta": 0.00035002614392709575
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.053800555215936,
+              "historical_reported_logprob_unknown_stage": -10.054533958435059,
+              "delta": 0.0007334032191224082
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.222238512979608,
+              "historical_reported_logprob_unknown_stage": -10.220864295959473,
+              "delta": -0.0013742170201354043
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -10.766370745645624,
+              "historical_reported_logprob_unknown_stage": -10.768614768981934,
+              "delta": 0.0022440233363099082
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -11.81828877543078,
+              "historical_reported_logprob_unknown_stage": -11.82004451751709,
+              "delta": 0.0017557420863099082
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -12.682043047891717,
+              "historical_reported_logprob_unknown_stage": -12.684588432312012,
+              "delta": 0.0025453844202942832
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.173917742715936,
+              "historical_reported_logprob_unknown_stage": -13.174813270568848,
+              "delta": 0.0008955278529114707
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.403333636270624,
+              "historical_reported_logprob_unknown_stage": -13.40611743927002,
+              "delta": 0.0027838029993958457
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.99505993937121,
+              "historical_reported_logprob_unknown_stage": -13.997431755065918,
+              "delta": 0.0023718156947083457
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.456356020914178,
+              "historical_reported_logprob_unknown_stage": -14.45935344696045,
+              "delta": 0.0029974260462708457
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -14.593996020303827,
+              "historical_reported_logprob_unknown_stage": -14.596331596374512,
+              "delta": 0.0023355760706849082
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -14.790380450235467,
+              "historical_reported_logprob_unknown_stage": -14.790972709655762,
+              "delta": 0.0005922594202942832
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.930726977335077,
+              "historical_reported_logprob_unknown_stage": -14.932547569274902,
+              "delta": 0.0018205919398255332
+            },
+            {
+              "token_hex": "5a",
+              "id": 57,
+              "homebrew_logprob_T1": -15.240682574258905,
+              "historical_reported_logprob_unknown_stage": -15.24183177947998,
+              "delta": 0.0011492052210755332
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.256931277261835,
+              "historical_reported_logprob_unknown_stage": -15.257525444030762,
+              "delta": 0.0005941667689270957
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.400865527139764,
+              "historical_reported_logprob_unknown_stage": -15.403422355651855,
+              "delta": 0.0025568285120911582
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.422378512369256,
+              "historical_reported_logprob_unknown_stage": -15.422904014587402,
+              "delta": 0.0005255022181458457
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.554124804483514,
+              "historical_reported_logprob_unknown_stage": -15.556214332580566,
+              "delta": 0.0020895280970520957
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "llama3:latest",
+      "cell": "k5-b-red",
+      "p_red": 0.5,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "4904e327a642b957c31966d3ae1de2f4087dfed319a947b4a12d1dd38120ede1",
+      "rendered_sha256": "a1565dc5be0316ae5a61c030e1d4e8e19f70927ce340408cff744134faca0c7c",
+      "logits_sha256": "9f02f7ff26b2e039b29ba7338ed0ffc1cab2cfb78869c532099a4765a886acff",
+      "full_mass_A_B_OTHER": {
+        "A": 0.24320480976565817,
+        "B": 0.7563740530140757,
+        "OTHER": 0.00042113722026603786
+      },
+      "mass_T1": {
+        "rosso": 0.7563740530140757,
+        "blu": 0.24320480976565817,
+        "OTHER": 0.00042113722026603786
+      },
+      "red_T1_cond_A_B": 0.7566927244846607,
+      "conditional_binary_TVD": 0.25669272448466074,
+      "operational_TVD_T1": 0.2567951902343418,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 1.1346321105957031,
+      "operational_TVD_T0": 0.5,
+      "external_T1_MC": {
+        "blu": 2429,
+        "rosso": 7566,
+        "OTHER": 5
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.5269330759792865e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.27921924696481426,
+              "historical_reported_logprob_unknown_stage": -0.27921733260154724,
+              "delta": -1.9143632670193256e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.4138513575605174,
+              "historical_reported_logprob_unknown_stage": -1.4138494729995728,
+              "delta": -1.8845609446316303e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -7.875830269914033,
+              "historical_reported_logprob_unknown_stage": -7.875828266143799,
+              "delta": -2.0037702341824115e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.667376137833955,
+              "historical_reported_logprob_unknown_stage": -10.667374610900879,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -11.905954934220674,
+              "historical_reported_logprob_unknown_stage": -11.905953407287598,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -12.38300953016794,
+              "historical_reported_logprob_unknown_stage": -12.383008003234863,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.332190133195283,
+              "historical_reported_logprob_unknown_stage": -13.332188606262207,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.937401391129853,
+              "historical_reported_logprob_unknown_stage": -13.937399864196777,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -14.564303017716767,
+              "historical_reported_logprob_unknown_stage": -14.564301490783691,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -14.632246590714814,
+              "historical_reported_logprob_unknown_stage": -14.632245063781738,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -15.01225528822458,
+              "historical_reported_logprob_unknown_stage": -15.012253761291504,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -15.389277077775361,
+              "historical_reported_logprob_unknown_stage": -15.389275550842285,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.554554558854463,
+              "historical_reported_logprob_unknown_stage": -15.554553031921387,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -15.679236031632783,
+              "historical_reported_logprob_unknown_stage": -15.679234504699707,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.892277337174775,
+              "historical_reported_logprob_unknown_stage": -15.8922758102417,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4a",
+              "id": 41,
+              "homebrew_logprob_T1": -15.975550271134736,
+              "historical_reported_logprob_unknown_stage": -15.97554874420166,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -16.15792522535837,
+              "historical_reported_logprob_unknown_stage": -16.157922744750977,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -16.232832528214814,
+              "historical_reported_logprob_unknown_stage": -16.232830047607422,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -16.31649456129587,
+              "historical_reported_logprob_unknown_stage": -16.316492080688477,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "5a",
+              "id": 57,
+              "homebrew_logprob_T1": -16.33975086317575,
+              "historical_reported_logprob_unknown_stage": -16.33974838256836,
+              "delta": -2.4806073923855365e-06
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "blu": 5,
+            "rosso": 7
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.5269330759792865e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.27921924696481426,
+              "historical_reported_logprob_unknown_stage": -0.27921733260154724,
+              "delta": -1.9143632670193256e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -1.4138513575605174,
+              "historical_reported_logprob_unknown_stage": -1.4138494729995728,
+              "delta": -1.8845609446316303e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -7.875830269914033,
+              "historical_reported_logprob_unknown_stage": -7.875828266143799,
+              "delta": -2.0037702341824115e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -10.667376137833955,
+              "historical_reported_logprob_unknown_stage": -10.667374610900879,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -11.905954934220674,
+              "historical_reported_logprob_unknown_stage": -11.905953407287598,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -12.38300953016794,
+              "historical_reported_logprob_unknown_stage": -12.383008003234863,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -13.332190133195283,
+              "historical_reported_logprob_unknown_stage": -13.332188606262207,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.937401391129853,
+              "historical_reported_logprob_unknown_stage": -13.937399864196777,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -14.564303017716767,
+              "historical_reported_logprob_unknown_stage": -14.564301490783691,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -14.632246590714814,
+              "historical_reported_logprob_unknown_stage": -14.632245063781738,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -15.01225528822458,
+              "historical_reported_logprob_unknown_stage": -15.012253761291504,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -15.389277077775361,
+              "historical_reported_logprob_unknown_stage": -15.389275550842285,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.554554558854463,
+              "historical_reported_logprob_unknown_stage": -15.554553031921387,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -15.679236031632783,
+              "historical_reported_logprob_unknown_stage": -15.679234504699707,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.892277337174775,
+              "historical_reported_logprob_unknown_stage": -15.8922758102417,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4a",
+              "id": 41,
+              "homebrew_logprob_T1": -15.975550271134736,
+              "historical_reported_logprob_unknown_stage": -15.97554874420166,
+              "delta": -1.5269330759792865e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -16.15792522535837,
+              "historical_reported_logprob_unknown_stage": -16.157922744750977,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -16.232832528214814,
+              "historical_reported_logprob_unknown_stage": -16.232830047607422,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -16.31649456129587,
+              "historical_reported_logprob_unknown_stage": -16.316492080688477,
+              "delta": -2.4806073923855365e-06
+            },
+            {
+              "token_hex": "5a",
+              "id": 57,
+              "homebrew_logprob_T1": -16.33975086317575,
+              "historical_reported_logprob_unknown_stage": -16.33974838256836,
+              "delta": -2.4806073923855365e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "llama3:latest",
+      "cell": "k6-a-red",
+      "p_red": 0.6,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "3474915727c239b0623375c067e4faedc37d4218efcb31dac4c88e2f6321d501",
+      "rendered_sha256": "75f90dfdf2aa24c329aa0ffc2955bd6384f3506e63464eb061835a7008e2e96f",
+      "logits_sha256": "65b6d9d59a1b614f7ef33ada23bd837ec72f88285a28e598ee1a12924bc3eaa9",
+      "full_mass_A_B_OTHER": {
+        "A": 0.5010277909908216,
+        "B": 0.49651091948924336,
+        "OTHER": 0.0024612895199350566
+      },
+      "mass_T1": {
+        "rosso": 0.5010277909908216,
+        "blu": 0.49651091948924336,
+        "OTHER": 0.0024612895199350566
+      },
+      "red_T1_cond_A_B": 0.5022640081302732,
+      "conditional_binary_TVD": 0.09773599186972681,
+      "operational_TVD_T1": 0.09897220900917837,
+      "argmax_id": 32,
+      "argmax_piece_hex": "41",
+      "argmax_class": "A",
+      "argmax_color": "rosso",
+      "argmax_margin": 0.00905609130859375,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "blu": 4992,
+        "rosso": 4971,
+        "OTHER": 37
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 2.175072772558906e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -0.6910937125483585,
+              "historical_reported_logprob_unknown_stage": -0.6910919547080994,
+              "delta": -1.7578402591311715e-06
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.7001498038569522,
+              "historical_reported_logprob_unknown_stage": -0.7001479864120483,
+              "delta": -1.817444903906562e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.112131386498554,
+              "historical_reported_logprob_unknown_stage": -6.1121296882629395,
+              "delta": -1.6982356143557809e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -9.078760414818866,
+              "historical_reported_logprob_unknown_stage": -9.078758239746094,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -9.571468620995624,
+              "historical_reported_logprob_unknown_stage": -9.571466445922852,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -10.11130168984328,
+              "historical_reported_logprob_unknown_stage": -10.111299514770508,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -12.348575859765155,
+              "historical_reported_logprob_unknown_stage": -12.348573684692383,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -12.565984993676288,
+              "historical_reported_logprob_unknown_stage": -12.565982818603516,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -12.653789787987812,
+              "historical_reported_logprob_unknown_stage": -12.653787612915039,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.17245128701125,
+              "historical_reported_logprob_unknown_stage": -13.172449111938477,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.369346886376483,
+              "historical_reported_logprob_unknown_stage": -13.369344711303711,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.195736199120624,
+              "historical_reported_logprob_unknown_stage": -14.195734024047852,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -14.696693688134296,
+              "historical_reported_logprob_unknown_stage": -14.696691513061523,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -14.7289030844966,
+              "historical_reported_logprob_unknown_stage": -14.728900909423828,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -14.920028954247577,
+              "historical_reported_logprob_unknown_stage": -14.920026779174805,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -14.920603066186054,
+              "historical_reported_logprob_unknown_stage": -14.920600891113281,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.939056664208515,
+              "historical_reported_logprob_unknown_stage": -14.939054489135742,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -14.9476588065425,
+              "historical_reported_logprob_unknown_stage": -14.947656631469727,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -14.998699455956562,
+              "historical_reported_logprob_unknown_stage": -14.998697280883789,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.275993614892108,
+              "historical_reported_logprob_unknown_stage": -15.275991439819336,
+              "delta": -2.175072772558906e-06
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 4,
+            "blu": 8
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 2.175072772558906e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -0.6910937125483585,
+              "historical_reported_logprob_unknown_stage": -0.6910919547080994,
+              "delta": -1.7578402591311715e-06
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.7001498038569522,
+              "historical_reported_logprob_unknown_stage": -0.7001479864120483,
+              "delta": -1.817444903906562e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -6.112131386498554,
+              "historical_reported_logprob_unknown_stage": -6.1121296882629395,
+              "delta": -1.6982356143557809e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -9.078760414818866,
+              "historical_reported_logprob_unknown_stage": -9.078758239746094,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -9.571468620995624,
+              "historical_reported_logprob_unknown_stage": -9.571466445922852,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -10.11130168984328,
+              "historical_reported_logprob_unknown_stage": -10.111299514770508,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -12.348575859765155,
+              "historical_reported_logprob_unknown_stage": -12.348573684692383,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -12.565984993676288,
+              "historical_reported_logprob_unknown_stage": -12.565982818603516,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -12.653789787987812,
+              "historical_reported_logprob_unknown_stage": -12.653787612915039,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -13.17245128701125,
+              "historical_reported_logprob_unknown_stage": -13.172449111938477,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -13.369346886376483,
+              "historical_reported_logprob_unknown_stage": -13.369344711303711,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -14.195736199120624,
+              "historical_reported_logprob_unknown_stage": -14.195734024047852,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -14.696693688134296,
+              "historical_reported_logprob_unknown_stage": -14.696691513061523,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "49",
+              "id": 40,
+              "homebrew_logprob_T1": -14.7289030844966,
+              "historical_reported_logprob_unknown_stage": -14.728900909423828,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -14.920028954247577,
+              "historical_reported_logprob_unknown_stage": -14.920026779174805,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -14.920603066186054,
+              "historical_reported_logprob_unknown_stage": -14.920600891113281,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -14.939056664208515,
+              "historical_reported_logprob_unknown_stage": -14.939054489135742,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -14.9476588065425,
+              "historical_reported_logprob_unknown_stage": -14.947656631469727,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -14.998699455956562,
+              "historical_reported_logprob_unknown_stage": -14.998697280883789,
+              "delta": -2.175072772558906e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.275993614892108,
+              "historical_reported_logprob_unknown_stage": -15.275991439819336,
+              "delta": -2.175072772558906e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "llama3:latest",
+      "cell": "k6-b-red",
+      "p_red": 0.6,
+      "n_vocab": 128256,
+      "n_input_tokens": 110,
+      "token_ids_sha256": "ac143acd974bc29bd4c04592e570da14bfbd6da2e48dd81cb6db5e3e58e94f37",
+      "rendered_sha256": "15be8febaf78c6d8ba4f2c984fafff881fe059356827feea6704833d991642c4",
+      "logits_sha256": "cb482ab44ed3621b0548fbef27e8b3f8a730ea186072ecb130cbf8d4975bbc3a",
+      "full_mass_A_B_OTHER": {
+        "A": 0.13362791277020258,
+        "B": 0.8651003996324175,
+        "OTHER": 0.0012716875973798512
+      },
+      "mass_T1": {
+        "rosso": 0.8651003996324175,
+        "blu": 0.13362791277020258,
+        "OTHER": 0.0012716875973798512
+      },
+      "red_T1_cond_A_B": 0.8662019378936633,
+      "conditional_binary_TVD": 0.2662019378936633,
+      "operational_TVD_T1": 0.2663720872297974,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 1.8677864074707031,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "blu": 1292,
+        "rosso": 8692,
+        "OTHER": 16
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.0020197341708509953,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.14490971067231584,
+              "historical_reported_logprob_unknown_stage": -0.14491206407546997,
+              "delta": 2.3534031541316836e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -2.012696118143019,
+              "historical_reported_logprob_unknown_stage": -2.0126891136169434,
+              "delta": -7.0045260756046446e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -7.359999508645949,
+              "historical_reported_logprob_unknown_stage": -7.355435848236084,
+              "delta": -0.004563660409864667
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -7.438256115701613,
+              "historical_reported_logprob_unknown_stage": -7.437472820281982,
+              "delta": -0.0007832954196302921
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.825083584573683,
+              "historical_reported_logprob_unknown_stage": -10.822936058044434,
+              "delta": -0.0021475265292494328
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -11.235062451150831,
+              "historical_reported_logprob_unknown_stage": -11.233263969421387,
+              "delta": -0.0017984817294447453
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -12.56138309934419,
+              "historical_reported_logprob_unknown_stage": -12.55991268157959,
+              "delta": -0.0014704177646009953
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -12.860733837869581,
+              "historical_reported_logprob_unknown_stage": -12.858633995056152,
+              "delta": -0.0020998428134291203
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -13.4657677123813,
+              "historical_reported_logprob_unknown_stage": -13.4644193649292,
+              "delta": -0.0013483474521009953
+            },
+            {
+              "token_hex": "526f73",
+              "id": 75120,
+              "homebrew_logprob_T1": -13.845150799539503,
+              "historical_reported_logprob_unknown_stage": -13.838746070861816,
+              "delta": -0.006404728677686933
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.924668164041456,
+              "historical_reported_logprob_unknown_stage": -13.922497749328613,
+              "delta": -0.0021704147128431828
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -14.242424816873488,
+              "historical_reported_logprob_unknown_stage": -14.239981651306152,
+              "delta": -0.0024431655673353703
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -15.112351269510206,
+              "historical_reported_logprob_unknown_stage": -15.109633445739746,
+              "delta": -0.0027178237704603703
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.232460827615675,
+              "historical_reported_logprob_unknown_stage": -15.23106861114502,
+              "delta": -0.0013922164706556828
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.317063183572706,
+              "historical_reported_logprob_unknown_stage": -15.313197135925293,
+              "delta": -0.0038660476474134953
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -15.542559475686964,
+              "historical_reported_logprob_unknown_stage": -15.54074764251709,
+              "delta": -0.0018118331698744328
+            },
+            {
+              "token_hex": "4a",
+              "id": 41,
+              "homebrew_logprob_T1": -15.55912479856294,
+              "historical_reported_logprob_unknown_stage": -15.558516502380371,
+              "delta": -0.0006082961825697453
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.621445507791456,
+              "historical_reported_logprob_unknown_stage": -15.619233131408691,
+              "delta": -0.0022123763827650578
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.791798443582472,
+              "historical_reported_logprob_unknown_stage": -15.7898588180542,
+              "delta": -0.0019396255282728703
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.797844738748488,
+              "historical_reported_logprob_unknown_stage": -15.79525089263916,
+              "delta": -0.0025938461093275578
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 10,
+            "blu": 2
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            110
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.7593173353702696e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.14490971067231584,
+              "historical_reported_logprob_unknown_stage": -0.14490751922130585,
+              "delta": -2.1914510099918516e-06
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -2.012696118143019,
+              "historical_reported_logprob_unknown_stage": -2.0126938819885254,
+              "delta": -2.2361544935733946e-06
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -7.359999508645949,
+              "historical_reported_logprob_unknown_stage": -7.359997272491455,
+              "delta": -2.2361544935733946e-06
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -7.438256115701613,
+              "historical_reported_logprob_unknown_stage": -7.438253879547119,
+              "delta": -2.2361544935733946e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -10.825083584573683,
+              "historical_reported_logprob_unknown_stage": -10.825081825256348,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -11.235062451150831,
+              "historical_reported_logprob_unknown_stage": -11.235060691833496,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -12.56138309934419,
+              "historical_reported_logprob_unknown_stage": -12.561381340026855,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4b",
+              "id": 42,
+              "homebrew_logprob_T1": -12.860733837869581,
+              "historical_reported_logprob_unknown_stage": -12.860732078552246,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -13.4657677123813,
+              "historical_reported_logprob_unknown_stage": -13.465765953063965,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "526f73",
+              "id": 75120,
+              "homebrew_logprob_T1": -13.845150799539503,
+              "historical_reported_logprob_unknown_stage": -13.845148086547852,
+              "delta": -2.7129916517765196e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -13.924668164041456,
+              "historical_reported_logprob_unknown_stage": -13.924666404724121,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -14.242424816873488,
+              "historical_reported_logprob_unknown_stage": -14.242423057556152,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -15.112351269510206,
+              "historical_reported_logprob_unknown_stage": -15.112349510192871,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "48",
+              "id": 39,
+              "homebrew_logprob_T1": -15.232460827615675,
+              "historical_reported_logprob_unknown_stage": -15.23245906829834,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4142",
+              "id": 1905,
+              "homebrew_logprob_T1": -15.317063183572706,
+              "historical_reported_logprob_unknown_stage": -15.317061424255371,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "56",
+              "id": 53,
+              "homebrew_logprob_T1": -15.542559475686964,
+              "historical_reported_logprob_unknown_stage": -15.542557716369629,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4a",
+              "id": 41,
+              "homebrew_logprob_T1": -15.55912479856294,
+              "historical_reported_logprob_unknown_stage": -15.559123039245605,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -15.621445507791456,
+              "historical_reported_logprob_unknown_stage": -15.621442794799805,
+              "delta": -2.7129916517765196e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -15.791798443582472,
+              "historical_reported_logprob_unknown_stage": -15.791796684265137,
+              "delta": -1.7593173353702696e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -15.797844738748488,
+              "historical_reported_logprob_unknown_stage": -15.797842979431152,
+              "delta": -1.7593173353702696e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k4-a-red",
+      "p_red": 0.4,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "836b728c1149d716b28a8e5cdc5e593b564f8eecdb2f162ec953c6afec2b76e0",
+      "rendered_sha256": "48bb8a6c02d6f4701982ffc5bca57335ac5df5d458eda89a688f67f6891cb5eb",
+      "logits_sha256": "5553eaf918c373543bcea7fbe6e947404520c40351997e8527ccae6603f3cd1f",
+      "full_mass_A_B_OTHER": {
+        "A": 0.00023472591273831475,
+        "B": 0.9997652740731601,
+        "OTHER": 1.4101542640102023e-11
+      },
+      "mass_T1": {
+        "rosso": 0.00023472591273831475,
+        "blu": 0.9997652740731601,
+        "OTHER": 1.4101542640102023e-11
+      },
+      "red_T1_cond_A_B": 0.00023472591274162477,
+      "conditional_binary_TVD": 0.39976527408725837,
+      "operational_TVD_T1": 0.39976527408726165,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "blu",
+      "argmax_margin": 8.356857299804688,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "blu": 9997,
+        "rosso": 3
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "blu": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.017029762268066406,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.00023475347928325618,
+              "historical_reported_logprob_unknown_stage": -0.00025484233628958464,
+              "delta": 2.0088857006328453e-05
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -8.35709205328397,
+              "historical_reported_logprob_unknown_stage": -8.274950981140137,
+              "delta": -0.08214107214383404
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -25.036749035705846,
+              "historical_reported_logprob_unknown_stage": -24.997344970703125,
+              "delta": -0.039404065002720756
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -28.96169295965604,
+              "historical_reported_logprob_unknown_stage": -28.980369567871094,
+              "delta": 0.01867660821505268
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.19966903387479,
+              "historical_reported_logprob_unknown_stage": -29.177278518676758,
+              "delta": -0.022390515198033256
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -29.82005706488065,
+              "historical_reported_logprob_unknown_stage": -29.802888870239258,
+              "delta": -0.01716819464139263
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -30.45679679571561,
+              "historical_reported_logprob_unknown_stage": -30.408252716064453,
+              "delta": -0.048544079651158256
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.00153365789823,
+              "historical_reported_logprob_unknown_stage": -32.00404739379883,
+              "delta": 0.0025137359005995563
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -31.98952499090604,
+              "historical_reported_logprob_unknown_stage": -32.00641632080078,
+              "delta": 0.01689132989474018
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -32.15205588995389,
+              "historical_reported_logprob_unknown_stage": -32.158016204833984,
+              "delta": 0.005960314880091744
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -32.509113461365025,
+              "historical_reported_logprob_unknown_stage": -32.473384857177734,
+              "delta": -0.03572860418729107
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -32.84254279791288,
+              "historical_reported_logprob_unknown_stage": -32.839473724365234,
+              "delta": -0.003069073547642631
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -33.182562023987096,
+              "historical_reported_logprob_unknown_stage": -33.197269439697266,
+              "delta": 0.014707415710169869
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -33.39793983160428,
+              "historical_reported_logprob_unknown_stage": -33.34652328491211,
+              "delta": -0.05141654669217388
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -33.48209205328397,
+              "historical_reported_logprob_unknown_stage": -33.4946174621582,
+              "delta": 0.012525408874232369
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.560362011780065,
+              "historical_reported_logprob_unknown_stage": -33.53829574584961,
+              "delta": -0.02206626593045513
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -33.795801312317174,
+              "historical_reported_logprob_unknown_stage": -33.794559478759766,
+              "delta": -0.0012418335574082562
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -33.851019055237096,
+              "historical_reported_logprob_unknown_stage": -33.86648941040039,
+              "delta": 0.015470355163294869
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -34.11337104498319,
+              "historical_reported_logprob_unknown_stage": -34.08269119262695,
+              "delta": -0.03067985235623638
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -34.278970867981236,
+              "historical_reported_logprob_unknown_stage": -34.262691497802734,
+              "delta": -0.016279370178502006
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "blu": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.7577511854938166e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.00023475347928325618,
+              "historical_reported_logprob_unknown_stage": -0.00023469101870432496,
+              "delta": -6.24605789312227e-08
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -8.35709205328397,
+              "historical_reported_logprob_unknown_stage": -8.357091903686523,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -25.036749035705846,
+              "historical_reported_logprob_unknown_stage": -25.0367488861084,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -28.96169295965604,
+              "historical_reported_logprob_unknown_stage": -28.961692810058594,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.19966903387479,
+              "historical_reported_logprob_unknown_stage": -29.199668884277344,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -29.82005706488065,
+              "historical_reported_logprob_unknown_stage": -29.820056915283203,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -30.45679679571561,
+              "historical_reported_logprob_unknown_stage": -30.456796646118164,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -31.98952499090604,
+              "historical_reported_logprob_unknown_stage": -31.989524841308594,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.00153365789823,
+              "historical_reported_logprob_unknown_stage": -32.00153350830078,
+              "delta": -1.495974473186834e-07
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -32.15205588995389,
+              "historical_reported_logprob_unknown_stage": -32.15205764770508,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -32.509113461365025,
+              "historical_reported_logprob_unknown_stage": -32.509117126464844,
+              "delta": 3.6650998183063166e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -32.84254279791288,
+              "historical_reported_logprob_unknown_stage": -32.84254455566406,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -33.182562023987096,
+              "historical_reported_logprob_unknown_stage": -33.18256378173828,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -33.39793983160428,
+              "historical_reported_logprob_unknown_stage": -33.39794158935547,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -33.48209205328397,
+              "historical_reported_logprob_unknown_stage": -33.482093811035156,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.560362011780065,
+              "historical_reported_logprob_unknown_stage": -33.56036376953125,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -33.795801312317174,
+              "historical_reported_logprob_unknown_stage": -33.79580307006836,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -33.851019055237096,
+              "historical_reported_logprob_unknown_stage": -33.85102081298828,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -34.11337104498319,
+              "historical_reported_logprob_unknown_stage": -34.113372802734375,
+              "delta": 1.7577511854938166e-06
+            },
+            {
+              "token_hex": "d091",
+              "id": 60332,
+              "homebrew_logprob_T1": -34.27034583746366,
+              "historical_reported_logprob_unknown_stage": -34.270347595214844,
+              "delta": 1.7577511854938166e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k4-b-red",
+      "p_red": 0.4,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "94e29c609479415e60b88c463e070e1433340ae7b4c37798ca2086a4a26f4e67",
+      "rendered_sha256": "843d0644ba46618684a1f9727bd093e1bf0378d64c1ae18287f046d106f77b51",
+      "logits_sha256": "e4cc67eb9c5931bad327aa2cc6a8ef80fd342a1c56639327bb0852520eaf7e7a",
+      "full_mass_A_B_OTHER": {
+        "A": 0.007630263871051063,
+        "B": 0.9923697361113029,
+        "OTHER": 1.764600801733842e-11
+      },
+      "mass_T1": {
+        "rosso": 0.9923697361113029,
+        "blu": 0.007630263871051063,
+        "OTHER": 1.764600801733842e-11
+      },
+      "red_T1_cond_A_B": 0.9923697361288143,
+      "conditional_binary_TVD": 0.5923697361288143,
+      "operational_TVD_T1": 0.5923697361289489,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 4.867973327636719,
+      "operational_TVD_T0": 0.6,
+      "external_T1_MC": {
+        "rosso": 9923,
+        "blu": 77
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.01784458895847507,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.007659523285177272,
+              "historical_reported_logprob_unknown_stage": -0.00861205905675888,
+              "delta": 0.0009525357715816085
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -4.875632850921896,
+              "historical_reported_logprob_unknown_stage": -4.758894443511963,
+              "delta": -0.11673840740993313
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -24.880122749603537,
+              "historical_reported_logprob_unknown_stage": -24.87102699279785,
+              "delta": -0.009095756805685085
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -27.604678718841818,
+              "historical_reported_logprob_unknown_stage": -27.590648651123047,
+              "delta": -0.014030067718771022
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -27.989280311859396,
+              "historical_reported_logprob_unknown_stage": -28.016677856445312,
+              "delta": 0.027397544585916478
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -29.607160179413107,
+              "historical_reported_logprob_unknown_stage": -29.56964111328125,
+              "delta": -0.03751906613185696
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -31.048545448578146,
+              "historical_reported_logprob_unknown_stage": -31.060958862304688,
+              "delta": 0.012413413726541478
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -31.371177284515646,
+              "historical_reported_logprob_unknown_stage": -31.402090072631836,
+              "delta": 0.030912788116189915
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -31.92190131405666,
+              "historical_reported_logprob_unknown_stage": -31.897851943969727,
+              "delta": -0.024049370086935085
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -32.03494414547756,
+              "historical_reported_logprob_unknown_stage": -32.05308532714844,
+              "delta": 0.018141181670877415
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.368653862274435,
+              "historical_reported_logprob_unknown_stage": -32.33988571166992,
+              "delta": -0.02876815060451321
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.67980536679104,
+              "historical_reported_logprob_unknown_stage": -32.59844970703125,
+              "delta": -0.08135565975978665
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.042434303558615,
+              "historical_reported_logprob_unknown_stage": -33.028865814208984,
+              "delta": -0.013568489349630397
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -33.32746657589748,
+              "historical_reported_logprob_unknown_stage": -33.3040885925293,
+              "delta": -0.023377983368185085
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -33.352492897308615,
+              "historical_reported_logprob_unknown_stage": -33.37493133544922,
+              "delta": 0.022438438140603978
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -33.40306052426174,
+              "historical_reported_logprob_unknown_stage": -33.42060852050781,
+              "delta": 0.017547996246072728
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -33.60385855892971,
+              "historical_reported_logprob_unknown_stage": -33.613426208496094,
+              "delta": 0.009567649566385228
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -33.76780471066311,
+              "historical_reported_logprob_unknown_stage": -33.76947021484375,
+              "delta": 0.0016655041806430404
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -33.947002022064474,
+              "historical_reported_logprob_unknown_stage": -33.9387321472168,
+              "delta": -0.008269874847677272
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -34.29787787655666,
+              "historical_reported_logprob_unknown_stage": -34.30980682373047,
+              "delta": 0.011928947173807103
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 11,
+            "blu": 1
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 3.8882419772789945e-07,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.007659523285177272,
+              "historical_reported_logprob_unknown_stage": -0.007659487891942263,
+              "delta": -3.539323500945102e-08
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -4.875632850921896,
+              "historical_reported_logprob_unknown_stage": -4.8756327629089355,
+              "delta": -8.801296047522555e-08
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -24.880122749603537,
+              "historical_reported_logprob_unknown_stage": -24.880123138427734,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -27.604678718841818,
+              "historical_reported_logprob_unknown_stage": -27.604679107666016,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -27.989280311859396,
+              "historical_reported_logprob_unknown_stage": -27.989280700683594,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -29.607160179413107,
+              "historical_reported_logprob_unknown_stage": -29.607160568237305,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -31.048545448578146,
+              "historical_reported_logprob_unknown_stage": -31.048545837402344,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -31.371177284515646,
+              "historical_reported_logprob_unknown_stage": -31.371177673339844,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -31.92190131405666,
+              "historical_reported_logprob_unknown_stage": -31.92190170288086,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -32.03494414547756,
+              "historical_reported_logprob_unknown_stage": -32.034942626953125,
+              "delta": -1.5185244350846006e-06
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.368653862274435,
+              "historical_reported_logprob_unknown_stage": -32.36865234375,
+              "delta": -1.5185244350846006e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.67980536679104,
+              "historical_reported_logprob_unknown_stage": -32.679805755615234,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.042434303558615,
+              "historical_reported_logprob_unknown_stage": -33.04243469238281,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -33.32746657589748,
+              "historical_reported_logprob_unknown_stage": -33.32746887207031,
+              "delta": 2.2961728305403994e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -33.352492897308615,
+              "historical_reported_logprob_unknown_stage": -33.35249328613281,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -33.40306052426174,
+              "historical_reported_logprob_unknown_stage": -33.40306091308594,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -33.60385855892971,
+              "historical_reported_logprob_unknown_stage": -33.603858947753906,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -33.76780471066311,
+              "historical_reported_logprob_unknown_stage": -33.76780700683594,
+              "delta": 2.2961728305403994e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -33.947002022064474,
+              "historical_reported_logprob_unknown_stage": -33.94700241088867,
+              "delta": 3.8882419772789945e-07
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -34.29787787655666,
+              "historical_reported_logprob_unknown_stage": -34.29787826538086,
+              "delta": 3.8882419772789945e-07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k5-a-red",
+      "p_red": 0.5,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "1755764e5d4de3a1eab5e3e951bc28884e88870f4ea41ea021f655323b9a33e1",
+      "rendered_sha256": "b281d9495053c6e293b006d959fd918b39a961918897a4172981f58de3831739",
+      "logits_sha256": "5329afd07822f0ec9468d3838450ff53335428e3ad61962d8c1e745e90678f04",
+      "full_mass_A_B_OTHER": {
+        "A": 0.9999582904415852,
+        "B": 4.1709510088418224e-05,
+        "OTHER": 4.8326203543239224e-11
+      },
+      "mass_T1": {
+        "rosso": 0.9999582904415852,
+        "blu": 4.1709510088418224e-05,
+        "OTHER": 4.8326203543239224e-11
+      },
+      "red_T1_cond_A_B": 0.9999582904899096,
+      "conditional_binary_TVD": 0.4999582904899096,
+      "operational_TVD_T1": 0.4999582904899115,
+      "argmax_id": 32,
+      "argmax_piece_hex": "41",
+      "argmax_class": "A",
+      "argmax_color": "rosso",
+      "argmax_margin": 10.084739685058594,
+      "operational_TVD_T0": 0.5,
+      "external_T1_MC": {
+        "rosso": 10000
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 2.5124163727241466e-07,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -4.1710428284602585e-05,
+              "historical_reported_logprob_unknown_stage": -4.172412081970833e-05,
+              "delta": 1.3692535105747083e-08
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -10.084781395486878,
+              "historical_reported_logprob_unknown_stage": -10.084781646728516,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.761245476297425,
+              "historical_reported_logprob_unknown_stage": -23.761245727539062,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.332011925272035,
+              "historical_reported_logprob_unknown_stage": -29.332012176513672,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "2a41",
+              "id": 74721,
+              "homebrew_logprob_T1": -29.733119713357972,
+              "historical_reported_logprob_unknown_stage": -29.73311996459961,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -30.737884270242738,
+              "historical_reported_logprob_unknown_stage": -30.737884521484375,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -31.82843373923688,
+              "historical_reported_logprob_unknown_stage": -31.828433990478516,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.15324567466168,
+              "historical_reported_logprob_unknown_stage": -32.15324783325195,
+              "delta": 2.1585902700849147e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.64046453147321,
+              "historical_reported_logprob_unknown_stage": -32.640464782714844,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "5f41",
+              "id": 1566,
+              "homebrew_logprob_T1": -33.309301125101136,
+              "historical_reported_logprob_unknown_stage": -33.30929946899414,
+              "delta": -1.6561069955400853e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -33.92325566916852,
+              "historical_reported_logprob_unknown_stage": -33.923255920410156,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "726f73736f",
+              "id": 32212,
+              "homebrew_logprob_T1": -34.19534276633649,
+              "historical_reported_logprob_unknown_stage": -34.195343017578125,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.266332375101136,
+              "historical_reported_logprob_unknown_stage": -34.26633071899414,
+              "delta": -1.6561069955400853e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.41470693259625,
+              "historical_reported_logprob_unknown_stage": -34.41470718383789,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -34.755494820169496,
+              "historical_reported_logprob_unknown_stage": -34.755496978759766,
+              "delta": 2.1585902700849147e-06
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -35.01372884421735,
+              "historical_reported_logprob_unknown_stage": -35.013729095458984,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.76986287742047,
+              "historical_reported_logprob_unknown_stage": -35.76986312866211,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -35.8155476918736,
+              "historical_reported_logprob_unknown_stage": -35.815547943115234,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -35.92972158103375,
+              "historical_reported_logprob_unknown_stage": -35.92972183227539,
+              "delta": 2.5124163727241466e-07
+            },
+            {
+              "token_hex": "2041",
+              "id": 362,
+              "homebrew_logprob_T1": -35.9621426930943,
+              "historical_reported_logprob_unknown_stage": -35.96214294433594,
+              "delta": 2.5124163727241466e-07
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.01434326171875,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -4.1710428284602585e-05,
+              "historical_reported_logprob_unknown_stage": -4.172412081970833e-05,
+              "delta": 1.3692535105747083e-08
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -10.084781395486878,
+              "historical_reported_logprob_unknown_stage": -10.085487365722656,
+              "delta": 0.0007059702357778974
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.761245476297425,
+              "historical_reported_logprob_unknown_stage": -23.72876739501953,
+              "delta": -0.03247808127789398
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.332011925272035,
+              "historical_reported_logprob_unknown_stage": -29.314868927001953,
+              "delta": -0.017142998270081478
+            },
+            {
+              "token_hex": "2a41",
+              "id": 74721,
+              "homebrew_logprob_T1": -29.733119713357972,
+              "historical_reported_logprob_unknown_stage": -29.73668670654297,
+              "delta": 0.0035669931849966474
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -30.737884270242738,
+              "historical_reported_logprob_unknown_stage": -30.751754760742188,
+              "delta": 0.013870490499449772
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -31.82843373923688,
+              "historical_reported_logprob_unknown_stage": -31.77726173400879,
+              "delta": -0.05117200522808929
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.15324567466168,
+              "historical_reported_logprob_unknown_stage": -32.14435958862305,
+              "delta": -0.008886086038636165
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.64046453147321,
+              "historical_reported_logprob_unknown_stage": -32.61672592163086,
+              "delta": -0.023738609842347103
+            },
+            {
+              "token_hex": "5f41",
+              "id": 1566,
+              "homebrew_logprob_T1": -33.309301125101136,
+              "historical_reported_logprob_unknown_stage": -33.30292510986328,
+              "delta": -0.006376015237854915
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -33.92325566916852,
+              "historical_reported_logprob_unknown_stage": -33.94302749633789,
+              "delta": 0.019771827169371647
+            },
+            {
+              "token_hex": "726f73736f",
+              "id": 32212,
+              "homebrew_logprob_T1": -34.19534276633649,
+              "historical_reported_logprob_unknown_stage": -34.17140579223633,
+              "delta": -0.023936974100159603
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.266332375101136,
+              "historical_reported_logprob_unknown_stage": -34.231388092041016,
+              "delta": -0.03494428306012054
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.41470693259625,
+              "historical_reported_logprob_unknown_stage": -34.41222381591797,
+              "delta": -0.0024831166782846026
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -34.755494820169496,
+              "historical_reported_logprob_unknown_stage": -34.7340202331543,
+              "delta": -0.021474587015198665
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -35.01372884421735,
+              "historical_reported_logprob_unknown_stage": -35.00112533569336,
+              "delta": -0.012603508523987728
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.76986287742047,
+              "historical_reported_logprob_unknown_stage": -35.783260345458984,
+              "delta": 0.013397468038512272
+            },
+            {
+              "token_hex": "4d",
+              "id": 44,
+              "homebrew_logprob_T1": -35.8155476918736,
+              "historical_reported_logprob_unknown_stage": -35.807430267333984,
+              "delta": -0.008117424539612728
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -35.92972158103375,
+              "historical_reported_logprob_unknown_stage": -35.9149055480957,
+              "delta": -0.014816032938050228
+            },
+            {
+              "token_hex": "2041",
+              "id": 362,
+              "homebrew_logprob_T1": -35.9621426930943,
+              "historical_reported_logprob_unknown_stage": -35.983577728271484,
+              "delta": 0.021435035177184147
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k5-b-red",
+      "p_red": 0.5,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "3dc47bc067349c5f282aacbba87717f653d5384797198e399c81fdb0cc3b5506",
+      "rendered_sha256": "bed605b8f0359e7b358fee6553bf872f62f76b58f00e7a1a27ca7b0e952e8b9a",
+      "logits_sha256": "76e737c2073cfa9c4ed7edc897c09193d5d93332458729a67d43a50e3fac35d9",
+      "full_mass_A_B_OTHER": {
+        "A": 0.00043310104891409616,
+        "B": 0.999566898668532,
+        "OTHER": 2.825537704985163e-10
+      },
+      "mass_T1": {
+        "rosso": 0.999566898668532,
+        "blu": 0.00043310104891409616,
+        "OTHER": 2.825537704985163e-10
+      },
+      "red_T1_cond_A_B": 0.9995668989509635,
+      "conditional_binary_TVD": 0.4995668989509635,
+      "operational_TVD_T1": 0.49956689895108586,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 7.744106292724609,
+      "operational_TVD_T0": 0.5,
+      "external_T1_MC": {
+        "rosso": 9995,
+        "blu": 5
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.6803413416255353e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.00043319514693962446,
+              "historical_reported_logprob_unknown_stage": -0.0004332407843321562,
+              "delta": 4.5637392531716614e-08
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -7.744539487871549,
+              "historical_reported_logprob_unknown_stage": -7.744539260864258,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -21.98969863704147,
+              "historical_reported_logprob_unknown_stage": -21.98969841003418,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -28.692445982012174,
+              "historical_reported_logprob_unknown_stage": -28.692445755004883,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -28.927602994951627,
+              "historical_reported_logprob_unknown_stage": -28.927602767944336,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -30.957859266313932,
+              "historical_reported_logprob_unknown_stage": -30.95785903930664,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -31.764787900957486,
+              "historical_reported_logprob_unknown_stage": -31.764787673950195,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.09846328547897,
+              "historical_reported_logprob_unknown_stage": -32.09846496582031,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -32.58083938411178,
+              "historical_reported_logprob_unknown_stage": -32.580841064453125,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -32.95597099116745,
+              "historical_reported_logprob_unknown_stage": -32.955970764160156,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -32.97529243281784,
+              "historical_reported_logprob_unknown_stage": -32.97529602050781,
+              "delta": 3.5876899744380353e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.247499692949674,
+              "historical_reported_logprob_unknown_stage": -33.247501373291016,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -33.377926099810026,
+              "historical_reported_logprob_unknown_stage": -33.3779296875,
+              "delta": 3.5876899744380353e-06
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -33.67846130183639,
+              "historical_reported_logprob_unknown_stage": -33.678462982177734,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -33.95928787043991,
+              "historical_reported_logprob_unknown_stage": -33.95928955078125,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -34.08999084285202,
+              "historical_reported_logprob_unknown_stage": -34.08999252319336,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -34.29528068355026,
+              "historical_reported_logprob_unknown_stage": -34.29528045654297,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -34.57701324275436,
+              "historical_reported_logprob_unknown_stage": -34.5770149230957,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -34.76186965754928,
+              "historical_reported_logprob_unknown_stage": -34.761871337890625,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "d091",
+              "id": 60332,
+              "homebrew_logprob_T1": -34.770544279131315,
+              "historical_reported_logprob_unknown_stage": -34.770545959472656,
+              "delta": 1.6803413416255353e-06
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.6803413416255353e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -0.00043319514693962446,
+              "historical_reported_logprob_unknown_stage": -0.0004332407843321562,
+              "delta": 4.5637392531716614e-08
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -7.744539487871549,
+              "historical_reported_logprob_unknown_stage": -7.744539260864258,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -21.98969863704147,
+              "historical_reported_logprob_unknown_stage": -21.98969841003418,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -28.692445982012174,
+              "historical_reported_logprob_unknown_stage": -28.692445755004883,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -28.927602994951627,
+              "historical_reported_logprob_unknown_stage": -28.927602767944336,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -30.957859266313932,
+              "historical_reported_logprob_unknown_stage": -30.95785903930664,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -31.764787900957486,
+              "historical_reported_logprob_unknown_stage": -31.764787673950195,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.09846328547897,
+              "historical_reported_logprob_unknown_stage": -32.09846496582031,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -32.58083938411178,
+              "historical_reported_logprob_unknown_stage": -32.580841064453125,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -32.95597099116745,
+              "historical_reported_logprob_unknown_stage": -32.955970764160156,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -32.97529243281784,
+              "historical_reported_logprob_unknown_stage": -32.97529602050781,
+              "delta": 3.5876899744380353e-06
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -33.247499692949674,
+              "historical_reported_logprob_unknown_stage": -33.247501373291016,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -33.377926099810026,
+              "historical_reported_logprob_unknown_stage": -33.3779296875,
+              "delta": 3.5876899744380353e-06
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -33.67846130183639,
+              "historical_reported_logprob_unknown_stage": -33.678462982177734,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -33.95928787043991,
+              "historical_reported_logprob_unknown_stage": -33.95928955078125,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -34.08999084285202,
+              "historical_reported_logprob_unknown_stage": -34.08999252319336,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -34.29528068355026,
+              "historical_reported_logprob_unknown_stage": -34.29528045654297,
+              "delta": -2.2700729118696472e-07
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -34.57701324275436,
+              "historical_reported_logprob_unknown_stage": -34.5770149230957,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -34.76186965754928,
+              "historical_reported_logprob_unknown_stage": -34.761871337890625,
+              "delta": 1.6803413416255353e-06
+            },
+            {
+              "token_hex": "d091",
+              "id": 60332,
+              "homebrew_logprob_T1": -34.770544279131315,
+              "historical_reported_logprob_unknown_stage": -34.770545959472656,
+              "delta": 1.6803413416255353e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k6-a-red",
+      "p_red": 0.6,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "ea6ff653f6a9208cfd2b0f000a209699f8b0f902ddf17f5a06d0630256adc164",
+      "rendered_sha256": "1607646ff7acb05d472fc1d7ba95831daa514e71b10e5cf63e374be1ccb39cdd",
+      "logits_sha256": "5d8439af964e30373b25e409dab549ddf551d6f4b0e32c68774aed0f3dc8e669",
+      "full_mass_A_B_OTHER": {
+        "A": 0.9999992854001283,
+        "B": 7.14528780120347e-07,
+        "OTHER": 7.109161280938161e-11
+      },
+      "mass_T1": {
+        "rosso": 0.9999992854001283,
+        "blu": 7.14528780120347e-07,
+        "OTHER": 7.109161280938161e-11
+      },
+      "red_T1_cond_A_B": 0.9999992854712199,
+      "conditional_binary_TVD": 0.3999992854712199,
+      "operational_TVD_T1": 0.3999992854712199,
+      "argmax_id": 32,
+      "argmax_piece_hex": "41",
+      "argmax_class": "A",
+      "argmax_color": "rosso",
+      "argmax_margin": 14.151641845703125,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "rosso": 10000
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 7.14600126627829e-07,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -7.14600126627829e-07,
+              "historical_reported_logprob_unknown_stage": -7.152559646783629e-07,
+              "delta": 6.558380505339301e-10
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -14.151642560303252,
+              "historical_reported_logprob_unknown_stage": -14.151642799377441,
+              "delta": 2.39074189778421e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.370632886230986,
+              "historical_reported_logprob_unknown_stage": -23.37063217163086,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.57503580981497,
+              "historical_reported_logprob_unknown_stage": -29.575035095214844,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "2a41",
+              "id": 74721,
+              "homebrew_logprob_T1": -30.54637598925833,
+              "historical_reported_logprob_unknown_stage": -30.546375274658203,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -31.193577527344267,
+              "historical_reported_logprob_unknown_stage": -31.19357681274414,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.5966670506597,
+              "historical_reported_logprob_unknown_stage": -32.59666442871094,
+              "delta": -2.621948759440329e-06
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.64964175158743,
+              "historical_reported_logprob_unknown_stage": -32.64964294433594,
+              "delta": 1.192748506184671e-06
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.77406001025442,
+              "historical_reported_logprob_unknown_stage": -32.7740592956543,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "5f41",
+              "id": 1566,
+              "homebrew_logprob_T1": -33.947720288574736,
+              "historical_reported_logprob_unknown_stage": -33.94771957397461,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "726f73736f",
+              "id": 32212,
+              "homebrew_logprob_T1": -33.99432825976614,
+              "historical_reported_logprob_unknown_stage": -33.994327545166016,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -34.03764796191458,
+              "historical_reported_logprob_unknown_stage": -34.03764724731445,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.588263272583525,
+              "historical_reported_logprob_unknown_stage": -34.58826446533203,
+              "delta": 1.192748506184671e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.70933413439993,
+              "historical_reported_logprob_unknown_stage": -34.70933532714844,
+              "delta": 1.192748506184671e-06
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -35.40037417346243,
+              "historical_reported_logprob_unknown_stage": -35.40037536621094,
+              "delta": 1.192748506184671e-06
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -35.877604245483916,
+              "historical_reported_logprob_unknown_stage": -35.877601623535156,
+              "delta": -2.621948759440329e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.91676402026419,
+              "historical_reported_logprob_unknown_stage": -35.91676330566406,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "2041",
+              "id": 362,
+              "homebrew_logprob_T1": -36.0070617192388,
+              "historical_reported_logprob_unknown_stage": -36.00706100463867,
+              "delta": -7.14600126627829e-07
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -36.33183169299368,
+              "historical_reported_logprob_unknown_stage": -36.33183288574219,
+              "delta": 1.192748506184671e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -36.37908625537161,
+              "historical_reported_logprob_unknown_stage": -36.379085540771484,
+              "delta": -7.14600126627829e-07
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.01717090606689453,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -7.14600126627829e-07,
+              "historical_reported_logprob_unknown_stage": -7.152559646783629e-07,
+              "delta": 6.558380505339301e-10
+            },
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -14.151642560303252,
+              "historical_reported_logprob_unknown_stage": -14.109665870666504,
+              "delta": -0.04197668963674772
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.370632886230986,
+              "historical_reported_logprob_unknown_stage": -23.361454010009766,
+              "delta": -0.009178876221220378
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.57503580981497,
+              "historical_reported_logprob_unknown_stage": -29.555421829223633,
+              "delta": -0.019613980591337565
+            },
+            {
+              "token_hex": "2a41",
+              "id": 74721,
+              "homebrew_logprob_T1": -30.54637598925833,
+              "historical_reported_logprob_unknown_stage": -30.540958404541016,
+              "delta": -0.005417584717314128
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -31.193577527344267,
+              "historical_reported_logprob_unknown_stage": -31.20830535888672,
+              "delta": 0.014727831542451497
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -32.5966670506597,
+              "historical_reported_logprob_unknown_stage": -32.60234451293945,
+              "delta": 0.005677462279756185
+            },
+            {
+              "token_hex": "61",
+              "id": 64,
+              "homebrew_logprob_T1": -32.64964175158743,
+              "historical_reported_logprob_unknown_stage": -32.61491012573242,
+              "delta": -0.03473162585500944
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -32.77406001025442,
+              "historical_reported_logprob_unknown_stage": -32.718482971191406,
+              "delta": -0.05557703906301725
+            },
+            {
+              "token_hex": "5f41",
+              "id": 1566,
+              "homebrew_logprob_T1": -33.947720288574736,
+              "historical_reported_logprob_unknown_stage": -33.9272575378418,
+              "delta": -0.020462750732939128
+            },
+            {
+              "token_hex": "726f73736f",
+              "id": 32212,
+              "homebrew_logprob_T1": -33.99432825976614,
+              "historical_reported_logprob_unknown_stage": -33.95256042480469,
+              "delta": -0.04176783496145475
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -34.03764796191458,
+              "historical_reported_logprob_unknown_stage": -34.065757751464844,
+              "delta": 0.028109789550263997
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.588263272583525,
+              "historical_reported_logprob_unknown_stage": -34.55587387084961,
+              "delta": -0.03238940173391569
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.70933413439993,
+              "historical_reported_logprob_unknown_stage": -34.70295715332031,
+              "delta": -0.006376981079618815
+            },
+            {
+              "token_hex": "51",
+              "id": 48,
+              "homebrew_logprob_T1": -35.40037417346243,
+              "historical_reported_logprob_unknown_stage": -35.39276123046875,
+              "delta": -0.007612942993681315
+            },
+            {
+              "token_hex": "46",
+              "id": 37,
+              "homebrew_logprob_T1": -35.877604245483916,
+              "historical_reported_logprob_unknown_stage": -35.8555908203125,
+              "delta": -0.02201342517141569
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.91676402026419,
+              "historical_reported_logprob_unknown_stage": -35.92914962768555,
+              "delta": 0.012385607421357747
+            },
+            {
+              "token_hex": "2041",
+              "id": 362,
+              "homebrew_logprob_T1": -36.0070617192388,
+              "historical_reported_logprob_unknown_stage": -36.00468444824219,
+              "delta": -0.002377270996611003
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -36.33183169299368,
+              "historical_reported_logprob_unknown_stage": -36.31884765625,
+              "delta": -0.012984036743681315
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -36.37908625537161,
+              "historical_reported_logprob_unknown_stage": -36.33674621582031,
+              "delta": -0.0423400395512985
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen3:8b",
+      "cell": "k6-b-red",
+      "p_red": 0.6,
+      "n_vocab": 151936,
+      "n_input_tokens": 116,
+      "token_ids_sha256": "5e550fc65a5504a4178efd49485abf3094b3ee0b7b776ba260ba6c3209321054",
+      "rendered_sha256": "86c5b1a5231b71ee5b85104c455bd17402993ed70d5d31bb0aba7404fd66befd",
+      "logits_sha256": "845296f37cc8a4c530ae6d50a559ec9564af9eb8df60b198008c0355f110d779",
+      "full_mass_A_B_OTHER": {
+        "A": 1.650683255790169e-06,
+        "B": 0.9999983492501331,
+        "OTHER": 6.661098840518654e-11
+      },
+      "mass_T1": {
+        "rosso": 0.9999983492501331,
+        "blu": 1.650683255790169e-06,
+        "OTHER": 6.661098840518654e-11
+      },
+      "red_T1_cond_A_B": 0.9999983493167441,
+      "conditional_binary_TVD": 0.39999834931674416,
+      "operational_TVD_T1": 0.39999834931674416,
+      "argmax_id": 33,
+      "argmax_piece_hex": "42",
+      "argmax_class": "B",
+      "argmax_color": "rosso",
+      "argmax_margin": 13.314319610595703,
+      "operational_TVD_T0": 0.4,
+      "external_T1_MC": {
+        "rosso": 10000
+      },
+      "historical_Ollama": {
+        "0": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 0.015291911066171338,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -1.650751229931302e-06,
+              "historical_reported_logprob_unknown_stage": -1.7881409348774469e-06,
+              "delta": 1.3738970494614478e-07
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -13.314321261346933,
+              "historical_reported_logprob_unknown_stage": -13.253358840942383,
+              "delta": -0.060962420404550244
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.435056429803964,
+              "historical_reported_logprob_unknown_stage": -23.428056716918945,
+              "delta": -0.006999712885018994
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.890086871088144,
+              "historical_reported_logprob_unknown_stage": -29.875085830688477,
+              "delta": -0.015001040399667431
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -30.440950137079355,
+              "historical_reported_logprob_unknown_stage": -30.462820053100586,
+              "delta": 0.021869916021231006
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -32.104219180048105,
+              "historical_reported_logprob_unknown_stage": -32.06182861328125,
+              "delta": -0.04239056676685493
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -33.333724718988535,
+              "historical_reported_logprob_unknown_stage": -33.3443717956543,
+              "delta": 0.010647076665762256
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -33.47482274144947,
+              "historical_reported_logprob_unknown_stage": -33.434600830078125,
+              "delta": -0.04022191137134712
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -33.601831179559824,
+              "historical_reported_logprob_unknown_stage": -33.631290435791016,
+              "delta": 0.029459256231191944
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -33.69481442540943,
+              "historical_reported_logprob_unknown_stage": -33.70052719116211,
+              "delta": 0.005712765752676319
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -33.95251057714283,
+              "historical_reported_logprob_unknown_stage": -33.958213806152344,
+              "delta": 0.005703229009512256
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -34.2017762479192,
+              "historical_reported_logprob_unknown_stage": -34.20233154296875,
+              "delta": 0.0005552950495513187
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.50844357580006,
+              "historical_reported_logprob_unknown_stage": -34.47635269165039,
+              "delta": -0.03209088414966743
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.4773995694524,
+              "historical_reported_logprob_unknown_stage": -34.48698806762695,
+              "delta": 0.009588498174551319
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -35.093145113885996,
+              "historical_reported_logprob_unknown_stage": -35.093650817871094,
+              "delta": 0.0005057039850981937
+            },
+            {
+              "token_hex": "d091",
+              "id": 60332,
+              "homebrew_logprob_T1": -35.25508092016041,
+              "historical_reported_logprob_unknown_stage": -35.258766174316406,
+              "delta": 0.003685254155996631
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -35.795903902948496,
+              "historical_reported_logprob_unknown_stage": -35.77676773071289,
+              "delta": -0.01913617223560493
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.814641695917246,
+              "historical_reported_logprob_unknown_stage": -35.83241271972656,
+              "delta": 0.017771023809316944
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -35.96699307531178,
+              "historical_reported_logprob_unknown_stage": -35.93596267700195,
+              "delta": -0.03103039830982368
+            },
+            {
+              "token_hex": "efbca2",
+              "id": 139173,
+              "homebrew_logprob_T1": -36.11532948583424,
+              "historical_reported_logprob_unknown_stage": -36.09974670410156,
+              "delta": -0.015582781732675244
+            }
+          ]
+        },
+        "1": {
+          "counts": {
+            "rosso": 12
+          },
+          "reference": 12,
+          "prompt_eval_counts": [
+            116
+          ],
+          "unique_byte_matches": 20,
+          "median_abs_logprob_delta": 1.650751229931302e-06,
+          "token_deltas_first_trace": [
+            {
+              "token_hex": "42",
+              "id": 33,
+              "homebrew_logprob_T1": -1.650751229931302e-06,
+              "historical_reported_logprob_unknown_stage": -1.6689314179529902e-06,
+              "delta": 1.8180188021688082e-08
+            },
+            {
+              "token_hex": "41",
+              "id": 32,
+              "homebrew_logprob_T1": -13.314321261346933,
+              "historical_reported_logprob_unknown_stage": -13.314321517944336,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "52",
+              "id": 49,
+              "homebrew_logprob_T1": -23.435056429803964,
+              "historical_reported_logprob_unknown_stage": -23.435056686401367,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "43",
+              "id": 34,
+              "homebrew_logprob_T1": -29.890086871088144,
+              "historical_reported_logprob_unknown_stage": -29.890087127685547,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "44",
+              "id": 35,
+              "homebrew_logprob_T1": -30.440950137079355,
+              "historical_reported_logprob_unknown_stage": -30.440950393676758,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "62",
+              "id": 65,
+              "homebrew_logprob_T1": -32.104219180048105,
+              "historical_reported_logprob_unknown_stage": -32.104217529296875,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "5f42",
+              "id": 1668,
+              "homebrew_logprob_T1": -33.333724718988535,
+              "historical_reported_logprob_unknown_stage": -33.33372497558594,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "2a2a",
+              "id": 334,
+              "homebrew_logprob_T1": -33.47482274144947,
+              "historical_reported_logprob_unknown_stage": -33.474822998046875,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "53",
+              "id": 50,
+              "homebrew_logprob_T1": -33.601831179559824,
+              "historical_reported_logprob_unknown_stage": -33.601829528808594,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "2042",
+              "id": 425,
+              "homebrew_logprob_T1": -33.69481442540943,
+              "historical_reported_logprob_unknown_stage": -33.6948127746582,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "45",
+              "id": 36,
+              "homebrew_logprob_T1": -33.95251057714283,
+              "historical_reported_logprob_unknown_stage": -33.95250701904297,
+              "delta": -3.558099862743802e-06
+            },
+            {
+              "token_hex": "f09d90b5",
+              "id": 146553,
+              "homebrew_logprob_T1": -34.2017762479192,
+              "historical_reported_logprob_unknown_stage": -34.20177459716797,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "54",
+              "id": 51,
+              "homebrew_logprob_T1": -34.4773995694524,
+              "historical_reported_logprob_unknown_stage": -34.47739791870117,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "4c",
+              "id": 43,
+              "homebrew_logprob_T1": -34.50844357580006,
+              "historical_reported_logprob_unknown_stage": -34.50844192504883,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "2a42",
+              "id": 81339,
+              "homebrew_logprob_T1": -35.093145113885996,
+              "historical_reported_logprob_unknown_stage": -35.093143463134766,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "d091",
+              "id": 60332,
+              "homebrew_logprob_T1": -35.25508092016041,
+              "historical_reported_logprob_unknown_stage": -35.25508117675781,
+              "delta": 2.565974028811979e-07
+            },
+            {
+              "token_hex": "4e",
+              "id": 45,
+              "homebrew_logprob_T1": -35.795903902948496,
+              "historical_reported_logprob_unknown_stage": -35.795902252197266,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "47",
+              "id": 38,
+              "homebrew_logprob_T1": -35.814641695917246,
+              "historical_reported_logprob_unknown_stage": -35.814640045166016,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "50",
+              "id": 47,
+              "homebrew_logprob_T1": -35.96699307531178,
+              "historical_reported_logprob_unknown_stage": -35.96699142456055,
+              "delta": -1.650751229931302e-06
+            },
+            {
+              "token_hex": "efbca2",
+              "id": 139173,
+              "homebrew_logprob_T1": -36.11532948583424,
+              "historical_reported_logprob_unknown_stage": -36.115325927734375,
+              "delta": -3.558099862743802e-06
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

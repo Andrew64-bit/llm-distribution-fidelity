@@ -1,0 +1,38 @@
+{
+  "backend": "ollama",
+  "model": "llama3:latest",
+  "requested_config": {
+    "logprobs": true,
+    "top_logprobs": 20,
+    "backend": "ollama",
+    "model": "llama3:latest",
+    "timeout_s": 120.0,
+    "expected_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+    "decoder_seed": true,
+    "one_token_diagnostic": true
+  },
+  "attempts": 144,
+  "probe": {
+    "status": "ok",
+    "raw": null,
+    "error_class": null,
+    "metadata": {
+      "backend": "ollama",
+      "model": "llama3:latest",
+      "runtime_version": "0.40.11",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "model_size_bytes": 4661224676,
+      "model_format": "gguf",
+      "quantization": "Q4_0",
+      "model_family": "llama",
+      "capabilities": [
+        "completion"
+      ],
+      "reported_thinking_values": null,
+      "template_sha256": "8ab4849b038cf0abc5b1c9b8ee1443dca6b93a045c2272180d985126eb40bf6f",
+      "system_sha256": null,
+      "local_boundary": "numeric_loopback_installed_model"
+    }
+  },
+  "finished": true
+}

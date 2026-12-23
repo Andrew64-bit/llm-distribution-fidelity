@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-22T06:49:13.032855+00:00",
+  "plan_sha256": "4665fb8428bad4b02ca1cf1d4a7f76c593c396d3e2046a3aececae50f22bf724",
+  "models": [
+    {
+      "name": "llama3:latest",
+      "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "quantization": "Q4_0",
+      "role": "primary"
+    },
+    {
+      "name": "llama3.2:latest",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "quantization": "Q4_K_M",
+      "role": "preselected replication"
+    }
+  ],
+  "ollama_version": "0.40.11",
+  "local_server": "127.0.0.1:11434",
+  "cloud_disabled_logged": true,
+  "num_parallel_env": 1,
+  "logprobs_requested": true,
+  "top_logprobs_requested": 20,
+  "design_scope": "one-token diagnostic per frozen plan; stage of returned logprobs unknown. One attempt per planned row, no replacements. No remote API inference."
+}

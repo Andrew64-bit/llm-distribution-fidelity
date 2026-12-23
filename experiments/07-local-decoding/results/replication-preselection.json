@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-22T07:28:27.132048+00:00",
+  "plan_sha256": "4665fb8428bad4b02ca1cf1d4a7f76c593c396d3e2046a3aececae50f22bf724",
+  "models": [
+    {
+      "name": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "name": "gemma3:12b",
+      "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "quantization": "Q4_K_M"
+    }
+  ],
+  "ollama_version": "0.40.11",
+  "cloud_disabled_logged": true,
+  "num_parallel_env": 1,
+  "logprobs_requested": true,
+  "top_logprobs_requested": 20,
+  "thinking_requested": false,
+  "scope": "Same S07 plan, two additional downloaded models, text-only first token; each row at most once; no replacement; no remote inference."
+}

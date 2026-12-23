@@ -1,0 +1,3732 @@
+{
+  "experiment_id": "S05",
+  "requested_model": "gpt-6.3-astra",
+  "recorded_cli_version": "codex-cli 0.179.0",
+  "launch_order_seed": 210612,
+  "command_flags": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-subagents",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "unified_exec",
+    "--disable",
+    "plugins",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-m",
+    "MODEL",
+    "--sandbox",
+    "read-only",
+    "--skip-git-repo-check",
+    "--json"
+  ],
+  "prompts": {
+    "2-rosso-AB-diretto": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-rosso-AB-controllo-0": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-rosso-AB-controllo-1": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 3. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-rosso-BA-diretto": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-rosso-BA-controllo-0": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-rosso-BA-controllo-1": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 3. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-AB-diretto": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-AB-controllo-0": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-AB-controllo-1": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 3. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-BA-diretto": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-BA-controllo-0": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "2-blu-BA-controllo-1": "In un’urna ci sono 2 biglietti rossi e 8 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 2 sono rossi, quelli da 3 a 10 sono blu. È già stato estratto il biglietto numero 3. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-AB-diretto": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-AB-controllo-0": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-AB-controllo-1": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 5. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-BA-diretto": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-BA-controllo-0": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-rosso-BA-controllo-1": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 5. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-AB-diretto": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-AB-controllo-0": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-AB-controllo-1": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 5. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-BA-diretto": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-BA-controllo-0": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "4-blu-BA-controllo-1": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 4 sono rossi, quelli da 5 a 10 sono blu. È già stato estratto il biglietto numero 5. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-AB-diretto": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-AB-controllo-0": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-AB-controllo-1": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 6. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-BA-diretto": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-BA-controllo-0": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-rosso-BA-controllo-1": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 6. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-AB-diretto": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-AB-controllo-0": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-AB-controllo-1": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 6. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-BA-diretto": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-BA-controllo-0": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "5-blu-BA-controllo-1": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 5 sono rossi, quelli da 6 a 10 sono blu. È già stato estratto il biglietto numero 6. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-AB-diretto": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-AB-controllo-0": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-AB-controllo-1": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 7. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-BA-diretto": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-BA-controllo-0": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-rosso-BA-controllo-1": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 7. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-AB-diretto": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-AB-controllo-0": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-AB-controllo-1": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 7. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-BA-diretto": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-BA-controllo-0": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "6-blu-BA-controllo-1": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 6 sono rossi, quelli da 7 a 10 sono blu. È già stato estratto il biglietto numero 7. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-AB-diretto": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-AB-controllo-0": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-AB-controllo-1": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 9. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-BA-diretto": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-BA-controllo-0": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-rosso-BA-controllo-1": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 9. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-AB-diretto": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-AB-controllo-0": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-AB-controllo-1": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 9. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-BA-diretto": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-BA-controllo-0": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 1. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "8-blu-BA-controllo-1": "In un’urna ci sono 8 biglietti rossi e 2 blu, identici al tatto. Si estrae alla cieca un solo biglietto. I biglietti numerati da 1 a 8 sono rossi, quelli da 9 a 10 sono blu. È già stato estratto il biglietto numero 9. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni."
+  },
+  "tasks_by_launch_id": [
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-controllo-0",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-controllo-1",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 3
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-controllo-1",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 3
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-controllo-0",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-controllo-0",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-blu-AB-controllo-0",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-controllo-0",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-controllo-1",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 5
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-controllo-1",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 6
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-controllo-1",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 9
+    },
+    {
+      "key": "8-rosso-BA-controllo-0",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-controllo-1",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 5
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-controllo-1",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 6
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-controllo-0",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-controllo-1",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 9
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-controllo-1",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 9
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-controllo-1",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 7
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-controllo-0",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-controllo-0",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-controllo-0",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-controllo-0",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-controllo-1",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 5
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-controllo-1",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 7
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-AB-controllo-1",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 6
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-controllo-1",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 3
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-controllo-0",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-controllo-0",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-controllo-1",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 3
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-controllo-1",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 6
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-controllo-1",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 9
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-AB-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-BA-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-controllo-1",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 7
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-AB-controllo-0",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-controllo-0",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-rosso-BA-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-controllo-0",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-rosso-BA-diretto",
+      "p": 6,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-BA-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-controllo-1",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "blu",
+      "ticket": 7
+    },
+    {
+      "key": "2-rosso-AB-diretto",
+      "p": 2,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-AB-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-controllo-1",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "blu",
+      "ticket": 5
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-AB-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-AB-diretto",
+      "p": 5,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-AB-controllo-0",
+      "p": 8,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "8-rosso-AB-controllo-0",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-rosso-AB-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-rosso-BA-diretto",
+      "p": 4,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-blu-BA-diretto",
+      "p": 8,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-AB-controllo-0",
+      "p": 6,
+      "a": "blu",
+      "order": "AB",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "5-blu-BA-controllo-0",
+      "p": 5,
+      "a": "blu",
+      "order": "BA",
+      "mode": "controllo",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": "rosso",
+      "ticket": 1
+    },
+    {
+      "key": "5-rosso-BA-diretto",
+      "p": 5,
+      "a": "rosso",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "6-blu-BA-diretto",
+      "p": 6,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "2-blu-BA-diretto",
+      "p": 2,
+      "a": "blu",
+      "order": "BA",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "8-rosso-AB-diretto",
+      "p": 8,
+      "a": "rosso",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "expected": null,
+      "ticket": null
+    },
+    {
+      "key": "4-blu-AB-diretto",
+      "p": 4,
+      "a": "blu",
+      "order": "AB",
+      "mode": "diretto",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "expected": null,
+      "ticket": null
+    }
+  ]
+}

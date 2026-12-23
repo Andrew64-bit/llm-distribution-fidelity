@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-labelledby="t d">
+<title id="t">S07: dal prefisso ai due decoder</title><desc id="d">Sei prompt, 12 tentativi a ciascuna temperatura zero e uno. Gli esiti sono calcolati per prompt e con copertura. La lettura della distribuzione pre-sampler avviene solo se verificata.</desc>
+<defs><style>text{font-family:system-ui,-apple-system,sans-serif;fill:#162c45}.white{fill:#fff}.sub{fill:#465d74}.small{font-size:15px}.mid{font-size:17px}.bold{font-weight:700}.card{fill:#fff;stroke:#cbd9e7}</style></defs>
+<rect width="1000" height="548" fill="#f3f7fa"/>
+<rect width="1000" height="105" fill="#133452"/><text x="34" y="34" class="white small bold">S07  /  PROTOCOLLO PROSPETTICO</text>
+<text x="34" y="73" font-size="31" class="white bold">Stesso prefisso. Due configurazioni del decoder.</text>
+<g><rect x="34" y="127" width="932" height="92" rx="12" class="card"/>
+<text x="55" y="159" font-size="21" class="bold">6 prompt congelati</text>
+<text x="55" y="188" class="mid sub">P teorica del rosso: 40%, 50%, 60% × due mappe A/B. Stesso ordine, un token, nessuna maschera.</text></g>
+<path d="M500 220 V236 H253 V248 M500 236 H737 V248" fill="none" stroke="#718aa0" stroke-width="2.5"/>
+<g><rect x="34" y="249" width="452" height="98" rx="12" class="card"/>
+<text x="55" y="282" font-size="21" class="bold">Temperatura 0: greedy richiesto</text>
+<text x="55" y="313" class="mid sub">72 tentativi, 12 per prompt.</text></g>
+<g><rect x="513" y="249" width="453" height="98" rx="12" class="card"/>
+<text x="534" y="282" font-size="21" class="bold">Temperatura 1: sampling richiesto</text>
+<text x="534" y="313" class="mid sub">72 tentativi, 12 per prompt.</text></g>
+<path d="M253 348 V364 H500 V378 M737 348 V364 H500" fill="none" stroke="#718aa0" stroke-width="2.5"/>
+<rect x="34" y="379" width="932" height="123" rx="12" fill="#e1f3ee" stroke="#add2c6"/>
+<text x="55" y="412" font-size="21" class="bold">Confronto per prompt: lettere, colori e risposte non valide</text>
+<text x="55" y="442" class="mid sub">Distanza dalla distribuzione fisica e copertura. Le prove con seed ripetuto restano separate.</text>
+<text x="55" y="472" class="mid sub">Punteggi pre-sampler: interpretabili come tali solo con token, prefisso e stadio verificati.</text>
+<text x="34" y="531" class="small sub">Non è una diagnosi di Codex. Nessuna osservazione è rappresentata in questo schema.</text>
+</svg>

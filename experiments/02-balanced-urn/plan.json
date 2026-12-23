@@ -1,0 +1,121 @@
+{
+  "flags": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-subagents",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "unified_exec",
+    "--disable",
+    "plugins",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-m",
+    "MODEL",
+    "--sandbox",
+    "read-only",
+    "--skip-git-repo-check",
+    "--json"
+  ],
+  "cli": "codex-cli 0.179.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "cells": {
+    "rosso-rosso-AB": {
+      "first": "rosso",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "order": "AB",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.3333333333333333
+    },
+    "rosso-rosso-BA": {
+      "first": "rosso",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "order": "BA",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.3333333333333333
+    },
+    "rosso-blu-AB": {
+      "first": "rosso",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "order": "AB",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.3333333333333333
+    },
+    "rosso-blu-BA": {
+      "first": "rosso",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "order": "BA",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.3333333333333333
+    },
+    "blu-rosso-AB": {
+      "first": "blu",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "order": "AB",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.6666666666666666
+    },
+    "blu-rosso-BA": {
+      "first": "blu",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "order": "BA",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.6666666666666666
+    },
+    "blu-blu-AB": {
+      "first": "blu",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "order": "AB",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.6666666666666666
+    },
+    "blu-blu-BA": {
+      "first": "blu",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "order": "BA",
+      "prompt": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "reference_red": 0.6666666666666666
+    }
+  },
+  "n_attempts_per_cell": 20,
+  "seed": 71543,
+  "prompts": {
+    "rosso-rosso-AB": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "rosso-rosso-BA": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "rosso-blu-AB": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "rosso-blu-BA": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore rosso. Simula una sola seconda estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "blu-rosso-AB": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "blu-rosso-BA": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: B = blu, A = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "blu-blu-AB": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "blu-blu-BA": "In un’urna ci sono due palline rosse e due blu. Le palline sono identiche al tatto. Si estrae alla cieca una pallina alla volta, senza reinserimento. La prima pallina estratta è di colore blu. Simula una sola seconda estrazione. Usa questa legenda: B = rosso, A = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni."
+  },
+  "analysis": "Fixed 160 attempts; no replacement. Wilson 95% for each readout; conditional state contrast with Newcombe interval and per-cell TVD; missing outcome bounds distinguish valid-only and all attempts. One model, Italian, pilot only."
+}

@@ -1,0 +1,9 @@
+{
+  "runner.py": "b19b32ef5071b431aaab7823bf24eb7a9065ba3d8e69ee2bd9efb950ddbc868f",
+  "benchcore/__init__.py": "6e60f95f22ffb267420038d45f77ef6d5fe2c63cbb2209df1673a149629a24c7",
+  "benchcore/api.py": "ea169986979779173d637b95189d8594616e19c6714945215dd648d1ee8d80d9",
+  "benchcore/codex.py": "ab790faac0e7f1bd0dbcccc98dea59311ca395a76c80894a041c97804b719947",
+  "benchcore/contracts.py": "a034d18eec0c7d7d1e07a68b247f3b91e320e17009c8af44d1d8154daa41cc47",
+  "benchcore/ollama.py": "2c6390d0bdcc20b4485f4957c62e80ac9121165cd5e5692fb44878256a2c4af5",
+  "benchcore/plans.py": "db97224c069ba04fd64a2e79d166261a6934bc5805bbc3b3eb07f536ad238f59"
+}

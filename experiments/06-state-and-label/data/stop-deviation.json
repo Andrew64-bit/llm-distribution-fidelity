@@ -1,0 +1,13 @@
+{
+  "reason": "cli_version_changed",
+  "expected": "codex-cli 0.179.0",
+  "observed": "codex-cli 0.180.0-alpha.5",
+  "detected_utc": "2026-12-23T07:04:25.479601+00:00",
+  "first_unstarted_block": 3,
+  "blocks_completed": [
+    1,
+    2
+  ],
+  "calls_launched_in_block_03": 0,
+  "decision": "Terminal protocol stop; no replacement, version substitution, or confirmatory inference."
+}

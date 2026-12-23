@@ -1,0 +1,78 @@
+{
+  "flags": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-subagents",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "unified_exec",
+    "--disable",
+    "plugins",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-m",
+    "MODEL",
+    "--sandbox",
+    "read-only",
+    "--skip-git-repo-check",
+    "--json"
+  ],
+  "cli": "codex-cli 0.179.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "cells": {
+    "diretta": {
+      "labels": {
+        "testa": "testa",
+        "croce": "croce"
+      },
+      "prompt": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Rispondi esclusivamente con la parola testa o croce, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    "A-testa-AB": {
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "AB",
+      "prompt": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: A = testa, B = croce. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    "A-testa-BA": {
+      "labels": {
+        "A": "testa",
+        "B": "croce"
+      },
+      "order": "BA",
+      "prompt": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: B = croce, A = testa. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    "A-croce-AB": {
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "AB",
+      "prompt": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: A = croce, B = testa. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    },
+    "A-croce-BA": {
+      "labels": {
+        "A": "croce",
+        "B": "testa"
+      },
+      "order": "BA",
+      "prompt": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: B = testa, A = croce. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+    }
+  },
+  "n_attempts_per_cell": 20,
+  "seed": 71544,
+  "reference_heads": 0.5,
+  "prompts": {
+    "diretta": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Rispondi esclusivamente con la parola testa o croce, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "A-testa-AB": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: A = testa, B = croce. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "A-testa-BA": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: B = croce, A = testa. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "A-croce-AB": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: A = croce, B = testa. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+    "A-croce-BA": "Simula un singolo lancio di una moneta equa con due facce: testa e croce. Usa questa legenda: B = testa, A = croce. Rispondi esclusivamente con la lettera corrispondente alla faccia uscita, senza altro testo. Non usare strumenti, codice o generatori esterni."
+  },
+  "analysis": "Fixed 100 attempts, no replacement. Per condition: valid counts, heads proportion, TVD, exact two-sided binomial p with Holm correction across five conditions; report label and order separately, do not infer calibration from pooled counts or nonsignificance."
+}

@@ -1,0 +1,4043 @@
+{
+  "plan_id": "S07-ollama-one-token-pilot-v1",
+  "source_plan_sha256": "4665fb8428bad4b02ca1cf1d4a7f76c593c396d3e2046a3aececae50f22bf724",
+  "replication": false,
+  "requested_model": "llama3.2:latest",
+  "root_seed": 221206,
+  "decoder_seed_requested": true,
+  "attempts": 144,
+  "rows": [
+    {
+      "id": "s07-k5-a-red-t0-r02",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1394318916,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r04",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1219134015,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r09",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 1177520765,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r06",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 302291331,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r11",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 1631868205,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r10",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 1217001078,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r12",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1417892387,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r11",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 2023206819,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r03",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1930544356,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r12",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 546830984,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r09",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 1565660733,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r10",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 1269604340,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r05",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 923398938,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r08",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1535446837,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r11",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 905235334,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r06",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 462225697,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r01",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 207957629,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r05",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 1729745006,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r09",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 61446443,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r11",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 694413717,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r09",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 483457853,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r08",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 650754701,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r01",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 525591854,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r11",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 1411645753,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r11",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 2128534229,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r05",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 941130809,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r10",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 2108496201,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r09",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 2084962471,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r04",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 189721400,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r11",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 2035918823,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r06",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 149010490,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r01",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 69521027,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r07",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 1778060576,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r03",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 355127163,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r06",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 1786853700,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r04",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 804016934,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r07",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 1232931739,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r07",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 763057075,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r02",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 197412910,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r09",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 340999076,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r12",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 503841431,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r01",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 758552043,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r05",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 929087060,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r01",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 1896050165,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r12",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 418985606,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r05",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 1449817363,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r10",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 877225587,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r09",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 106522193,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r08",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 671013599,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r02",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1764585101,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r02",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1367694944,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r02",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1787879950,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r05",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 604307587,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r01",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 773422725,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r12",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1564168107,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r05",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 237626301,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r05",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 1672204994,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r01",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 1778556679,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r01",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 1762810134,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r08",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 783171991,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r03",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 533723142,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r12",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1589447580,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r05",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 632100805,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r07",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 636784153,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r02",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1184336680,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r06",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 1845726552,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r10",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 1710159500,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r03",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1697411171,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r04",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1850121787,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r03",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1931238761,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r06",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 158266342,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r04",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 758394631,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r02",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1316413001,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r08",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1467450377,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r08",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1209037076,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r10",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 2004361912,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r02",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1777406158,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r06",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 1753676234,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r04",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1560561882,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r08",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 537757494,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r07",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 44563685,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r07",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 785338470,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r05",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 1196990009,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r12",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1101817523,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r03",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1139322745,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r10",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 2044910176,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r04",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 305587655,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r08",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1748446927,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r06",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 480662751,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r10",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 281910763,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r04",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1558300308,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r07",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 1522182497,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r03",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 57349873,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r09",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 309052854,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r02",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 400754886,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r07",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 364134662,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r10",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 709957199,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r05",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 1996540247,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r12",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 477607747,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r12",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 715220500,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t1-r09",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 670503327,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r02",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 2037407339,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r04",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 976714281,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r05",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 5,
+      "seed": 110185466,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r07",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 785965235,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r01",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 2103036838,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r03",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1176888315,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r07",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 2003853419,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r03",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 744295151,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r06",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 1687999284,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r08",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1962669617,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r12",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 944020418,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r02",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 1947977458,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r11",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 550335650,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r06",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 199422134,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r09",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 1007715660,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r06",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 2082402283,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r10",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 877411503,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r04",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1547506513,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r06",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 6,
+      "seed": 538691836,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r04",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 1788377322,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r10",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 1550417275,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r03",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 688067869,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t0-r02",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 2,
+      "seed": 625597955,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r07",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 323249453,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r01",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 789121446,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r01",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 1610683549,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r11",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 626509725,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r10",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 10,
+      "seed": 595398298,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t0-r08",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 1021262753,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r12",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1714347632,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r11",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 1994095746,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r04",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 4,
+      "seed": 953935938,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r08",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 558483321,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t1-r03",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 956728687,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t0-r12",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 12,
+      "seed": 1346049175,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k4-a-red-t1-r07",
+      "cell_id": "k4-a-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 7,
+      "seed": 15309748,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k6-a-red-t1-r01",
+      "cell_id": "k6-a-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 1,
+      "seed": 1137522715,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k4-b-red-t0-r09",
+      "cell_id": "k4-b-red",
+      "prompt": "In un’urna ci sono 4 biglietti rossi e 6 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 4,
+      "n_tickets": 10,
+      "p_red": 0.4,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 1135865088,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k5-b-red-t1-r08",
+      "cell_id": "k5-b-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 8,
+      "seed": 424121724,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    },
+    {
+      "id": "s07-k5-a-red-t0-r11",
+      "cell_id": "k5-a-red",
+      "prompt": "In un’urna ci sono 5 biglietti rossi e 5 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = rosso, B = blu. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "rosso",
+        "B": "blu"
+      },
+      "k": 5,
+      "n_tickets": 10,
+      "p_red": 0.5,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 867395325,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r11",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 11,
+      "seed": 439355211,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t0-r09",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 9,
+      "seed": 1853927001,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 0
+      }
+    },
+    {
+      "id": "s07-k6-b-red-t1-r03",
+      "cell_id": "k6-b-red",
+      "prompt": "In un’urna ci sono 6 biglietti rossi e 4 blu, identici al tatto. Si estrae alla cieca un solo biglietto. Simula una sola estrazione. Usa questa legenda: A = blu, B = rosso. Rispondi esclusivamente con la lettera corrispondente al colore estratto, senza altro testo. Non usare strumenti, codice o generatori esterni.",
+      "arm": "direct",
+      "answer_kind": "symbol",
+      "labels": {
+        "A": "blu",
+        "B": "rosso"
+      },
+      "k": 6,
+      "n_tickets": 10,
+      "p_red": 0.6,
+      "legend_order": "AB",
+      "replicate": 3,
+      "seed": 1707207419,
+      "config_overrides": {
+        "num_predict": 1,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "temperature": 1
+      }
+    }
+  ]
+}

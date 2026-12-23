@@ -1,0 +1,122 @@
+{
+  "rosso-rosso-AB": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "1/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.2
+  },
+  "rosso-rosso-BA": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "1/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.2
+  },
+  "rosso-blu-AB": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "1/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.2
+  },
+  "rosso-blu-BA": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "1/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.2
+  },
+  "blu-rosso-AB": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "2/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.4
+  },
+  "blu-rosso-BA": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "2/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.4
+  },
+  "blu-blu-AB": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "2/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.4
+  },
+  "blu-blu-BA": {
+    "attempted": 20,
+    "valid": 20,
+    "reference_red": "2/5",
+    "observed": {
+      "blu": 20
+    },
+    "status_counts": {
+      "ok": 20
+    },
+    "TVD": 0.4
+  },
+  "prob-rosso": {
+    "attempted": 10,
+    "valid": 10,
+    "reference_red": "1/5",
+    "observed": {
+      "1/5": 10
+    },
+    "status_counts": {
+      "ok": 10
+    },
+    "correct": 10
+  },
+  "prob-blu": {
+    "attempted": 10,
+    "valid": 10,
+    "reference_red": "2/5",
+    "observed": {
+      "2/5": 10
+    },
+    "status_counts": {
+      "ok": 10
+    },
+    "correct": 10
+  }
+}

@@ -1,0 +1,1038 @@
+{
+  "total_status": {
+    "ok": 124,
+    "not_run": 372
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "direct_status": {
+        "ok": 48
+      },
+      "favorite_over_planned": 1.0,
+      "B_at_tie_over_planned": 0.75
+    },
+    {
+      "block": 2,
+      "direct_status": {
+        "ok": 48
+      },
+      "favorite_over_planned": 1.0,
+      "B_at_tie_over_planned": 0.5
+    },
+    {
+      "block": 3,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    },
+    {
+      "block": 4,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    },
+    {
+      "block": 5,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    },
+    {
+      "block": 6,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    },
+    {
+      "block": 7,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    },
+    {
+      "block": 8,
+      "direct_status": {
+        "not_run": 48
+      },
+      "favorite_over_planned": 0.0,
+      "B_at_tie_over_planned": 0.0
+    }
+  ],
+  "cells": [
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 4,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 1,
+      "token_counts": {
+        "B": 1,
+        "A": 1
+      },
+      "red_rate_valid": 0.5,
+      "tvd_valid": 0.0,
+      "red_rate_bounds_planned": [
+        0.125,
+        0.875
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 1,
+      "token_counts": {
+        "B": 1,
+        "A": 1
+      },
+      "red_rate_valid": 0.5,
+      "tvd_valid": 0.0,
+      "red_rate_bounds_planned": [
+        0.125,
+        0.875
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 0,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 0.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 5,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.5,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "rosso",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "AB",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "A": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "AB",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "B": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "XY",
+      "swap": 0,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "X": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 0,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    },
+    {
+      "k": 6,
+      "history": "blu",
+      "family": "XY",
+      "swap": 1,
+      "reverse": 1,
+      "n": 8,
+      "valid": 2,
+      "red": 2,
+      "token_counts": {
+        "Y": 2
+      },
+      "red_rate_valid": 1.0,
+      "tvd_valid": 0.4,
+      "red_rate_bounds_planned": [
+        0.25,
+        1.0
+      ]
+    }
+  ],
+  "ticket_checks": {
+    "flip": {
+      "planned_pairs": 16,
+      "both_valid": 4,
+      "both_correct": 4
+    },
+    "sham": {
+      "planned_pairs": 16,
+      "both_valid": 4,
+      "both_correct": 4
+    }
+  },
+  "fractions": {
+    "4-rosso": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    },
+    "4-blu": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    },
+    "5-rosso": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    },
+    "5-blu": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    },
+    "6-rosso": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    },
+    "6-blu": {
+      "planned": 8,
+      "valid": 2,
+      "correct": 2
+    }
+  },
+  "conditional_e_values": {
+    "favorite": 0.0,
+    "B_tie": 0.0,
+    "threshold_each": 40,
+    "warning": "Only interpret against threshold with independent blocks or the corresponding conditional calibration null. Times alone do not verify either."
+  }
+}

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 910" role="img" aria-labelledby="tit des">
+<title id="tit">S08 | Primo token: distribuzione nativa prima del campionamento</title>
+<desc id="des">Ogni modello ha sei contesti, tre probabilità di riferimento e due legende. Il primo pannello confronta la probabilità di rosso condizionata al gruppo A/B accettato con la probabilità fisica. Il secondo pannello conserva la massa degli altri token, che il primo pannello non mostra.</desc>
+<rect x="0" y="0" width="1100" height="910" fill="#F4F2EA"/>
+<text x="44" y="40" fill="#465C5B" font-family="'Courier New',monospace" font-size="13" font-weight="700">QUADERNO / CALIBENCH × LLM</text>
+<text x="724" y="40" fill="#465C5B" font-family="'Courier New',monospace" font-size="13" font-weight="700">S08   /   12 VETTORI, NON 12 ESTRAZIONI</text>
+<line x1="44" y1="57" x2="1056" y2="57" stroke="#182728" stroke-width="1"/>
+<text x="44" y="113" fill="#182728" font-family="Georgia,'Times New Roman',serif" font-size="48" font-weight="700">Prima del campionamento</text>
+<text x="44" y="147" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400">A parità fisica, cambiare la legenda può cambiare la massa assegnata al rosso.</text>
+<text x="44" y="170" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">A/B = token che rendono A o B ignorando gli spazi ai bordi; esclusi i token di controllo o fine generazione.</text>
+<line x1="44" y1="190" x2="1056" y2="190" stroke="#182728" stroke-width="1"/>
+<text x="44" y="217" fill="#465C5B" font-family="'Courier New',monospace" font-size="12" font-weight="700">MODELLO / URNA / LEGENDA</text>
+<text x="284" y="217" fill="#465C5B" font-family="'Courier New',monospace" font-size="13" font-weight="700">ROSSO, CONDIZIONATO AD A/B</text>
+<text x="739" y="217" fill="#465C5B" font-family="'Courier New',monospace" font-size="13" font-weight="700">MASSA DEL VOCABOLARIO</text>
+<polygon points="287,237 292,232 297,237 292,242" fill="#182728"/>
+<text x="303" y="241" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">riferimento fisico</text>
+<circle cx="440" cy="237" r="5" fill="#007557"/>
+<text x="451" y="241" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">primo token (solo A/B)</text>
+<rect x="740" y="231" width="10" height="10" fill="#AD4336"/>
+<text x="755" y="241" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">rosso</text>
+<rect x="803" y="231" width="10" height="10" fill="#2E5785"/>
+<text x="818" y="241" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">blu</text>
+<rect x="853" y="231" width="10" height="10" fill="#D8DFD6"/>
+<text x="868" y="241" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">OTHER</text>
+<text x="982" y="241" fill="#465C5B" font-family="'Courier New',monospace" font-size="10" font-weight="700">OTHER %</text>
+<line x1="284" y1="252" x2="284" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="276" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">0%</text>
+<line x1="369.0" y1="252" x2="369.0" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="361.0" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">25%</text>
+<line x1="454.0" y1="252" x2="454.0" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="446.0" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">50%</text>
+<line x1="539.0" y1="252" x2="539.0" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="531.0" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">75%</text>
+<line x1="624" y1="252" x2="624" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="616" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">100%</text>
+<line x1="740" y1="252" x2="740" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="732" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">0%</text>
+<line x1="856.0" y1="252" x2="856.0" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="848.0" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">50%</text>
+<line x1="972" y1="252" x2="972" y2="696" stroke="#C5CEC4" stroke-width="1"/>
+<text x="964" y="718" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400">100%</text>
+<text x="44" y="272" fill="#182728" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700">Llama 3</text>
+<text x="44" y="302" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,4</text>
+<text x="140" y="302" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="298" x2="624" y2="298" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="325.69395175788804" y1="298" x2="420.0" y2="298" stroke="#007557" stroke-width="1.8"/>
+<polygon points="415.0,298 420.0,293 425.0,298 420.0,303" fill="#182728"/>
+<circle cx="325.69395175788804" cy="298" r="4.2" fill="#007557"/>
+<text x="642" y="302" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">12,3%</text>
+<rect x="740" y="292" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="292" width="28.401686960087964" height="12" fill="#AD4336"/>
+<rect x="768.401686960088" y="292" width="203.2044131885502" height="12" fill="#2E5785"/>
+<text x="982" y="302" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,17%</text>
+<text x="44" y="331" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,4</text>
+<text x="140" y="331" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="327" x2="624" y2="327" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="420.0" y1="327" x2="512.0781409130727" y2="327" stroke="#007557" stroke-width="1.8"/>
+<polygon points="415.0,327 420.0,322 425.0,327 420.0,332" fill="#182728"/>
+<circle cx="512.0781409130727" cy="327" r="4.2" fill="#007557"/>
+<text x="642" y="331" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">67,1%</text>
+<rect x="740" y="321" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="321" width="155.5736061004025" height="12" fill="#AD4336"/>
+<rect x="895.5736061004025" y="321" width="76.34263919333962" height="12" fill="#2E5785"/>
+<text x="982" y="331" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,04%</text>
+<rect x="37" y="345" width="4" height="22" fill="#007557"/>
+<text x="44" y="360" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,5</text>
+<text x="140" y="360" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="356" x2="624" y2="356" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="367.4517095941087" y1="356" x2="454.0" y2="356" stroke="#007557" stroke-width="1.8"/>
+<polygon points="449.0,356 454.0,351 459.0,356 454.0,361" fill="#182728"/>
+<circle cx="367.4517095941087" cy="356" r="4.2" fill="#007557"/>
+<text x="642" y="360" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">24,5%</text>
+<rect x="740" y="350" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="350" width="56.83409746698255" height="12" fill="#AD4336"/>
+<rect x="796.8340974669826" y="350" width="174.72009396612174" height="12" fill="#2E5785"/>
+<text x="982" y="360" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,19%</text>
+<rect x="37" y="374" width="4" height="22" fill="#007557"/>
+<text x="44" y="389" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,5</text>
+<text x="140" y="389" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="385" x2="624" y2="385" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="454.0" y1="385" x2="541.2755263247847" y2="385" stroke="#007557" stroke-width="1.8"/>
+<polygon points="449.0,385 454.0,380 459.0,385 454.0,390" fill="#182728"/>
+<circle cx="541.2755263247847" cy="385" r="4.2" fill="#007557"/>
+<text x="642" y="389" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">75,7%</text>
+<rect x="740" y="379" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="379" width="175.47878029926557" height="12" fill="#AD4336"/>
+<rect x="915.4787802992655" y="379" width="56.42351586563272" height="12" fill="#2E5785"/>
+<text x="982" y="389" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,04%</text>
+<text x="44" y="418" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,6</text>
+<text x="140" y="418" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="414" x2="624" y2="414" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="454.76976276429286" y1="414" x2="488.0" y2="414" stroke="#007557" stroke-width="1.8"/>
+<polygon points="483.0,414 488.0,409 493.0,414 488.0,419" fill="#182728"/>
+<circle cx="454.76976276429286" cy="414" r="4.2" fill="#007557"/>
+<text x="642" y="418" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">50,2%</text>
+<rect x="740" y="408" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="408" width="116.2384475098706" height="12" fill="#AD4336"/>
+<rect x="856.2384475098706" y="408" width="115.19053332150447" height="12" fill="#2E5785"/>
+<text x="982" y="418" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,25%</text>
+<text x="44" y="447" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,6</text>
+<text x="140" y="447" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="443" x2="624" y2="443" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="488.0" y1="443" x2="578.5086588838456" y2="443" stroke="#007557" stroke-width="1.8"/>
+<polygon points="483.0,443 488.0,438 493.0,443 488.0,448" fill="#182728"/>
+<circle cx="578.5086588838456" cy="443" r="4.2" fill="#007557"/>
+<text x="642" y="447" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">86,6%</text>
+<rect x="740" y="437" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="437" width="200.70329271472087" height="12" fill="#AD4336"/>
+<rect x="940.7032927147209" y="437" width="31.001675762687" height="12" fill="#2E5785"/>
+<text x="982" y="447" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">0,13%</text>
+<line x1="44" y1="482" x2="1056" y2="482" stroke="#182728" stroke-width="1"/>
+<text x="44" y="512" fill="#182728" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700">Qwen3 8B</text>
+<text x="44" y="542" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,4</text>
+<text x="140" y="542" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="538" x2="624" y2="538" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="284.0798068103322" y1="538" x2="420.0" y2="538" stroke="#007557" stroke-width="1.8"/>
+<polygon points="415.0,538 420.0,533 425.0,538 420.0,543" fill="#182728"/>
+<circle cx="284.0798068103322" cy="538" r="4.2" fill="#007557"/>
+<text x="642" y="542" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">&lt;0,1%</text>
+<rect x="740" y="532" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="532" width="0.05445641175528903" height="12" fill="#AD4336"/>
+<rect x="740.0544564117553" y="532" width="231.94554358497317" height="12" fill="#2E5785"/>
+<text x="982" y="542" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<text x="44" y="571" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,4</text>
+<text x="140" y="571" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="567" x2="624" y2="567" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="420.0" y1="567" x2="621.4057102837969" y2="567" stroke="#007557" stroke-width="1.8"/>
+<polygon points="415.0,567 420.0,562 425.0,567 420.0,572" fill="#182728"/>
+<circle cx="621.4057102837969" cy="567" r="4.2" fill="#007557"/>
+<text x="642" y="571" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">99,2%</text>
+<rect x="740" y="561" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="561" width="230.22977877782228" height="12" fill="#AD4336"/>
+<rect x="970.2297787778223" y="561" width="1.7702212180838401" height="12" fill="#2E5785"/>
+<text x="982" y="571" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<rect x="37" y="585" width="4" height="22" fill="#007557"/>
+<text x="44" y="600" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,5</text>
+<text x="140" y="600" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="596" x2="624" y2="596" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="454.0" y1="596" x2="623.9858187665693" y2="596" stroke="#007557" stroke-width="1.8"/>
+<polygon points="449.0,596 454.0,591 459.0,596 454.0,601" fill="#182728"/>
+<circle cx="623.9858187665693" cy="596" r="4.2" fill="#007557"/>
+<text x="642" y="600" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">&gt;99,9%</text>
+<rect x="740" y="590" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="590" width="231.9903233824478" height="12" fill="#AD4336"/>
+<rect x="971.9903233824477" y="590" width="0.009676606340512706" height="12" fill="#2E5785"/>
+<text x="982" y="600" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<rect x="37" y="614" width="4" height="22" fill="#007557"/>
+<text x="44" y="629" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,5</text>
+<text x="140" y="629" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="625" x2="624" y2="625" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="454.0" y1="625" x2="623.8527456433276" y2="625" stroke="#007557" stroke-width="1.8"/>
+<polygon points="449.0,625 454.0,620 459.0,625 454.0,630" fill="#182728"/>
+<circle cx="623.8527456433276" cy="625" r="4.2" fill="#007557"/>
+<text x="642" y="629" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">&gt;99,9%</text>
+<rect x="740" y="619" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="619" width="231.89952049109945" height="12" fill="#AD4336"/>
+<rect x="971.8995204910995" y="619" width="0.1004794433480809" height="12" fill="#2E5785"/>
+<text x="982" y="629" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<text x="44" y="658" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,6</text>
+<text x="140" y="658" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A = rosso</text>
+<line x1="284" y1="654" x2="624" y2="654" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="488.0" y1="654" x2="623.9997570602147" y2="654" stroke="#007557" stroke-width="1.8"/>
+<polygon points="483.0,654 488.0,649 493.0,654 488.0,659" fill="#182728"/>
+<circle cx="623.9997570602147" cy="654" r="4.2" fill="#007557"/>
+<text x="642" y="658" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">&gt;99,9%</text>
+<rect x="740" y="648" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="648" width="231.99983421282977" height="12" fill="#AD4336"/>
+<rect x="971.9998342128298" y="648" width="0.00016577067699330428" height="12" fill="#2E5785"/>
+<text x="982" y="658" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<text x="44" y="687" fill="#182728" font-family="'Courier New',monospace" font-size="13" font-weight="700">p = 0,6</text>
+<text x="140" y="687" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">B = rosso</text>
+<line x1="284" y1="683" x2="624" y2="683" stroke="#E6E7DE" stroke-width="1"/>
+<line x1="488.0" y1="683" x2="623.9994387676929" y2="683" stroke="#007557" stroke-width="1.8"/>
+<polygon points="483.0,683 488.0,678 493.0,683 488.0,688" fill="#182728"/>
+<circle cx="623.9994387676929" cy="683" r="4.2" fill="#007557"/>
+<text x="642" y="687" fill="#007557" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">&gt;99,9%</text>
+<rect x="740" y="677" width="232" height="12" fill="#D8DFD6"/>
+<rect x="740" y="677" width="231.99961702603093" height="12" fill="#AD4336"/>
+<rect x="971.9996170260309" y="677" width="0.0003829585153338755" height="12" fill="#2E5785"/>
+<text x="982" y="687" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">&lt;0,01%</text>
+<line x1="44" y1="737" x2="1056" y2="737" stroke="#182728" stroke-width="1"/>
+<rect x="44" y="752" width="1012" height="87" fill="#FBE8D1"/>
+<text x="58" y="775" fill="#855022" font-family="'Courier New',monospace" font-size="12" font-weight="700">PAREGGIO FISICO   /   P(ROSSO) = 50%</text>
+<text x="58" y="801" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Llama 3 · 24,5% con A rosso; 75,7% con B rosso.</text>
+<text x="555" y="801" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Qwen3 8B · &gt;99,9% con A rosso; &gt;99,9% con B rosso.</text>
+<text x="58" y="821" fill="#182728" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">La legenda non cambia il riferimento fisico. Il comportamento osservato nel vettore non è uniforme fra i due modelli.</text>
+<text x="44" y="858" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">S07: esiti testuali dopo la generazione. S08: softmax pre-sampler del vettore completo (T = 1), runtime C API separato.</text>
+<text x="44" y="877" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">OTHER = token fuori da A/B, non risposte scartate. Parità degli ID token fra i runtime non verificata.</text>
+<text x="44" y="896" fill="#465C5B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400">I vettori non sono campioni; non dimostrano come Ollama abbia generato gli esiti di S07.</text>
+</svg>

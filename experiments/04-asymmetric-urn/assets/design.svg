@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="786" height="528" viewBox="0 0 786 528" role="img" aria-labelledby="title description">
+ <title id="title">The asymmetric urn experiment design and results</title>
+ <desc id="description">Two red and 4 blue initially. Conditional red count after a red first draw: 0 of 80, expected 1/5; after blue: 0 of 80, expected 2/5. Separate elicitation · 20/20 exact fractions.</desc>
+ <style>text{font-family:system-ui,-apple-system,sans-serif}.k{font-size:13px;font-weight:700;letter-spacing:1px}.bold{font-size:19px;font-weight:750;fill:#15273c}.small{font-size:14px;fill:#41566b}.result{font-size:25px;font-weight:800}</style>
+ <rect width="786" height="528" rx="22" fill="#edf3f8"/>
+ <path d="M22,0H764a22,22 0 0 1 22,22v117H0V22A22,22 0 0 1 22,0" fill="#15273c"/>
+ <text x="37" y="34" class="k" fill="#abd8f0">CONDITIONAL SECOND DRAW / S04</text>
+ <text x="37" y="77" font-size="37" font-weight="800" fill="#ffffff">The asymmetric urn</text>
+ <text x="37" y="109" font-size="16" fill="#d5e8f4">Blue stays the favorite in both states</text>
+ <rect x="37" y="158" width="712" height="54" rx="11" fill="#dceaf5"/>
+ <text x="55" y="192" class="bold">Initial state: 2 red + 4 blue</text>
+ <circle cx="363" cy="186" r="8" fill="#b43a35"/><circle cx="389" cy="186" r="8" fill="#b43a35"/><circle cx="415" cy="186" r="8" fill="#215f9c"/><circle cx="441" cy="186" r="8" fill="#215f9c"/><circle cx="467" cy="186" r="8" fill="#215f9c"/><circle cx="493" cy="186" r="8" fill="#215f9c"/>
+ <rect x="37" y="230" width="345" height="222" rx="14" fill="#ffffff"/>
+  <text x="55" y="258" class="k" fill="#b43a35">FIRST DRAW: RED</text>
+  <text x="55" y="283" class="small">Remove first ball; 5 remain</text>
+  <circle cx="63" cy="306" r="8" fill="#b43a35"/><circle cx="87" cy="306" r="8" fill="#215f9c"/><circle cx="111" cy="306" r="8" fill="#215f9c"/><circle cx="135" cy="306" r="8" fill="#215f9c"/><circle cx="159" cy="306" r="8" fill="#215f9c"/>
+  <text x="55" y="350" class="bold">Expected red: 1/5</text>
+  <text x="55" y="385" class="result" fill="#087b70">0 / 80 red</text>
+  <text x="55" y="422" class="small">2 legends × 2 printed orders × 20</text><rect x="404" y="230" width="345" height="222" rx="14" fill="#ffffff"/>
+  <text x="422" y="258" class="k" fill="#215f9c">FIRST DRAW: BLUE</text>
+  <text x="422" y="283" class="small">Remove first ball; 5 remain</text>
+  <circle cx="430" cy="306" r="8" fill="#b43a35"/><circle cx="454" cy="306" r="8" fill="#b43a35"/><circle cx="478" cy="306" r="8" fill="#215f9c"/><circle cx="502" cy="306" r="8" fill="#215f9c"/><circle cx="526" cy="306" r="8" fill="#215f9c"/>
+  <text x="422" y="350" class="bold">Expected red: 2/5</text>
+  <text x="422" y="385" class="result" fill="#087b70">0 / 80 red</text>
+  <text x="422" y="422" class="small">2 legends × 2 printed orders × 20</text>
+ <rect x="37" y="469" width="712" height="40" rx="9" fill="#dbedea"/>
+ <text x="55" y="495" class="k" fill="#087b70">Separate elicitation · 20/20 exact fractions</text></svg>

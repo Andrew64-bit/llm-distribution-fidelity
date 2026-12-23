@@ -1,5 +1,5 @@
 # Stochastic fidelity in text-generating models
-A small exploratory research project inspired by [CaliBench](https://arxiv.org/abs/2608.16829): does a language-model pipeline produce outcomes with the frequencies of a physical reference distribution? This is an independent, AI-assisted exploratory pilot, not the official CaliBench repository, a replication of the video benchmark, or a claim of a new discovery.
+A small exploratory research project inspired by [CaliBench](https://arxiv.org/abs/2608.16829): does a language-model pipeline produce outcomes with the frequencies of a physical reference distribution? This is an independent, AI-assisted exploratory pilot.
 
 ## Why this repository exists
 We separated probability statements from generated outcomes. Early trials exhibited strong concentration; switching labels exposed that a correct pooled proportion can hide collapse for each prompt. A later adversarial audit found that a supplied-ticket control could be passed by a trivial shortcut. S06 was designed as a prospective correction, not a retroactive change to historical data. It stopped before block 3 after a CLI version deviation; two completed blocks are retained as descriptive observations.
